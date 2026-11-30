@@ -2217,6 +2217,12 @@
   .sw-legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 14px; font-size: 15px; color: var(--ink-soft); }
   .sw-legend span { display: inline-flex; align-items: center; gap: 8px; }
   .sw-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; }
+
+  /* Conector: texto de la base y niveles en dos columnas (30-nov) */
+  .base-more { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 80px); align-items: start; margin-top: clamp(56px, 6vw, 96px); padding-top: 28px; border-top: 1px solid var(--rule); }
+  .base-more .section-lede { margin: 0; max-width: none; }
+  .base-more .evidence-levels { max-width: none; margin: 0; }
+  @media (max-width: 900px) { .base-more { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -2711,9 +2717,9 @@
       </div>
       <div class="section-eyebrow" data-i18n="res.eyebrow">Base de evidencia</div>
       <h2 class="section-title" data-i18n="res.title">Todo lo que sabemos sobre IA y aprendizaje, y cuánto peso puede cargar cada pieza.</h2>
-      <p class="section-lede" data-i18n="res.lede">La base reúne más de 1.900 documentos de cuatro fuentes y se mantiene al día. Cubre todo el rango: ensayos aleatorios, cuasi experimentos, estudios descriptivos y las políticas y guías que escriben los países. También incluye ensayos rigurosos de lo que funciona sin IA, como la tutoría humana, el acompañamiento docente o la práctica de recuperación, como vara para medir a la IA.</p>
-
-      <div class="evidence-levels">
+      <div class="base-more">
+        <p class="section-lede" data-i18n="res.lede">La base se arma con cuatro fuentes y se mantiene al día. Cubre todo el rango: ensayos aleatorios, cuasi experimentos, estudios descriptivos y las políticas y guías que escriben los países.</p>
+        <div class="evidence-levels">
         <p class="evl-h" data-i18n="res.lvl.h">Cada documento lleva un nivel según cuánto peso puede cargar:</p>
         <ul>
           <li data-i18n="res.lvl.1"><strong>Nivel 1.</strong> Ensayo aleatorio que midió aprendizaje con una prueba sin IA, con las cifras verificadas por EvidencIA.</li>
@@ -2722,6 +2728,7 @@
           <li data-i18n="res.lvl.4"><strong>Nivel 4.</strong> Políticas, guías, marcos, blogs y opiniones: sirven para diseñar y decidir, no son evidencia de un efecto.</li>
         </ul>
         <p class="evl-note" data-i18n="res.lvl.note">Un blog y un ensayo aleatorio pueden responder la misma pregunta, y solo uno debería mover una decisión.</p>
+      </div>
       </div>
 
 
@@ -3244,7 +3251,7 @@ const I18N = {
     'pub.p2.fine': 'Financiado por el Human Capital Project del Banco Mundial y el Microsoft AI Economy Institute. Registrado en el AEA RCT Registry, con paquete de reproducibilidad verificado.',
     'res.eyebrow': 'Base de evidencia',
     'res.title': 'Todo lo que sabemos sobre IA y aprendizaje, y cuánto peso puede cargar cada pieza.',
-    'res.lede': 'La base reúne más de 1.900 documentos de cuatro fuentes y se mantiene al día. Cubre todo el rango: ensayos aleatorios, cuasi experimentos, estudios descriptivos y las políticas y guías que escriben los países. También incluye ensayos rigurosos de lo que funciona sin IA, como la tutoría humana, el acompañamiento docente o la práctica de recuperación, como vara para medir a la IA.',
+    'res.lede': 'La base se arma con cuatro fuentes y se mantiene al día. Cubre todo el rango: ensayos aleatorios, cuasi experimentos, estudios descriptivos y las políticas y guías que escriben los países.',
     'res.mcp.kicker': 'Nuevo · Conector para asistentes de IA',
     'res.mcp.title': 'Pregúntale a la evidencia desde Claude, ChatGPT o Gemini.',
     'res.mcp.hook': 'El conector de EvidencIA lleva nuestra base a tu asistente de IA. Preguntas con tus palabras, por ejemplo <em>¿sirven los tutores de IA en secundaria?</em>, y la respuesta cita cada estudio con su enlace, dice qué tan sólida es la evidencia y avisa cuando no la hay para tu contexto.',
@@ -3702,7 +3709,7 @@ const I18N = {
     'pub.p2.fine': 'Funded by the Human Capital Project of the World Bank and the Microsoft AI Economy Institute. Registered in the AEA RCT Registry, with a verified reproducibility package.',
     'res.eyebrow': 'Evidence base',
     'res.title': 'Everything we know about AI and learning, and how much weight each piece can carry.',
-    'res.lede': 'The base holds more than 1,900 documents, gathered from four sources and kept current. It covers the full range: randomized trials, quasi-experiments, descriptive studies, and the policies and guides that countries are writing. It also includes rigorous trials of what works without AI, such as human tutoring, teacher coaching and retrieval practice, as a yardstick for AI.',
+    'res.lede': 'The base draws on four sources and is kept current. It covers the full range: randomized trials, quasi-experiments, descriptive studies, and the policies and guides that countries are writing.',
     'res.mcp.kicker': 'New · Connector for AI assistants',
     'res.mcp.title': 'Ask the evidence from Claude, ChatGPT or Gemini.',
     'res.mcp.hook': 'The EvidencIA connector brings our evidence base into your AI assistant. Ask in your own words, for example <em>do AI tutors work in secondary school?</em>, and the answer cites every study with its link, says how solid the evidence is, and tells you when there is none for your context.',
@@ -4160,7 +4167,7 @@ const I18N = {
     'pub.p2.fine': 'Financiado pelo Human Capital Project do Banco Mundial e pelo Microsoft AI Economy Institute. Registrado no AEA RCT Registry, com pacote de reprodutibilidade verificado.',
     'res.eyebrow': 'Base de evidência',
     'res.title': 'Tudo o que sabemos sobre IA e aprendizagem, e quanto peso cada peça pode sustentar.',
-    'res.lede': 'A base reúne mais de 1.900 documentos de quatro fontes e é mantida atualizada. Cobre todo o espectro: ensaios randomizados, quase experimentos, estudos descritivos e as políticas e guias que os países estão escrevendo. Também inclui ensaios rigorosos do que funciona sem IA, como a tutoria humana, o acompanhamento docente e a prática de recuperação, como régua para medir a IA.',
+    'res.lede': 'A base reúne quatro fontes e é mantida atualizada. Cobre todo o espectro: ensaios randomizados, quase experimentos, estudos descritivos e as políticas e guias que os países estão escrevendo.',
     'res.mcp.kicker': 'Novo · Conector para assistentes de IA',
     'res.mcp.title': 'Pergunte à evidência pelo Claude, pelo ChatGPT ou pelo Gemini.',
     'res.mcp.hook': 'O conector da EvidencIA leva a nossa base ao seu assistente de IA. Você pergunta com suas palavras, por exemplo <em>tutores de IA funcionam no ensino médio?</em>, e a resposta cita cada estudo com seu link, diz quão sólida é a evidência e avisa quando não há evidência para o seu contexto.',
@@ -4618,7 +4625,7 @@ const I18N = {
     'pub.p2.fine': 'Financé par le Human Capital Project de la Banque mondiale et le Microsoft AI Economy Institute. Enregistré dans l’AEA RCT Registry, avec un dossier de reproductibilité vérifié.',
     'res.eyebrow': 'Base de données probantes',
     'res.title': 'Tout ce que nous savons sur l’IA et l’apprentissage, et le poids que chaque élément peut porter.',
-    'res.lede': 'La base réunit plus de 1 900 documents issus de quatre sources et tenus à jour. Elle couvre tout l’éventail : essais randomisés, quasi-expériences, études descriptives, et les politiques et guides que rédigent les pays. Elle inclut aussi des essais rigoureux sur ce qui fonctionne sans IA, comme le tutorat humain, l’accompagnement des enseignants ou la pratique de récupération, pour servir d’étalon à l’IA.',
+    'res.lede': 'La base s’appuie sur quatre sources et est tenue à jour. Elle couvre tout l’éventail : essais randomisés, quasi-expériences, études descriptives, et les politiques et guides que rédigent les pays.',
     'res.mcp.kicker': 'Nouveau · Connecteur pour assistants d’IA',
     'res.mcp.title': 'Interrogez les données probantes depuis Claude, ChatGPT ou Gemini.',
     'res.mcp.hook': 'Le connecteur d’EvidencIA apporte notre base à votre assistant d’IA. Vous posez vos questions avec vos propres mots, par exemple <em>les tuteurs IA sont-ils efficaces au secondaire ?</em>, et la réponse cite chaque étude avec son lien, indique la solidité des données et vous prévient lorsqu’il n’en existe pas pour votre contexte.',
