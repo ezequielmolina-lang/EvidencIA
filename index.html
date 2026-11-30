@@ -1664,6 +1664,22 @@
     .pub-cta-row { flex-direction: column; }
     .pub-cta { text-align: center; justify-content: center; }
   }
+  /* Comentarios 18-nov-2026: red, evento sin imagen, niveles, Evals */
+  .lg-udesa { height: 34px; }
+  .essay-net { margin-top: 40px; font-size: 18px; color: var(--ink-soft); }
+  .essay-net p { line-height: 1.7; margin: 0; }
+  .essay-net h3 { font-size: 18px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
+  .essay-net ul { list-style: none; padding: 0; margin: 0; }
+  .essay-net li { padding: 14px 0; border-top: 1px solid var(--line, #e5e0d5); line-height: 1.7; }
+  .essay-net li:last-child { border-bottom: 1px solid var(--line, #e5e0d5); }
+  .conv-event.no-media { grid-template-columns: 1fr; }
+  .conv-past-h { margin: 56px 0 0; font-size: 1.1rem; font-weight: 600; }
+  .evidence-levels { max-width: 760px; margin: 28px 0 40px; }
+  .evidence-levels .evl-h { font-weight: 600; margin: 0 0 10px; }
+  .evidence-levels ul { list-style: none; padding: 0; margin: 0 0 14px; }
+  .evidence-levels li { padding: 8px 0; line-height: 1.55; border-top: 1px solid var(--line, #e5e0d5); }
+  .evidence-levels .evl-note { font-style: italic; margin: 0; }
+  .evals-card { margin-top: 24px; }
 </style>
 </head>
 <body>
@@ -1749,11 +1765,21 @@
       <div class="section-eyebrow" data-i18n="essay.eyebrow">Por qué EvidencIA</div>
       <blockquote class="essay-pullquote" data-i18n="essay.pullquote">Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.</blockquote>
       <div class="essay-body">
-        <p data-i18n="essay.p1">La IA puede ser excelente para el aprendizaje. También puede vaciarlo. Todo depende de cómo se use.</p>
-        <p data-i18n="essay.p2">Cuando un tutor de IA está integrado a una secuencia pedagógica, entrenado para preguntar en vez de contestar y diseñado para llevar al estudiante a pensar, la evidencia muestra que puede mejorar el aprendizaje de forma significativa y a escala. Implementarlo bien es difícil, y la mayoría de los productos que hoy se ofrecen a ministerios y colegios no cumplen con esas condiciones.</p>
-        <p data-i18n="essay.p3">Del otro lado, el uso libre de LLMs sin propósito pedagógico, o los tutores mal diseñados, se convierten en un atajo que reemplaza el pensamiento del estudiante. La tarea se termina más rápido, pero no hay aprendizaje. Es la razón por la que muchos colegios están volviendo al lápiz y el papel.</p>
-        <p data-i18n="essay.p4">Y esta discusión ocurre mientras una porción grande de estudiantes latinoamericanos ni siquiera participa de ella, porque su escuela no tiene conexión o sus docentes carecen de habilidades digitales.</p>
-        <p data-i18n="essay.p5">EvidencIA existe para acompañar a esos tomadores de decisión en un terreno movedizo. Conectamos a investigadores, ministerios de educación, universidades y empresas de tecnología alrededor de esa pregunta.</p>
+        <p data-i18n="essay.p1">Un espacio donde investigadores, universidades, gobiernos, empresas de tecnología y escuelas se juntan alrededor de una pregunta: ¿bajo qué condiciones la IA ayuda a aprender?</p>
+        <p data-i18n="essay.p2">Hoy cada uno trabaja por su lado. Los investigadores producen evidencia, muchas veces cuando las decisiones ya se tomaron. Las universidades forman docentes y construyen herramientas, pero pocas veces trabajan dentro de la escuela pública. Los gobiernos deciden por millones de estudiantes antes de que exista la evidencia. Las empresas construyen productos que no pueden evaluar solas. Las escuelas ven lo que de verdad pasa en el aula, pero casi nunca se les pregunta.</p>
+        <p data-i18n="essay.p3">EvidencIA los sienta en la misma mesa.</p>
+        <p data-i18n="essay.p4">La pregunta no es si la IA funciona. La misma tecnología puede duplicar el aprendizaje o vaciarlo, y la diferencia está en el diseño, en los docentes y en las instituciones. Ningún actor puede responderla solo.</p>
+      </div>
+      <div class="essay-net">
+        <h3 data-i18n="essay.net.h">Qué pasa en la red</h3>
+        <ul>
+          <li data-i18n="essay.net.1"><strong>Curamos la evidencia.</strong> Más de 1.900 documentos, clasificados según cuánto pueden sostener: ensayos rigurosos, estudios descriptivos y documentos de política.</li>
+          <li data-i18n="essay.net.2"><strong>Generamos evidencia juntos.</strong> Los socios hacen ensayos con escuelas y ministerios. En Lima, Eligiendo Mi Camino llega a más de 100 escuelas públicas y 6.000 estudiantes; unos 4.700 tienen un tutor de matemática con IA, evaluado con un ensayo aleatorio.</li>
+          <li data-i18n="essay.net.3"><strong>Llevamos la evidencia a quienes deciden</strong>, con un newsletter, seminarios abiertos y conversaciones públicas.</li>
+          <li data-i18n="essay.net.4"><strong>Construimos bienes públicos:</strong> un conector que lleva toda la base de evidencia a Claude, ChatGPT o Gemini, y EvidencIA Evals, que revisa plataformas educativas con evidencia que cualquiera puede verificar.</li>
+        </ul>
+        <h3 data-i18n="essay.how.h">Cómo funciona</h3>
+        <p data-i18n="essay.how.p">Sumarse es gratis y abierto, sin convenios que firmar. Los socios cuentan lo que están haciendo y participan en las conversaciones que les importan. Las colaboraciones más valiosas nacen de los propios socios.</p>
       </div>
     </div>
   </section>
@@ -1796,7 +1822,7 @@
     <div class="container">
       <div class="section-eyebrow" data-i18n="part.eyebrow">Quiénes están construyendo esto</div>
       <h2 class="section-title" data-i18n="part.title">Una alianza.</h2>
-      <p class="section-lede" data-i18n="part.lede">EvidencIA es una red de socios que aportan evidencia, alcance regional y conexión con los tomadores de decisión. Estamos invitando a más universidades líderes a co-liderar desde el inicio.</p>
+      <p class="section-lede" data-i18n="part.lede">EvidencIA es una red de socios que aportan evidencia, alcance regional y conexión con quienes toman decisiones.</p>
 
       <div class="alliance">
         <div class="al-row">
@@ -1821,6 +1847,7 @@
             <img src="img/partners/tec-de-monterrey.png" alt="Tecnológico de Monterrey" class="lg-tec" width="472" height="126" loading="lazy">
             <img src="img/partners/upc.png" alt="Universidad Peruana de Ciencias Aplicadas (UPC)" class="lg-upc" width="136" height="140" loading="lazy">
             <img src="img/partners/universidad-de-lima.png" alt="Universidad de Lima" class="lg-ulima" width="146" height="140" loading="lazy">
+            <img src="img/partners/universidad-de-san-andres.svg" alt="Universidad de San Andrés" class="lg-udesa" width="265" height="60" loading="lazy">
             <img src="img/partners/universidad-de-costa-rica.png" alt="Universidad de Costa Rica" class="lg-ucr" width="947" height="117" loading="lazy">
             <img src="img/partners/metared-tic.png" alt="MetaRed TIC" class="lg-mr" width="543" height="117" loading="lazy">
           </div>
@@ -1833,8 +1860,8 @@
 
       <div class="partners-invite">
         <div>
-          <h3 data-i18n="part.invite.h">Invitando a co-liderar.</h3>
-          <p data-i18n="part.invite.p">Universidades, ministerios y empresas de México, Chile, Colombia, Brasil y Argentina que quieran dar forma a esta red desde el inicio. Buscamos socios — no participantes pasivos.</p>
+          <h3 data-i18n="part.invite.h">Súmate a la red.</h3>
+          <p data-i18n="part.invite.p">Universidades, ministerios, empresas y escuelas de toda América Latina. Es gratis y sin convenios: basta con contar qué están haciendo y sumarse a las conversaciones.</p>
         </div>
         <a class="btn btn-primary btn-arrow" href="#sumarte" data-i18n="part.invite.cta">Conversemos</a>
       </div>
@@ -1882,9 +1909,38 @@
   <!-- CONVERSACIONES -->
   <section id="conversaciones">
     <div class="container">
-      <div class="section-eyebrow" data-i18n="conv.eyebrow">Próximas conversaciones</div>
+      <div class="section-eyebrow" data-i18n="conv.eyebrow">Conversaciones</div>
       <h2 class="section-title" data-i18n="conv.title">Donde la evidencia entra en debate.</h2>
       <p class="section-lede" data-i18n="conv.lede">Investigadores, ministerios y profesionales del sector en diálogo público.</p>
+
+      <article class="conv-event no-media">
+        <div class="conv-event-body">
+          <div class="conv-event-kicker" data-i18n="conv.ife.kicker">Próximo · Lanzamiento regional</div>
+          <h3 class="conv-event-title" data-i18n="conv.ife.title">Aprender de verdad. Qué IA sí, qué IA no.</h3>
+          <p class="conv-event-desc" data-i18n="conv.ife.desc">El lanzamiento regional de EvidencIA, en una sesión plenaria de la Conferencia Internacional de Innovación Educativa (IFE) del Tecnológico de Monterrey. Gobiernos, universidades, laboratorios de IA y ciencia del aprendizaje en la misma mesa, para discutir con evidencia qué usos de la IA ayudan a aprender.</p>
+
+          <div class="conv-event-meta">
+            <div>
+              <div class="conv-event-meta-lbl" data-i18n="conv.ev1.when.lbl">Cuándo</div>
+              <div class="conv-event-meta-val" data-i18n="conv.ife.when.val">Jueves 28 de enero de 2027</div>
+            </div>
+            <div>
+              <div class="conv-event-meta-lbl" data-i18n="conv.ev1.where.lbl">Dónde</div>
+              <div class="conv-event-meta-val" data-i18n="conv.ife.where.val">Conferencia IFE 2027<br>Tecnológico de Monterrey, México</div>
+            </div>
+          </div>
+
+          <div class="conv-event-panel">
+            <div class="conv-event-meta-lbl" data-i18n="conv.ev1.panel.lbl">Panel</div>
+            <ul class="conv-panel-list">
+              <li><strong>Jaime Saavedra</strong> · Banco Mundial</li>
+              <li data-i18n="conv.ife.tbc">Resto del panel por anunciar</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <h3 class="conv-past-h" data-i18n="conv.past.h">Conversaciones anteriores</h3>
 
       <article class="conv-event">
         <a class="conv-event-media" href="img/evento-lima-31ago.jpg" target="_blank" rel="noopener">
@@ -2155,8 +2211,19 @@
   <section id="evidencia">
     <div class="container">
       <div class="section-eyebrow" data-i18n="res.eyebrow">Base de evidencia</div>
-      <h2 class="section-title" data-i18n="res.title">Investigación curada sobre IA y aprendizaje.</h2>
-      <p class="section-lede" data-i18n="res.lede">Landscape de la evidencia programática y académica sobre IA y aprendizaje: incluye la serie del Banco Mundial — leída en 213 países en español, inglés, portugués y búlgaro — junto a los RCTs recientes y estudios de habilidades digitales. Se actualiza con cada edición.</p>
+      <h2 class="section-title" data-i18n="res.title">Todo lo que sabemos sobre IA y aprendizaje, y cuánto peso puede cargar cada pieza.</h2>
+      <p class="section-lede" data-i18n="res.lede">La base reúne más de 1.900 documentos de cuatro fuentes y se mantiene al día. Cubre todo el rango: ensayos aleatorios, cuasi experimentos, estudios descriptivos y las políticas y guías que escriben los países. También incluye ensayos rigurosos de lo que funciona sin IA, como la tutoría humana, el acompañamiento docente o la práctica de recuperación, como vara para medir a la IA.</p>
+
+      <div class="evidence-levels">
+        <p class="evl-h" data-i18n="res.lvl.h">Cada documento lleva un nivel según cuánto peso puede cargar:</p>
+        <ul>
+          <li data-i18n="res.lvl.1"><strong>Nivel 1.</strong> Ensayo aleatorio que midió aprendizaje con una prueba sin IA, con las cifras verificadas por EvidencIA.</li>
+          <li data-i18n="res.lvl.2"><strong>Nivel 2.</strong> Mide un efecto, con límites: un cuasi experimento, un resultado que no es aprendizaje, o cifras que no verificamos una por una.</li>
+          <li data-i18n="res.lvl.3"><strong>Nivel 3.</strong> Describe o encuentra asociaciones: sirve para entender el uso y el contexto, no para afirmar que algo mejora el aprendizaje.</li>
+          <li data-i18n="res.lvl.4"><strong>Nivel 4.</strong> Políticas, guías, marcos, blogs y opiniones: sirven para diseñar y decidir, no son evidencia de un efecto.</li>
+        </ul>
+        <p class="evl-note" data-i18n="res.lvl.note">Un blog y un ensayo aleatorio pueden responder la misma pregunta, y solo uno debería mover una decisión.</p>
+      </div>
 
       <article class="publication-card connector-card" id="conector">
         <div class="pub-kicker" data-i18n="res.mcp.kicker">Nuevo · Conector para asistentes de IA</div>
@@ -2164,7 +2231,7 @@
         <p class="pub-hook" data-i18n="res.mcp.hook">El conector de EvidencIA lleva nuestra base a tu asistente de IA. Preguntas con tus palabras, por ejemplo <em>¿sirven los tutores de IA en secundaria?</em>, y la respuesta cita cada estudio con su enlace, dice qué tan sólida es la evidencia y avisa cuando no la hay para tu contexto.</p>
 
         <ul class="pub-findings">
-          <li data-i18n="res.mcp.f1"><strong>Más de 1.700 documentos</strong> en cuatro niveles de evidencia, y <strong>más de 90 ensayos aleatorios</strong> que midieron aprendizaje, verificados por EvidencIA (la mayoría sobre IA).</li>
+          <li data-i18n="res.mcp.f1"><strong>Más de 1.900 documentos</strong> en cuatro niveles de evidencia, y <strong>más de 100 ensayos aleatorios</strong> que midieron aprendizaje, verificados por EvidencIA (la mayoría sobre IA).</li>
           <li data-i18n="res.mcp.f2"><strong>Respuestas mejor sustentadas.</strong> En una evaluación ciega, las afirmaciones respaldadas por la evidencia pasaron de 45 a 87 de cada 100 en Claude, y de 56 a 85 en ChatGPT con búsqueda web.</li>
           <li data-i18n="res.mcp.f3"><strong>Gratis, sin cuenta y de sólo lectura.</strong> No recibe ni guarda datos personales.</li>
         </ul>
@@ -2175,6 +2242,13 @@
         </div>
 
         <p class="pub-fineprint" data-i18n="res.mcp.fine">Funciona en Claude, ChatGPT, Gemini y editores como VS Code o Cursor. Si tu institución no permite conectores, hay un paquete descargable con la misma evidencia.</p>
+      </article>
+
+      <article class="publication-card connector-card evals-card" id="evals">
+        <div class="pub-kicker" data-i18n="res.evals.kicker">En prueba · EvidencIA Evals</div>
+        <h3 class="pub-title" data-i18n="res.evals.title">Revisar una plataforma educativa con evidencia que se puede reabrir.</h3>
+        <p class="pub-hook" data-i18n="res.evals.hook">EvidencIA Evals recorre una plataforma de aprendizaje como lo haría un estudiante y entrega un diagnóstico en el que cada puntaje cita su evidencia: una captura y el texto de la página, guardados para poder revisarlos un año después. Lo que no se pudo observar se informa como no evaluado, nunca como un cero.</p>
+        <p class="pub-fineprint" data-i18n="res.evals.fine">Pensado para quienes compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados.</p>
       </article>
 
       <div id="papers-blocks"></div>
@@ -2199,7 +2273,7 @@
       <div class="placeholder-card study-proposal-card" style="margin-top: 48px;">
         <div class="ph-eyebrow" data-i18n="res.add.eyebrow">¿Quieres sumar un estudio?</div>
         <h3 data-i18n="res.add.h">Estamos sumando RCTs, ciencia cognitiva y evaluaciones de política pública.</h3>
-        <p data-i18n="res.add.p">Si conoces un estudio riguroso, empírico y con foco en IA + aprendizaje que debería estar aquí, mándanos el link. La base la curan los socios de la red.</p>
+        <p data-i18n="res.add.p">Si conoces un estudio riguroso, empírico y con foco en IA + aprendizaje que debería estar aquí, mándanos el link. La base la curan los socios de la red. Uno que todavía está en curso cuenta. Uno que no encontró nada cuenta doble.</p>
         <form id="study-proposal-form" class="study-proposal-form" novalidate>
           <div class="field-row">
             <div class="field">
@@ -2347,7 +2421,7 @@
           </svg>
           <span>Evidenc<b>IA</b></span>
         </div>
-        <p data-i18n="foot.about">Red latinoamericana de IA y ciencia del aprendizaje. Una alianza entre el Banco Mundial, MetaRed Global, Anthropic, IA.Edu Brasil, UPC, Universidad de Costa Rica y el Tec de Monterrey.</p>
+        <p data-i18n="foot.about">Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima, la Universidad de San Andrés y la Universidad de Costa Rica.</p>
       </div>
       <div>
         <h4 data-i18n="foot.explore">Explorar</h4>
@@ -2480,7 +2554,7 @@ const I18N = {
     'init.sv.desc': 'Una modernización de todo el sistema educativo, con la IA como acelerador. En escuelas del programa, estudiantes voluntarios superaron con amplitud el promedio nacional en PISA for Schools: 492 frente a 366 en lectura.',
     'init.sv.link': 'Conoce la iniciativa',
 
-    'conv.eyebrow': 'Próximas conversaciones',
+    'conv.eyebrow': 'Conversaciones',
     'conv.title': 'Donde la evidencia entra en debate.',
     'conv.lede': 'Investigadores, ministerios y profesionales del sector en diálogo público.',
     'conv.ph.eyebrow': 'Próximamente',
@@ -2536,12 +2610,12 @@ const I18N = {
     'pub.p2.cta.prog': 'Conoce el programa',
     'pub.p2.fine': 'Financiado por el Human Capital Project del Banco Mundial y el Microsoft AI Economy Institute. Registrado en el AEA RCT Registry, con paquete de reproducibilidad verificado.',
     'res.eyebrow': 'Base de evidencia',
-    'res.title': 'Investigación curada sobre IA y aprendizaje.',
-    'res.lede': 'Landscape de la evidencia programática y académica sobre IA y aprendizaje: incluye la serie del Banco Mundial — leída en 213 países en español, inglés, portugués y búlgaro — junto a los RCTs recientes y estudios de habilidades digitales. Se actualiza con cada edición.',
+    'res.title': 'Todo lo que sabemos sobre IA y aprendizaje, y cuánto peso puede cargar cada pieza.',
+    'res.lede': 'La base reúne más de 1.900 documentos de cuatro fuentes y se mantiene al día. Cubre todo el rango: ensayos aleatorios, cuasi experimentos, estudios descriptivos y las políticas y guías que escriben los países. También incluye ensayos rigurosos de lo que funciona sin IA, como la tutoría humana, el acompañamiento docente o la práctica de recuperación, como vara para medir a la IA.',
     'res.mcp.kicker': 'Nuevo · Conector para asistentes de IA',
     'res.mcp.title': 'Pregúntale a la evidencia desde Claude o ChatGPT.',
     'res.mcp.hook': 'El conector de EvidencIA lleva nuestra base a tu asistente de IA. Preguntas con tus palabras, por ejemplo <em>¿sirven los tutores de IA en secundaria?</em>, y la respuesta cita cada estudio con su enlace, dice qué tan sólida es la evidencia y avisa cuando no la hay para tu contexto.',
-    'res.mcp.f1': '<strong>Más de 1.700 documentos</strong> en cuatro niveles de evidencia, y <strong>más de 90 ensayos aleatorios</strong> que midieron aprendizaje, verificados por EvidencIA (la mayoría sobre IA).',
+    'res.mcp.f1': '<strong>Más de 1.900 documentos</strong> en cuatro niveles de evidencia, y <strong>más de 100 ensayos aleatorios</strong> que midieron aprendizaje, verificados por EvidencIA (la mayoría sobre IA).',
     'res.mcp.f2': '<strong>Respuestas mejor sustentadas.</strong> En una evaluación ciega, las afirmaciones respaldadas por la evidencia pasaron de 45 a 87 de cada 100 en Claude, y de 56 a 85 en ChatGPT con búsqueda web.',
     'res.mcp.f3': '<strong>Gratis, sin cuenta y de sólo lectura.</strong> No recibe ni guarda datos personales.',
     'res.mcp.cta1': 'Cómo conectarlo',
@@ -2556,7 +2630,7 @@ const I18N = {
     'res.comp.lib.cta': 'Explorar biblioteca →',
     'res.add.eyebrow': '¿Quieres sumar un estudio?',
     'res.add.h': 'Estamos sumando RCTs, ciencia cognitiva y evaluaciones de política pública.',
-    'res.add.p': 'Si conoces un estudio riguroso, empírico y con foco en IA + aprendizaje que debería estar aquí, mándanos el link. La base la curan los socios de la red.',
+    'res.add.p': 'Si conoces un estudio riguroso, empírico y con foco en IA + aprendizaje que debería estar aquí, mándanos el link. La base la curan los socios de la red. Uno que todavía está en curso cuenta. Uno que no encontró nada cuenta doble.',
     'res.add.cta': 'Proponer estudio',
     'res.add.name': 'Tu nombre',
     'res.add.email': 'Correo',
@@ -2594,11 +2668,34 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
-    'essay.p1': 'La IA puede ser excelente para el aprendizaje. También puede vaciarlo. Todo depende de cómo se use.',
-    'essay.p2': 'Cuando un tutor de IA está integrado a una secuencia pedagógica, entrenado para preguntar en vez de contestar y diseñado para llevar al estudiante a pensar, la evidencia muestra que puede mejorar el aprendizaje de forma significativa y a escala. Implementarlo bien es difícil, y la mayoría de los productos que hoy se ofrecen a ministerios y colegios no cumplen con esas condiciones.',
-    'essay.p3': 'Del otro lado, el uso libre de LLMs sin propósito pedagógico, o los tutores mal diseñados, se convierten en un atajo que reemplaza el pensamiento del estudiante. La tarea se termina más rápido, pero no hay aprendizaje. Es la razón por la que muchos colegios están volviendo al lápiz y el papel.',
-    'essay.p4': 'Y esta discusión ocurre mientras una porción grande de estudiantes latinoamericanos ni siquiera participa de ella, porque su escuela no tiene conexión o sus docentes carecen de habilidades digitales.',
-    'essay.p5': 'EvidencIA existe para acompañar a esos tomadores de decisión en un terreno movedizo. Conectamos a investigadores, ministerios de educación, universidades y empresas de tecnología alrededor de esa pregunta.',
+    'essay.net.h': 'Qué pasa en la red',
+    'essay.net.1': '<strong>Curamos la evidencia.</strong> Más de 1.900 documentos, clasificados según cuánto pueden sostener: ensayos rigurosos, estudios descriptivos y documentos de política.',
+    'essay.net.2': '<strong>Generamos evidencia juntos.</strong> Los socios hacen ensayos con escuelas y ministerios. En Lima, Eligiendo Mi Camino llega a más de 100 escuelas públicas y 6.000 estudiantes; unos 4.700 tienen un tutor de matemática con IA, evaluado con un ensayo aleatorio.',
+    'essay.net.3': '<strong>Llevamos la evidencia a quienes deciden</strong>, con un newsletter, seminarios abiertos y conversaciones públicas.',
+    'essay.net.4': '<strong>Construimos bienes públicos:</strong> un conector que lleva toda la base de evidencia a Claude, ChatGPT o Gemini, y EvidencIA Evals, que revisa plataformas educativas con evidencia que cualquiera puede verificar.',
+    'essay.how.h': 'Cómo funciona',
+    'essay.how.p': 'Sumarse es gratis y abierto, sin convenios que firmar. Los socios cuentan lo que están haciendo y participan en las conversaciones que les importan. Las colaboraciones más valiosas nacen de los propios socios.',
+    'conv.ife.kicker': 'Próximo · Lanzamiento regional',
+    'conv.ife.title': 'Aprender de verdad. Qué IA sí, qué IA no.',
+    'conv.ife.desc': 'El lanzamiento regional de EvidencIA, en una sesión plenaria de la Conferencia Internacional de Innovación Educativa (IFE) del Tecnológico de Monterrey. Gobiernos, universidades, laboratorios de IA y ciencia del aprendizaje en la misma mesa, para discutir con evidencia qué usos de la IA ayudan a aprender.',
+    'conv.ife.when.val': 'Jueves 28 de enero de 2027',
+    'conv.ife.where.val': 'Conferencia IFE 2027<br>Tecnológico de Monterrey, México',
+    'conv.ife.tbc': 'Resto del panel por anunciar',
+    'conv.past.h': 'Conversaciones anteriores',
+    'res.lvl.h': 'Cada documento lleva un nivel según cuánto peso puede cargar:',
+    'res.lvl.1': '<strong>Nivel 1.</strong> Ensayo aleatorio que midió aprendizaje con una prueba sin IA, con las cifras verificadas por EvidencIA.',
+    'res.lvl.2': '<strong>Nivel 2.</strong> Mide un efecto, con límites: un cuasi experimento, un resultado que no es aprendizaje, o cifras que no verificamos una por una.',
+    'res.lvl.3': '<strong>Nivel 3.</strong> Describe o encuentra asociaciones: sirve para entender el uso y el contexto, no para afirmar que algo mejora el aprendizaje.',
+    'res.lvl.4': '<strong>Nivel 4.</strong> Políticas, guías, marcos, blogs y opiniones: sirven para diseñar y decidir, no son evidencia de un efecto.',
+    'res.lvl.note': 'Un blog y un ensayo aleatorio pueden responder la misma pregunta, y solo uno debería mover una decisión.',
+    'res.evals.kicker': 'En prueba · EvidencIA Evals',
+    'res.evals.title': 'Revisar una plataforma educativa con evidencia que se puede reabrir.',
+    'res.evals.hook': 'EvidencIA Evals recorre una plataforma de aprendizaje como lo haría un estudiante y entrega un diagnóstico en el que cada puntaje cita su evidencia: una captura y el texto de la página, guardados para poder revisarlos un año después. Lo que no se pudo observar se informa como no evaluado, nunca como un cero.',
+    'res.evals.fine': 'Pensado para quienes compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados.',
+    'essay.p1': 'Un espacio donde investigadores, universidades, gobiernos, empresas de tecnología y escuelas se juntan alrededor de una pregunta: ¿bajo qué condiciones la IA ayuda a aprender?',
+    'essay.p2': 'Hoy cada uno trabaja por su lado. Los investigadores producen evidencia, muchas veces cuando las decisiones ya se tomaron. Las universidades forman docentes y construyen herramientas, pero pocas veces trabajan dentro de la escuela pública. Los gobiernos deciden por millones de estudiantes antes de que exista la evidencia. Las empresas construyen productos que no pueden evaluar solas. Las escuelas ven lo que de verdad pasa en el aula, pero casi nunca se les pregunta.',
+    'essay.p3': 'EvidencIA los sienta en la misma mesa.',
+    'essay.p4': 'La pregunta no es si la IA funciona. La misma tecnología puede duplicar el aprendizaje o vaciarlo, y la diferencia está en el diseño, en los docentes y en las instituciones. Ningún actor puede responderla solo.',
 
     'nlp.eyebrow': 'Cómo se ve el newsletter',
     'nlp.title': 'Evidencia, no ruido.',
@@ -2624,7 +2721,7 @@ const I18N = {
 
     'part.eyebrow': 'Quiénes están construyendo esto',
     'part.title': 'Una alianza.',
-    'part.lede': 'EvidencIA es una red de socios que aportan evidencia, alcance regional y conexión con los tomadores de decisión. Estamos invitando a más universidades líderes a co-liderar desde el inicio.',
+    'part.lede': 'EvidencIA es una red de socios que aportan evidencia, alcance regional y conexión con quienes toman decisiones.',
     'part.g.wb': 'Convoca',
     'part.g.labs': 'Laboratorios de IA y tecnología',
     'part.g.uni': 'Universidades y redes',
@@ -2639,8 +2736,8 @@ const I18N = {
     'part.upc': 'Universidad Peruana de Ciencias Aplicadas.',
     'part.ucr': 'Centro de Evaluación Académica.',
     'part.tec': 'Instituto para el Futuro de la Educación.',
-    'part.invite.h': 'Invitando a co-liderar.',
-    'part.invite.p': 'Universidades, ministerios y empresas de México, Chile, Colombia, Brasil y Argentina que quieran dar forma a esta red desde el inicio. Buscamos socios — no participantes pasivos.',
+    'part.invite.h': 'Súmate a la red.',
+    'part.invite.p': 'Universidades, ministerios, empresas y escuelas de toda América Latina. Es gratis y sin convenios: basta con contar qué están haciendo y sumarse a las conversaciones.',
     'part.invite.cta': 'Conversemos',
 
     'join.eyebrow': 'Súmate a EvidencIA',
@@ -2680,7 +2777,7 @@ const I18N = {
     'join.partner.message': 'Mensaje (opcional)',
     'join.partner.submit': 'Iniciar conversación',
 
-    'foot.about': 'Red latinoamericana de IA y ciencia del aprendizaje. Una alianza entre el Banco Mundial, MetaRed Global, Anthropic, IA.Edu Brasil, UPC, Universidad de Costa Rica y el Tec de Monterrey.',
+    'foot.about': 'Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima, la Universidad de San Andrés y la Universidad de Costa Rica.',
     'foot.explore': 'Explorar',
     'foot.l1': 'El problema', 'foot.l2': 'Qué construimos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Socios',
     'foot.join': 'Súmate',
@@ -2779,7 +2876,7 @@ const I18N = {
     'init.sv.desc': 'A whole-system modernization of education, with AI as an accelerator. In program schools, volunteer students far outscored the national average on PISA for Schools: 492 versus 366 in reading.',
     'init.sv.link': 'Explore the initiative',
 
-    'conv.eyebrow': 'Upcoming conversations',
+    'conv.eyebrow': 'Conversations',
     'conv.title': 'Where evidence enters the debate.',
     'conv.lede': 'Researchers, ministries and practitioners in public dialogue.',
     'conv.ph.eyebrow': 'Coming soon',
@@ -2835,12 +2932,12 @@ const I18N = {
     'pub.p2.cta.prog': 'See the program',
     'pub.p2.fine': 'Funded by the Human Capital Project of the World Bank and the Microsoft AI Economy Institute. Registered in the AEA RCT Registry, with a verified reproducibility package.',
     'res.eyebrow': 'Evidence base',
-    'res.title': 'Curated research on AI and learning.',
-    'res.lede': 'A landscape of the programmatic and academic evidence on AI and learning: the World Bank series — read across 213 countries in Spanish, English, Portuguese and Bulgarian — alongside recent RCTs and digital-skills studies. Updated with every edition.',
+    'res.title': 'Everything we know about AI and learning, and how much weight each piece can carry.',
+    'res.lede': 'The base holds more than 1,900 documents, gathered from four sources and kept current. It covers the full range: randomized trials, quasi-experiments, descriptive studies, and the policies and guides that countries are writing. It also includes rigorous trials of what works without AI, such as human tutoring, teacher coaching and retrieval practice, as a yardstick for AI.',
     'res.mcp.kicker': 'New · Connector for AI assistants',
     'res.mcp.title': 'Ask the evidence from Claude or ChatGPT.',
     'res.mcp.hook': 'The EvidencIA connector brings our evidence base into your AI assistant. Ask in your own words, for example <em>do AI tutors work in secondary school?</em>, and the answer cites every study with its link, says how solid the evidence is, and tells you when there is none for your context.',
-    'res.mcp.f1': '<strong>Over 1,700 documents</strong> across four levels of evidence, and <strong>over 90 randomized trials</strong> that measured learning, verified by EvidencIA (most of them on AI).',
+    'res.mcp.f1': '<strong>Over 1,900 documents</strong> across four levels of evidence, and <strong>over 100 randomized trials</strong> that measured learning, verified by EvidencIA (most of them on AI).',
     'res.mcp.f2': '<strong>Better-supported answers.</strong> In a blind evaluation, claims supported by the evidence rose from 45 to 87 out of 100 for Claude, and from 56 to 85 for ChatGPT with web search.',
     'res.mcp.f3': '<strong>Free, no account, read-only.</strong> It neither receives nor stores personal data.',
     'res.mcp.cta1': 'How to connect it',
@@ -2855,7 +2952,7 @@ const I18N = {
     'res.comp.lib.cta': 'Explore the library →',
     'res.add.eyebrow': 'Want to add a study?',
     'res.add.h': 'We\'re adding RCTs, cognitive-science principles and policy evaluations.',
-    'res.add.p': 'If you know of a rigorous, empirical study focused on AI + learning that should live here, send us the link. The base is curated by the network partners.',
+    'res.add.p': 'If you know of a rigorous, empirical study focused on AI + learning that should live here, send us the link. The base is curated by the network partners. One that’s still running counts. One that found nothing counts double.',
     'res.add.cta': 'Propose a study',
     'res.add.name': 'Your name',
     'res.add.email': 'Email',
@@ -2893,11 +2990,34 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
-    'essay.p1': 'AI can be excellent for learning. It can also hollow it out. Everything depends on how it is used.',
-    'essay.p2': 'When an AI tutor is integrated into a pedagogical sequence, trained to ask rather than answer, and designed to push the student to think, the evidence shows it can improve learning significantly and at scale. Getting the implementation right is hard, and most of the products sold today to ministries and schools do not meet those conditions.',
-    'essay.p3': 'On the other side, unguided use of LLMs, or poorly designed tutors, become a shortcut that replaces the student\'s thinking. The task gets done faster, but no learning takes place. It is the reason many schools are returning to pencil and paper.',
-    'essay.p4': 'And this debate is happening while a large share of Latin American students do not even take part in it, because their schools have no connectivity or their teachers lack digital skills.',
-    'essay.p5': 'EvidencIA exists to accompany decision-makers on that shifting ground. We connect researchers, ministries of education, universities and technology companies around that question.',
+    'essay.net.h': 'What happens in the network',
+    'essay.net.1': '<strong>We curate the evidence.</strong> More than 1,900 resources, classified by how much they can carry: rigorous studies, descriptive work and policy documents.',
+    'essay.net.2': '<strong>We generate evidence together.</strong> Members run trials with schools and ministries. In Lima, Eligiendo Mi Camino reaches more than 100 public schools and 6,000 students; about 4,700 of them have an AI math tutor, evaluated with a randomized trial.',
+    'essay.net.3': '<strong>We bring it to the people who decide</strong>, through a newsletter, open seminars and public conversations.',
+    'essay.net.4': '<strong>We build public goods:</strong> a connector that brings the whole evidence base into Claude, ChatGPT or Gemini, and EvidencIA Evals, which reviews learning platforms with evidence anyone can check.',
+    'essay.how.h': 'How it works',
+    'essay.how.p': 'Membership is free and open, with no agreements to sign. Members share what they’re doing and join the conversations that matter to them. The most valuable collaborations come from the members themselves.',
+    'conv.ife.kicker': 'Coming up · Regional launch',
+    'conv.ife.title': 'Real learning. Which AI helps, which does not.',
+    'conv.ife.desc': 'EvidencIA’s regional launch, in a plenary session of the International Conference on Educational Innovation (IFE) at Tecnológico de Monterrey. Governments, universities, AI labs and learning science at the same table, discussing with evidence which uses of AI help students learn.',
+    'conv.ife.when.val': 'Thursday, 28 January 2027',
+    'conv.ife.where.val': 'IFE Conference 2027<br>Tecnológico de Monterrey, Mexico',
+    'conv.ife.tbc': 'More panelists to be announced',
+    'conv.past.h': 'Past conversations',
+    'res.lvl.h': 'Each document carries a level for how much weight it can bear:',
+    'res.lvl.1': '<strong>Level 1.</strong> A randomized trial that measured learning with a test taken without AI, with figures checked by EvidencIA.',
+    'res.lvl.2': '<strong>Level 2.</strong> Measures an effect, with limits: a quasi-experiment, an outcome other than learning, or figures we have not checked one by one.',
+    'res.lvl.3': '<strong>Level 3.</strong> Describes or finds associations: useful to understand use and context, not to claim that something improves learning.',
+    'res.lvl.4': '<strong>Level 4.</strong> Policies, guides, frameworks, blogs and opinion: useful to design and decide, not evidence of an effect.',
+    'res.lvl.note': 'A blog post and a randomized trial will both answer your question, and only one should move a decision.',
+    'res.evals.kicker': 'In testing · EvidencIA Evals',
+    'res.evals.title': 'Reviewing a learning platform with evidence you can reopen.',
+    'res.evals.hook': 'EvidencIA Evals walks through a learning platform the way a student would and returns a diagnosis in which every score cites its evidence: a screenshot and the page text, stored so they can be reopened a year later. What could not be observed is reported as not evaluated, never as a zero.',
+    'res.evals.fine': 'Built for those who buy or fund platforms with public money and later have to defend the decision. It is being tested with platforms in the region; no results are published yet.',
+    'essay.p1': 'A space where researchers, universities, governments, technology companies and schools come together around one question: under what conditions does AI help students learn?',
+    'essay.p2': 'Today each of them works on its own. Researchers produce evidence, often after decisions have been made. Universities train teachers and build tools, but seldom work inside public schools. Governments decide for millions of students before the evidence exists. Companies build products they can’t evaluate alone. Schools see what really happens in the classroom, but are rarely asked.',
+    'essay.p3': 'EvidencIA puts them in the same room.',
+    'essay.p4': 'The question isn’t whether AI works. The same technology can double learning or hollow it out, and the difference is in the design, the teachers and the institutions. No single actor can answer that alone.',
 
     'nlp.eyebrow': 'What the newsletter looks like',
     'nlp.title': 'Evidence, not noise.',
@@ -2923,7 +3043,7 @@ const I18N = {
 
     'part.eyebrow': 'Who is building this',
     'part.title': 'An alliance.',
-    'part.lede': 'EvidencIA is a network of partners contributing evidence, regional reach, and a direct line to decision-makers. We are inviting more leading institutions to co-lead from the start.',
+    'part.lede': 'EvidencIA is a network of partners contributing evidence, regional reach, and a direct line to decision-makers.',
     'part.g.wb': 'Convener',
     'part.g.labs': 'AI labs and technology',
     'part.g.uni': 'Universities and networks',
@@ -2938,8 +3058,8 @@ const I18N = {
     'part.upc': 'Universidad Peruana de Ciencias Aplicadas.',
     'part.ucr': 'Centro de Evaluación Académica.',
     'part.tec': 'Instituto para el Futuro de la Educación.',
-    'part.invite.h': 'Inviting co-leaders.',
-    'part.invite.p': 'Universities, ministries and companies in Mexico, Chile, Colombia, Brazil and Argentina that want to shape this network from the start. We\'re looking for partners — not passive participants.',
+    'part.invite.h': 'Join the network.',
+    'part.invite.p': 'Universities, ministries, companies and schools from across Latin America. It is free, with no agreements to sign: share what you are doing and join the conversations.',
     'part.invite.cta': 'Let\'s talk',
 
     'join.eyebrow': 'Join EvidencIA',
@@ -2979,7 +3099,7 @@ const I18N = {
     'join.partner.message': 'Message (optional)',
     'join.partner.submit': 'Start the conversation',
 
-    'foot.about': 'The Latin American network on AI and the science of learning. An alliance among the World Bank, MetaRed Global, Anthropic, IA.Edu Brasil, UPC, Universidad de Costa Rica, and Tec de Monterrey.',
+    'foot.about': 'The Latin American network on AI and the science of learning. An alliance convened by the World Bank with Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima, Universidad de San Andrés and Universidad de Costa Rica.',
     'foot.explore': 'Explore',
     'foot.l1': 'The problem', 'foot.l2': 'What we build', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partners',
     'foot.join': 'Join',
@@ -3078,7 +3198,7 @@ const I18N = {
     'init.sv.desc': 'Uma modernização de todo o sistema educacional, com a IA como aceleradora. Em escolas do programa, estudantes voluntários superaram com folga a média nacional no PISA for Schools: 492 contra 366 em leitura.',
     'init.sv.link': 'Conheça a iniciativa',
 
-    'conv.eyebrow': 'Próximas conversas',
+    'conv.eyebrow': 'Conversas',
     'conv.title': 'Onde a evidência entra em debate.',
     'conv.lede': 'Pesquisadores, ministérios e praticantes em diálogo público.',
     'conv.ph.eyebrow': 'Em breve',
@@ -3134,12 +3254,12 @@ const I18N = {
     'pub.p2.cta.prog': 'Conheça o programa',
     'pub.p2.fine': 'Financiado pelo Human Capital Project do Banco Mundial e pelo Microsoft AI Economy Institute. Registrado no AEA RCT Registry, com pacote de reprodutibilidade verificado.',
     'res.eyebrow': 'Base de evidência',
-    'res.title': 'Pesquisa curada sobre IA e aprendizagem.',
-    'res.lede': 'Landscape da evidência programática e acadêmica sobre IA e aprendizagem: a série do Banco Mundial — lida em 213 países em espanhol, inglês, português e búlgaro — junto a RCTs recentes e estudos de habilidades digitais. Atualiza-se a cada edição.',
+    'res.title': 'Tudo o que sabemos sobre IA e aprendizagem, e quanto peso cada peça pode sustentar.',
+    'res.lede': 'A base reúne mais de 1.900 documentos de quatro fontes e é mantida atualizada. Cobre todo o espectro: ensaios randomizados, quase experimentos, estudos descritivos e as políticas e guias que os países estão escrevendo. Também inclui ensaios rigorosos do que funciona sem IA, como a tutoria humana, o acompanhamento docente e a prática de recuperação, como régua para medir a IA.',
     'res.mcp.kicker': 'Novo · Conector para assistentes de IA',
     'res.mcp.title': 'Pergunte à evidência pelo Claude ou pelo ChatGPT.',
     'res.mcp.hook': 'O conector da EvidencIA leva a nossa base ao seu assistente de IA. Você pergunta com suas palavras, por exemplo <em>tutores de IA funcionam no ensino médio?</em>, e a resposta cita cada estudo com seu link, diz quão sólida é a evidência e avisa quando não há evidência para o seu contexto.',
-    'res.mcp.f1': '<strong>Mais de 1.700 documentos</strong> em quatro níveis de evidência, e <strong>mais de 90 ensaios randomizados</strong> que mediram aprendizagem, verificados pela EvidencIA (a maioria sobre IA).',
+    'res.mcp.f1': '<strong>Mais de 1.900 documentos</strong> em quatro níveis de evidência, e <strong>mais de 100 ensaios randomizados</strong> que mediram aprendizagem, verificados pela EvidencIA (a maioria sobre IA).',
     'res.mcp.f2': '<strong>Respostas mais bem fundamentadas.</strong> Em uma avaliação cega, as afirmações sustentadas pela evidência passaram de 45 para 87 em cada 100 no Claude, e de 56 para 85 no ChatGPT com busca na web.',
     'res.mcp.f3': '<strong>Gratuito, sem conta e somente leitura.</strong> Não recebe nem guarda dados pessoais.',
     'res.mcp.cta1': 'Como conectar',
@@ -3154,7 +3274,7 @@ const I18N = {
     'res.comp.lib.cta': 'Explorar biblioteca →',
     'res.add.eyebrow': 'Quer adicionar um estudo?',
     'res.add.h': 'Estamos adicionando RCTs, ciência cognitiva e avaliações de políticas públicas.',
-    'res.add.p': 'Se conhece um estudo rigoroso, empírico e com foco em IA + aprendizagem que deveria estar aqui, envie o link. A base é curada pelos parceiros da rede.',
+    'res.add.p': 'Se conhece um estudo rigoroso, empírico e com foco em IA + aprendizagem que deveria estar aqui, envie o link. A base é curada pelos parceiros da rede. Um que ainda está em andamento conta. Um que não encontrou nada conta em dobro.',
     'res.add.cta': 'Propor estudo',
     'res.add.name': 'Seu nome',
     'res.add.email': 'Email',
@@ -3192,11 +3312,34 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
-    'essay.p1': 'A IA pode ser excelente para a aprendizagem. Também pode esvaziá-la. Tudo depende de como é usada.',
-    'essay.p2': 'Quando um tutor de IA está integrado a uma sequência pedagógica, treinado para perguntar em vez de responder e desenhado para levar o estudante a pensar, a evidência mostra que pode melhorar a aprendizagem de forma significativa e em escala. Implementar bem é difícil, e a maioria dos produtos oferecidos hoje a ministérios e escolas não cumpre essas condições.',
-    'essay.p3': 'Do outro lado, o uso livre de LLMs sem propósito pedagógico, ou tutores mal desenhados, tornam-se um atalho que substitui o pensamento do estudante. A tarefa termina mais rápido, mas não há aprendizagem. É a razão pela qual muitas escolas estão voltando ao lápis e papel.',
-    'essay.p4': 'E esse debate acontece enquanto uma parcela grande de estudantes latino-americanos sequer participa dele, porque suas escolas não têm conectividade ou seus professores carecem de habilidades digitais.',
-    'essay.p5': 'A EvidencIA existe para acompanhar esses tomadores de decisão em um terreno movediço. Conectamos pesquisadores, ministérios da educação, universidades e empresas de tecnologia em torno dessa pergunta.',
+    'essay.net.h': 'O que acontece na rede',
+    'essay.net.1': '<strong>Fazemos a curadoria da evidência.</strong> Mais de 1.900 documentos, classificados pelo peso que podem sustentar: estudos rigorosos, trabalhos descritivos e documentos de política.',
+    'essay.net.2': '<strong>Geramos evidência juntos.</strong> Os membros fazem ensaios com escolas e ministérios. Em Lima, o Eligiendo Mi Camino chega a mais de 100 escolas públicas e 6.000 estudantes; cerca de 4.700 deles têm um tutor de matemática com IA, avaliado com um ensaio randomizado.',
+    'essay.net.3': '<strong>Levamos a evidência a quem decide</strong>, com uma newsletter, seminários abertos e conversas públicas.',
+    'essay.net.4': '<strong>Construímos bens públicos:</strong> um conector que leva toda a base de evidência ao Claude, ChatGPT ou Gemini, e o EvidencIA Evals, que revisa plataformas educacionais com evidência que qualquer pessoa pode verificar.',
+    'essay.how.h': 'Como funciona',
+    'essay.how.p': 'Participar é gratuito e aberto, sem acordos para assinar. Os membros contam o que estão fazendo e participam das conversas que lhes interessam. As colaborações mais valiosas nascem dos próprios membros.',
+    'conv.ife.kicker': 'Em breve · Lançamento regional',
+    'conv.ife.title': 'Aprender de verdade. Que IA sim, que IA não.',
+    'conv.ife.desc': 'O lançamento regional da EvidencIA, em uma sessão plenária da Conferência Internacional de Inovação Educativa (IFE) do Tecnológico de Monterrey. Governos, universidades, laboratórios de IA e ciência da aprendizagem na mesma mesa, para discutir com evidência quais usos da IA ajudam a aprender.',
+    'conv.ife.when.val': 'Quinta-feira, 28 de janeiro de 2027',
+    'conv.ife.where.val': 'Conferência IFE 2027<br>Tecnológico de Monterrey, México',
+    'conv.ife.tbc': 'Demais painelistas a anunciar',
+    'conv.past.h': 'Conversas anteriores',
+    'res.lvl.h': 'Cada documento tem um nível conforme o peso que pode sustentar:',
+    'res.lvl.1': '<strong>Nível 1.</strong> Ensaio randomizado que mediu aprendizagem com uma prova sem IA, com os números verificados pela EvidencIA.',
+    'res.lvl.2': '<strong>Nível 2.</strong> Mede um efeito, com limites: um quase experimento, um resultado que não é aprendizagem, ou números que não verificamos um a um.',
+    'res.lvl.3': '<strong>Nível 3.</strong> Descreve ou encontra associações: serve para entender o uso e o contexto, não para afirmar que algo melhora a aprendizagem.',
+    'res.lvl.4': '<strong>Nível 4.</strong> Políticas, guias, marcos, blogs e opiniões: servem para desenhar e decidir, não são evidência de um efeito.',
+    'res.lvl.note': 'Um blog e um ensaio randomizado podem responder à mesma pergunta, e só um deveria mover uma decisão.',
+    'res.evals.kicker': 'Em teste · EvidencIA Evals',
+    'res.evals.title': 'Revisar uma plataforma educacional com evidência que pode ser reaberta.',
+    'res.evals.hook': 'O EvidencIA Evals percorre uma plataforma de aprendizagem como faria um estudante e entrega um diagnóstico em que cada pontuação cita sua evidência: uma captura de tela e o texto da página, guardados para serem revistos um ano depois. O que não pôde ser observado é informado como não avaliado, nunca como zero.',
+    'res.evals.fine': 'Pensado para quem compra ou financia plataformas com dinheiro público e depois precisa defender a decisão. Está em teste com plataformas da região; ainda não publicamos resultados.',
+    'essay.p1': 'Um espaço onde pesquisadores, universidades, governos, empresas de tecnologia e escolas se reúnem em torno de uma pergunta: em que condições a IA ajuda os estudantes a aprender?',
+    'essay.p2': 'Hoje cada um trabalha por conta própria. Os pesquisadores produzem evidência, muitas vezes depois que as decisões já foram tomadas. As universidades formam professores e criam ferramentas, mas raramente trabalham dentro da escola pública. Os governos decidem por milhões de estudantes antes que a evidência exista. As empresas criam produtos que não conseguem avaliar sozinhas. As escolas veem o que realmente acontece em sala de aula, mas quase nunca são consultadas.',
+    'essay.p3': 'A EvidencIA coloca todos na mesma mesa.',
+    'essay.p4': 'A pergunta não é se a IA funciona. A mesma tecnologia pode dobrar a aprendizagem ou esvaziá-la, e a diferença está no desenho, nos professores e nas instituições. Nenhum ator consegue responder sozinho.',
 
     'nlp.eyebrow': 'Como é a newsletter',
     'nlp.title': 'Evidência, não ruído.',
@@ -3222,7 +3365,7 @@ const I18N = {
 
     'part.eyebrow': 'Quem está construindo isto',
     'part.title': 'Uma aliança.',
-    'part.lede': 'A EvidencIA é uma rede de parceiros que aportam evidência, alcance regional e conexão direta com tomadores de decisão. Estamos convidando mais instituições líderes a co-liderar desde o início.',
+    'part.lede': 'A EvidencIA é uma rede de parceiros que contribuem com evidência, alcance regional e conexão com quem toma decisões.',
     'part.g.wb': 'Convoca',
     'part.g.labs': 'Laboratórios de IA e tecnologia',
     'part.g.uni': 'Universidades e redes',
@@ -3237,8 +3380,8 @@ const I18N = {
     'part.upc': 'Universidad Peruana de Ciencias Aplicadas.',
     'part.ucr': 'Centro de Evaluación Académica.',
     'part.tec': 'Instituto para el Futuro de la Educación.',
-    'part.invite.h': 'Convidando a co-liderar.',
-    'part.invite.p': 'Universidades, ministérios e empresas do México, Chile, Colômbia, Brasil e Argentina que queiram dar forma a esta rede desde o início. Buscamos parceiros — não participantes passivos.',
+    'part.invite.h': 'Junte-se à rede.',
+    'part.invite.p': 'Universidades, ministérios, empresas e escolas de toda a América Latina. É gratuito e sem acordos para assinar: basta contar o que estão fazendo e participar das conversas.',
     'part.invite.cta': 'Vamos conversar',
 
     'join.eyebrow': 'Junte-se à EvidencIA',
@@ -3278,7 +3421,7 @@ const I18N = {
     'join.partner.message': 'Mensagem (opcional)',
     'join.partner.submit': 'Iniciar a conversa',
 
-    'foot.about': 'Rede latino-americana de IA e ciência da aprendizagem. Uma aliança entre o Banco Mundial, MetaRed Global, Anthropic, IA.Edu Brasil, UPC, Universidad de Costa Rica e Tec de Monterrey.',
+    'foot.about': 'Rede latino-americana de IA e ciência da aprendizagem. Uma aliança convocada pelo Banco Mundial com Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima, Universidad de San Andrés e Universidad de Costa Rica.',
     'foot.explore': 'Explorar',
     'foot.l1': 'O problema', 'foot.l2': 'O que construímos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Parceiros',
     'foot.join': 'Junte-se',
@@ -3377,7 +3520,7 @@ const I18N = {
     'init.sv.desc': 'Une modernisation de l’ensemble du système éducatif, avec l’IA comme accélérateur. Dans les écoles du programme, des élèves volontaires ont largement dépassé la moyenne nationale à l’évaluation PISA for Schools : 492 contre 366 en lecture.',
     'init.sv.link': 'Découvrir l’initiative',
 
-    'conv.eyebrow': 'Prochaines conversations',
+    'conv.eyebrow': 'Conversations',
     'conv.title': 'Là où les données probantes entrent dans le débat.',
     'conv.lede': 'Chercheurs, ministères et professionnels du secteur en dialogue public.',
     'conv.ph.eyebrow': 'Bientôt',
@@ -3433,12 +3576,12 @@ const I18N = {
     'pub.p2.cta.prog': 'Découvrir le programme',
     'pub.p2.fine': 'Financé par le Human Capital Project de la Banque mondiale et le Microsoft AI Economy Institute. Enregistré dans l’AEA RCT Registry, avec un dossier de reproductibilité vérifié.',
     'res.eyebrow': 'Base de données probantes',
-    'res.title': 'Une sélection de recherches sur l’IA et l’apprentissage.',
-    'res.lede': 'Un panorama des données probantes sur l’IA et l’apprentissage, issues des programmes comme de la recherche universitaire : il comprend la série de la Banque mondiale, lue dans 213 pays en espagnol, anglais, portugais et bulgare, ainsi que les essais randomisés récents et les études sur les compétences numériques. Mis à jour à chaque numéro.',
+    'res.title': 'Tout ce que nous savons sur l’IA et l’apprentissage, et le poids que chaque élément peut porter.',
+    'res.lede': 'La base réunit plus de 1 900 documents issus de quatre sources et tenus à jour. Elle couvre tout l’éventail : essais randomisés, quasi-expériences, études descriptives, et les politiques et guides que rédigent les pays. Elle inclut aussi des essais rigoureux sur ce qui fonctionne sans IA, comme le tutorat humain, l’accompagnement des enseignants ou la pratique de récupération, pour servir d’étalon à l’IA.',
     'res.mcp.kicker': 'Nouveau · Connecteur pour assistants d’IA',
     'res.mcp.title': 'Interrogez les données probantes depuis Claude ou ChatGPT.',
     'res.mcp.hook': 'Le connecteur d’EvidencIA apporte notre base à votre assistant d’IA. Vous posez vos questions avec vos propres mots, par exemple <em>les tuteurs IA sont-ils efficaces au secondaire ?</em>, et la réponse cite chaque étude avec son lien, indique la solidité des données et vous prévient lorsqu’il n’en existe pas pour votre contexte.',
-    'res.mcp.f1': '<strong>Plus de 1 700 documents</strong> répartis sur quatre niveaux de preuve, et <strong>plus de 90 essais randomisés</strong> ayant mesuré les apprentissages, vérifiés par EvidencIA (la plupart sur l’IA).',
+    'res.mcp.f1': '<strong>Plus de 1 900 documents</strong> répartis sur quatre niveaux de preuve, et <strong>plus de 100 essais randomisés</strong> ayant mesuré les apprentissages, vérifiés par EvidencIA (la plupart sur l’IA).',
     'res.mcp.f2': '<strong>Des réponses mieux étayées.</strong> Lors d’une évaluation à l’aveugle, les affirmations appuyées par les données sont passées de 45 à 87 sur 100 avec Claude, et de 56 à 85 avec ChatGPT doté de la recherche web.',
     'res.mcp.f3': '<strong>Gratuit, sans compte et en lecture seule.</strong> Il ne reçoit ni ne conserve aucune donnée personnelle.',
     'res.mcp.cta1': 'Comment le connecter',
@@ -3453,7 +3596,7 @@ const I18N = {
     'res.comp.lib.cta': 'Explorer la bibliothèque →',
     'res.add.eyebrow': 'Vous souhaitez proposer une étude ?',
     'res.add.h': 'Nous ajoutons des essais randomisés, des travaux de sciences cognitives et des évaluations de politiques publiques.',
-    'res.add.p': 'Si vous connaissez une étude rigoureuse et empirique, centrée sur l’IA et l’apprentissage, qui devrait figurer ici, envoyez-nous le lien. La base est constituée par les partenaires du réseau.',
+    'res.add.p': 'Si vous connaissez une étude rigoureuse et empirique, centrée sur l’IA et l’apprentissage, qui devrait figurer ici, envoyez-nous le lien. La base est constituée par les partenaires du réseau. Une étude encore en cours compte. Une étude qui n’a rien trouvé compte double.',
     'res.add.cta': 'Proposer une étude',
     'res.add.name': 'Votre nom',
     'res.add.email': 'Courriel',
@@ -3491,11 +3634,34 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
-    'essay.p1': 'L’IA peut être excellente pour l’apprentissage. Elle peut aussi le vider de sa substance. Tout dépend de la façon dont on l’utilise.',
-    'essay.p2': 'Lorsqu’un tuteur IA est intégré à une séquence pédagogique, entraîné à poser des questions plutôt qu’à répondre et conçu pour amener l’élève à réfléchir, les données montrent qu’il peut améliorer l’apprentissage de manière significative et à grande échelle. Bien le mettre en œuvre est difficile, et la plupart des produits proposés aujourd’hui aux ministères et aux écoles ne remplissent pas ces conditions.',
-    'essay.p3': 'À l’inverse, l’usage libre des LLM sans visée pédagogique, tout comme les tuteurs mal conçus, devient un raccourci qui remplace la réflexion de l’élève. La tâche est terminée plus vite, mais il n’y a pas d’apprentissage. C’est la raison pour laquelle de nombreuses écoles reviennent au papier et au crayon.',
-    'essay.p4': 'Et ce débat a lieu alors qu’une grande partie des élèves latino-américains n’y participe même pas, parce que leur école n’a pas de connexion ou que leurs enseignants manquent de compétences numériques.',
-    'essay.p5': 'EvidencIA existe pour accompagner ces décideurs sur un terrain mouvant. Nous relions chercheurs, ministères de l’éducation, universités et entreprises technologiques autour de cette question.',
+    'essay.net.h': 'Ce qui se passe dans le réseau',
+    'essay.net.1': '<strong>Nous sélectionnons les données probantes.</strong> Plus de 1 900 documents, classés selon le poids qu’ils peuvent porter : études rigoureuses, travaux descriptifs et documents de politique.',
+    'essay.net.2': '<strong>Nous produisons des données probantes ensemble.</strong> Les membres mènent des essais avec des écoles et des ministères. À Lima, Eligiendo Mi Camino touche plus de 100 écoles publiques et 6 000 élèves ; environ 4 700 d’entre eux ont un tuteur de mathématiques avec IA, évalué par un essai randomisé.',
+    'essay.net.3': '<strong>Nous les portons auprès de ceux qui décident</strong>, avec une newsletter, des séminaires ouverts et des conversations publiques.',
+    'essay.net.4': '<strong>Nous construisons des biens publics :</strong> un connecteur qui apporte toute la base de données probantes dans Claude, ChatGPT ou Gemini, et EvidencIA Evals, qui examine les plateformes éducatives avec des preuves que chacun peut vérifier.',
+    'essay.how.h': 'Comment ça marche',
+    'essay.how.p': 'L’adhésion est gratuite et ouverte, sans convention à signer. Les membres partagent ce qu’ils font et rejoignent les conversations qui les intéressent. Les collaborations les plus précieuses naissent des membres eux-mêmes.',
+    'conv.ife.kicker': 'À venir · Lancement régional',
+    'conv.ife.title': 'Apprendre pour de vrai. Quelle IA aide, laquelle non.',
+    'conv.ife.desc': 'Le lancement régional d’EvidencIA, lors d’une séance plénière de la Conférence internationale sur l’innovation éducative (IFE) du Tecnológico de Monterrey. Gouvernements, universités, laboratoires d’IA et science de l’apprentissage autour de la même table, pour discuter avec des données probantes des usages de l’IA qui aident à apprendre.',
+    'conv.ife.when.val': 'Jeudi 28 janvier 2027',
+    'conv.ife.where.val': 'Conférence IFE 2027<br>Tecnológico de Monterrey, Mexique',
+    'conv.ife.tbc': 'Autres intervenants à annoncer',
+    'conv.past.h': 'Conversations précédentes',
+    'res.lvl.h': 'Chaque document porte un niveau selon le poids qu’il peut porter :',
+    'res.lvl.1': '<strong>Niveau 1.</strong> Essai randomisé qui a mesuré l’apprentissage par un test passé sans IA, avec des chiffres vérifiés par EvidencIA.',
+    'res.lvl.2': '<strong>Niveau 2.</strong> Mesure un effet, avec des limites : une quasi-expérience, un résultat autre que l’apprentissage, ou des chiffres que nous n’avons pas vérifiés un par un.',
+    'res.lvl.3': '<strong>Niveau 3.</strong> Décrit ou trouve des associations : utile pour comprendre l’usage et le contexte, pas pour affirmer qu’une chose améliore l’apprentissage.',
+    'res.lvl.4': '<strong>Niveau 4.</strong> Politiques, guides, cadres, blogs et tribunes : utiles pour concevoir et décider, ce ne sont pas des preuves d’un effet.',
+    'res.lvl.note': 'Un billet de blog et un essai randomisé peuvent répondre à la même question, et un seul devrait faire pencher une décision.',
+    'res.evals.kicker': 'En test · EvidencIA Evals',
+    'res.evals.title': 'Examiner une plateforme éducative avec des preuves que l’on peut rouvrir.',
+    'res.evals.hook': 'EvidencIA Evals parcourt une plateforme d’apprentissage comme le ferait un élève et rend un diagnostic où chaque note cite sa preuve : une capture d’écran et le texte de la page, conservés pour pouvoir être rouverts un an plus tard. Ce qui n’a pas pu être observé est signalé comme non évalué, jamais comme un zéro.',
+    'res.evals.fine': 'Conçu pour ceux qui achètent ou financent des plateformes avec de l’argent public et doivent ensuite défendre leur décision. En test avec des plateformes de la région ; aucun résultat n’est encore publié.',
+    'essay.p1': 'Un espace où chercheurs, universités, gouvernements, entreprises technologiques et écoles se réunissent autour d’une question : dans quelles conditions l’IA aide-t-elle les élèves à apprendre ?',
+    'essay.p2': 'Aujourd’hui, chacun travaille de son côté. Les chercheurs produisent des données probantes, souvent après que les décisions ont été prises. Les universités forment des enseignants et créent des outils, mais travaillent rarement dans l’école publique. Les gouvernements décident pour des millions d’élèves avant que les données probantes n’existent. Les entreprises créent des produits qu’elles ne peuvent pas évaluer seules. Les écoles voient ce qui se passe vraiment en classe, mais on les consulte rarement.',
+    'essay.p3': 'EvidencIA les réunit autour de la même table.',
+    'essay.p4': 'La question n’est pas de savoir si l’IA fonctionne. La même technologie peut doubler l’apprentissage ou le vider de sa substance, et la différence tient à la conception, aux enseignants et aux institutions. Aucun acteur ne peut y répondre seul.',
 
     'nlp.eyebrow': 'À quoi ressemble la newsletter',
     'nlp.title': 'Des données probantes, pas du bruit.',
@@ -3521,7 +3687,7 @@ const I18N = {
 
     'part.eyebrow': 'Qui construit ce projet',
     'part.title': 'Une alliance.',
-    'part.lede': 'EvidencIA est un réseau de partenaires qui apportent des données probantes, une portée régionale et un lien avec les décideurs. Nous invitons d’autres universités de premier plan à en assurer la codirection dès le départ.',
+    'part.lede': 'EvidencIA est un réseau de partenaires qui apportent des données probantes, une portée régionale et un lien direct avec les décideurs.',
     'part.g.wb': 'Convoque',
     'part.g.labs': 'Laboratoires d’IA et technologie',
     'part.g.uni': 'Universités et réseaux',
@@ -3536,8 +3702,8 @@ const I18N = {
     'part.upc': 'Universidad Peruana de Ciencias Aplicadas.',
     'part.ucr': 'Centro de Evaluación Académica.',
     'part.tec': 'Instituto para el Futuro de la Educación.',
-    'part.invite.h': 'Nous vous invitons à codiriger.',
-    'part.invite.p': 'Universités, ministères et entreprises du Mexique, du Chili, de Colombie, du Brésil et d’Argentine qui souhaitent façonner ce réseau dès le départ. Nous cherchons des partenaires, pas des participants passifs.',
+    'part.invite.h': 'Rejoignez le réseau.',
+    'part.invite.p': 'Universités, ministères, entreprises et écoles de toute l’Amérique latine. C’est gratuit et sans convention à signer : il suffit de partager ce que vous faites et de rejoindre les conversations.',
     'part.invite.cta': 'Parlons-en',
 
     'join.eyebrow': 'Rejoignez EvidencIA',
@@ -3577,7 +3743,7 @@ const I18N = {
     'join.partner.message': 'Message (facultatif)',
     'join.partner.submit': 'Engager la conversation',
 
-    'foot.about': 'Réseau latino-américain sur l’IA et la science de l’apprentissage. Une alliance entre la Banque mondiale, MetaRed Global, Anthropic, IA.Edu Brasil, l’UPC, l’Universidad de Costa Rica et le Tec de Monterrey.',
+    'foot.about': 'Réseau latino-américain sur l’IA et la science de l’apprentissage. Une alliance réunie par la Banque mondiale avec Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, le Tec de Monterrey, l’UPC, l’Universidad de Lima, l’Universidad de San Andrés et l’Universidad de Costa Rica.',
     'foot.explore': 'Explorer',
     'foot.l1': 'Le problème', 'foot.l2': 'Ce que nous construisons', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partenaires',
     'foot.join': 'Rejoignez-nous',
