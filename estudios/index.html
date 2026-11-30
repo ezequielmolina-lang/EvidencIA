@@ -33,6 +33,12 @@ section.metodo > div:has(h2[data-t="d_tit"]), section.metodo > div:has(h2[data-t
 .sitio-lang button { background:transparent; border:0; cursor:pointer; font:500 13.5px Inter, system-ui, sans-serif; color:#6A6F7C; padding:4px 6px; }
 .sitio-lang button.on { color:#14171F; font-weight:700; }
 </style>
+<script>if (/[?&]embed=1/.test(location.search)) document.documentElement.classList.add('embebido');</script>
+<style>
+html.embebido .sitio-barra, html.embebido header, html.embebido .lectura, html.embebido section.metodo { display:none !important; }
+html.embebido .envoltura { padding-top: 18px; }
+html.embebido .controles { position: static !important; }
+</style>
 </head><body>
 <div class="sitio-barra"><a class="sitio-marca" href="../"><svg viewBox="0 0 130 60" width="46" height="22" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#14171F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#A8701A" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a><div class="sitio-der"><div class="sitio-lang" role="group" aria-label="Idioma"><button type="button" data-l="es">ES</button><button type="button" data-l="en">EN</button></div><a class="sitio-volver" href="../#evidencia">← redevidencia.org</a></div></div>
 

@@ -2186,6 +2186,16 @@
   .sw-dot.out { opacity: 0 !important; transform: none !important; transition: opacity 1.2s ease !important; }
   .sw-dot.reset { transition: none !important; }
   .sw-avg { transition: opacity 1.2s ease; }
+
+  /* Evidencia con la revisión embebida; la base en Conector (30-nov) */
+  .ev-live .brief-card { margin-top: clamp(40px, 4vw, 64px); }
+  .ev-live .review-card { margin-top: clamp(56px, 6vw, 96px); }
+  .rv-embed-p { font-size: 17px; color: var(--ink-mute); margin: 24px 0 12px; }
+  .rv-embed { border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; height: min(1100px, 92vh); background: #FFF; }
+  .rv-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .rv-full { margin-top: 14px; }
+  #evidencia .base-grid { margin-top: 12px; }
+  .cxb-k { font-size: 14px !important; color: var(--ink) !important; margin-bottom: 20px; }
 </style>
 </head>
 <body>
@@ -2240,7 +2250,7 @@
     <div class="container">
       <nav class="map tabmap" aria-label="Secciones">
         <a href="#red"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
-        <a href="#evidencia"><div class="pic" style="background-image:url(img/fotos/papers-neutro.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="nav.research">Evidencia</div><div class="name" data-i18n="tc.ev.t">Más de 1.900 documentos, cada uno con su nivel</div></div></a>
+        <a href="#evidencia"><div class="pic" style="background-image:url(img/fotos/papers-neutro.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="nav.research">Evidencia</div><div class="name" data-i18n="evh.h">Qué encontraron los ensayos sobre IA y aprendizaje.</div></div></a>
         <a href="#conector"><div class="pic" style="background-image:url(img/fotos/conector.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="cx.name">Conector de EvidencIA</div><div class="name" data-i18n="tc.cx.t">Pregúntale a tu IA y recibe la evidencia con su fuente</div></div></a>
         <a href="#evals"><div class="pic" style="background-image:url(img/fotos/cover-tutor.jpg);background-position:center 50%"></div><div class="txt"><div class="who">EvidencIA Evals</div><div class="name" data-i18n="tc.evals.t">Probar plataformas antes de que lleguen al aula</div></div></a>
         <a href="#iniciativas"><div class="pic" style="background-image:url(img/fotos/clase.jpg);background-position:center 40%"></div><div class="txt"><div class="who" data-i18n="nav.initiatives">Iniciativas</div><div class="name" data-i18n="band.init.h">Programas que ya están en las aulas.</div></div></a>
@@ -2332,7 +2342,7 @@
     <div class="container">
       <div class="section-eyebrow" data-i18n="next.eyebrow">Lo que viene</div>
       <div class="next-grid">
-        <a class="next-item" href="#publicaciones">
+        <a class="next-item" href="#brief">
           <div class="next-k" data-i18n="next.brief.k">Próximamente · Brief</div>
           <h3 data-i18n="next.brief.t">¿La IA ayuda a aprender? ¿Bajo qué condiciones?</h3>
           <p data-i18n="next.brief.p">Un brief corto que sale de la revisión sistemática viva de la red: cuándo la IA mejora el aprendizaje, cuándo lo daña y qué falta saber.</p>
@@ -2601,6 +2611,38 @@
   </section>
 
 
+  <section data-view="conector" class="cx-page">
+    <div class="container">
+      <div class="section-eyebrow cx-name" data-i18n="cx.name">Conector de EvidencIA</div>
+      <div class="conn-grid">
+      <article class="publication-card connector-card" id="conector">
+        <div class="pub-kicker" data-i18n="res.mcp.kicker">Nuevo · Conector para asistentes de IA</div>
+        <h3 class="pub-title" data-i18n="res.mcp.title">Pregúntale a la evidencia desde Claude, ChatGPT o Gemini.</h3>
+        <p class="pub-hook" data-i18n="res.mcp.hook">El conector de EvidencIA lleva nuestra base a tu asistente de IA. Preguntas con tus palabras, por ejemplo <em>¿sirven los tutores de IA en secundaria?</em>, y la respuesta cita cada estudio con su enlace, dice qué tan sólida es la evidencia y avisa cuando no la hay para tu contexto.</p>
+
+        <ul class="pub-findings">
+          <li data-i18n="res.mcp.f1"><strong>Más de 1.900 documentos</strong> en cuatro niveles de evidencia, y <strong>más de 100 ensayos aleatorios</strong> que midieron aprendizaje, verificados por EvidencIA (la mayoría sobre IA).</li>
+          <li data-i18n="res.mcp.f2"><strong>Respuestas mejor sustentadas.</strong> En una evaluación ciega, las afirmaciones respaldadas por la evidencia pasaron de 45 a 87 de cada 100 en Claude, y de 56 a 85 en ChatGPT con búsqueda web.</li>
+          <li data-i18n="res.mcp.f3"><strong>Gratis, sin cuenta y de sólo lectura.</strong> No recibe ni guarda datos personales.</li>
+        </ul>
+
+        <div class="pub-cta-row">
+          <a class="pub-cta pub-cta-primary" href="https://mcp.redevidencia.org/#conectar" target="_blank" rel="noopener"><span data-i18n="res.mcp.cta1">Cómo conectarlo</span> <span aria-hidden="true">→</span></a>
+          <a class="pub-cta pub-cta-secondary" href="https://mcp.redevidencia.org/#ejemplo" target="_blank" rel="noopener" data-i18n="res.mcp.cta2">Ver una respuesta de ejemplo</a>
+        </div>
+
+        <p class="pub-fineprint" data-i18n="res.mcp.fine">Funciona en Claude, ChatGPT, Gemini y editores como VS Code o Cursor. Si tu institución no permite conectores, hay un paquete descargable con la misma evidencia.</p>
+      </article>
+      <figure class="red-video">
+        <video controls playsinline preload="none" poster="img/video/evidencia-es.jpg" src="img/video/evidencia-es.mp4"
+          data-src-es="img/video/evidencia-es.mp4" data-src-en="img/video/evidencia-en.mp4"
+          data-poster-es="img/video/evidencia-es.jpg" data-poster-en="img/video/evidencia-en.jpg"></video>
+        <figcaption data-i18n="red.video.cap">Qué es EvidencIA, en un minuto.</figcaption>
+      </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- BASE DE EVIDENCIA -->
   <section data-view="evidencia" class="ev-live">
     <div class="container">
@@ -2614,6 +2656,31 @@
       </figure>
         <p class="section-lede chart-lede after" data-i18n="evh.p">Cada punto es uno de los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.</p>
         <a class="ev-live-link" href="estudios/" data-i18n="evh.link">Abrir la revisión sistemática viva</a>
+      <article class="publication-card review-card" id="revision-viva">
+        <div class="pub-kicker" data-i18n="rv.k">Nuevo · Revisión sistemática viva</div>
+        <h3 class="pub-title" data-i18n="rv.t">Todos los efectos sobre aprendizaje, comparables entre sí.</h3>
+        <p class="pub-hook" data-i18n="rv.hook">Cada estudio de la base que midió aprendizaje, con su efecto recalculado desde los números del paper con la regla de la revisión sistemática de la red. Se puede filtrar por tecnología, diseño, materia y nivel, y ver de dónde sale cada cifra: la página y la frase del paper.</p>
+        <ul class="pub-findings">
+          <li data-i18n="rv.f1"><strong>89 estudios</strong> de la base, cada uno con su nivel de evidencia.</li>
+          <li data-i18n="rv.f2"><strong>Viva:</strong> se actualiza a medida que entran estudios nuevos, y de aquí sale el próximo brief de EvidencIA.</li>
+          <li data-i18n="rv.f3"><strong>Se construye sobre</strong> la revisión sistemática de la red y el AI and Human Skill Atlas de Germán Reyes.</li>
+        </ul>
+        <div class="pub-cta-row"><a class="pub-cta pub-cta-primary" href="estudios/"><span data-i18n="evh.link">Abrir la revisión sistemática viva</span> <span aria-hidden="true">→</span></a></div>
+      </article>
+      <p class="rv-embed-p" data-i18n="rv.embed">Explora la revisión: filtra por tecnología, diseño, materia o nivel, y haz clic en un estudio para ver cómo se calculó su efecto.</p>
+      <div class="rv-embed"><iframe src="estudios/?embed=1" title="Revisión sistemática viva de EvidencIA" loading="lazy"></iframe></div>
+      <a class="ev-live-link rv-full" href="estudios/" data-i18n="rv.full">Abrir en pantalla completa</a>
+      <article class="publication-card brief-card" id="brief">
+        <div class="pub-kicker" data-i18n="next.brief.k">Próximamente · Brief</div>
+        <h3 class="pub-title" data-i18n="next.brief.t">¿La IA ayuda a aprender? ¿Bajo qué condiciones?</h3>
+        <p class="pub-hook" data-i18n="next.brief.p">Un brief corto que sale de la revisión sistemática viva de la red: cuándo la IA mejora el aprendizaje, cuándo lo daña y qué falta saber.</p>
+        <div class="pub-cta-row"><a class="pub-cta pub-cta-secondary" href="#newsletter" data-i18n="next.brief.cta">Recíbelo por el newsletter</a></div>
+      </article>
+    </div>
+  </section>
+  <section data-view="conector" id="evidencia">
+    <div class="container">
+      <div class="section-eyebrow cxb-k" data-i18n="cxb.k">La base del conector</div>
       <div class="base-grid">
         <div class="base-pic" role="img" aria-label="Celulares con estudios de la base de EvidencIA"></div>
         <div class="base-text">
@@ -2628,10 +2695,6 @@
         <p class="cats-src" data-i18n="cat.src">Base del conector de EvidencIA, corte del 16 de octubre de 2026.</p>
         </div>
       </div>
-    </div>
-  </section>
-  <section data-view="evidencia" id="evidencia">
-    <div class="container">
       <div class="section-eyebrow" data-i18n="res.eyebrow">Base de evidencia</div>
       <h2 class="section-title" data-i18n="res.title">Todo lo que sabemos sobre IA y aprendizaje, y cuánto peso puede cargar cada pieza.</h2>
       <p class="section-lede" data-i18n="res.lede">La base reúne más de 1.900 documentos de cuatro fuentes y se mantiene al día. Cubre todo el rango: ensayos aleatorios, cuasi experimentos, estudios descriptivos y las políticas y guías que escriben los países. También incluye ensayos rigurosos de lo que funciona sin IA, como la tutoría humana, el acompañamiento docente o la práctica de recuperación, como vara para medir a la IA.</p>
@@ -2647,17 +2710,6 @@
         <p class="evl-note" data-i18n="res.lvl.note">Un blog y un ensayo aleatorio pueden responder la misma pregunta, y solo uno debería mover una decisión.</p>
       </div>
 
-      <article class="publication-card review-card" id="revision-viva">
-        <div class="pub-kicker" data-i18n="rv.k">Nuevo · Revisión sistemática viva</div>
-        <h3 class="pub-title" data-i18n="rv.t">Todos los efectos sobre aprendizaje, comparables entre sí.</h3>
-        <p class="pub-hook" data-i18n="rv.hook">Cada estudio de la base que midió aprendizaje, con su efecto recalculado desde los números del paper con la regla de la revisión sistemática de la red. Se puede filtrar por tecnología, diseño, materia y nivel, y ver de dónde sale cada cifra: la página y la frase del paper.</p>
-        <ul class="pub-findings">
-          <li data-i18n="rv.f1"><strong>97 estudios</strong> de la base, cada uno con su nivel de evidencia.</li>
-          <li data-i18n="rv.f2"><strong>Viva:</strong> se actualiza a medida que entran estudios nuevos, y de aquí sale el próximo brief de EvidencIA.</li>
-          <li data-i18n="rv.f3"><strong>Se construye sobre</strong> la revisión sistemática de la red y el AI and Human Skill Atlas de Germán Reyes.</li>
-        </ul>
-        <div class="pub-cta-row"><a class="pub-cta pub-cta-primary" href="estudios/"><span data-i18n="evh.link">Abrir la revisión sistemática viva</span> <span aria-hidden="true">→</span></a></div>
-      </article>
 
 
       <div id="papers-blocks"></div>
@@ -2717,93 +2769,6 @@
     </div>
   </section>
 
-  <!-- PUBLICACIONES DE LA RED -->
-  <section data-view="evidencia" id="publicaciones">
-    <div class="container">
-      <div class="section-eyebrow" data-i18n="pub.eyebrow">Publicaciones de la red</div>
-      <h2 class="section-title" data-i18n="pub.title">Investigación propia con estándares de rigor.</h2>
-      <p class="section-lede" data-i18n="pub.lede">Papers, síntesis y meta-análisis producidos por los socios de la red. Aporte propio a la conversación regional, distinto en categoría de la curaduría de terceros que vive en la <a href="#evidencia">Base de evidencia</a>.</p>
-
-      <article class="publication-card brief-card">
-        <div class="pub-kicker" data-i18n="next.brief.k">Próximamente · Brief</div>
-        <h3 class="pub-title" data-i18n="next.brief.t">¿La IA ayuda a aprender? ¿Bajo qué condiciones?</h3>
-        <p class="pub-hook" data-i18n="next.brief.p">Un brief corto que sale de la revisión sistemática viva de la red: cuándo la IA mejora el aprendizaje, cuándo lo daña y qué falta saber.</p>
-        <div class="pub-cta-row"><a class="pub-cta pub-cta-secondary" href="#newsletter" data-i18n="next.brief.cta">Recíbelo por el newsletter</a></div>
-      </article>
-
-      <article class="publication-card">
-        <div class="pub-kicker" data-i18n="pub.p2.kicker">Policy Research Working Paper 11476 · Banco Mundial, octubre de 2026</div>
-        <h3 class="pub-title">Not Faster, but Better: Generative AI and Teacher Skill in Peru</h3>
-        <div class="pub-byline">Carla Z. Glave · Carolina Lopez · Ezequiel Molina · Román Andrés Zárate</div>
-        <p class="pub-hook" data-i18n="pub.p2.hook">Ensayo aleatorizado con <strong>1.269 docentes de 6to grado en 390 escuelas públicas de Lima</strong>. Un día de capacitación, una licencia de Copilot y ocho meses de seguimiento por WhatsApp elevan con fuerza el uso de la IA, pero <strong>no ahorran tiempo en ninguna de siete tareas centrales</strong>.</p>
-
-        <ul class="pub-findings">
-          <li data-i18n="pub.p2.f1"><strong>Mejores prompts:</strong> +0,29 puntos en una rúbrica de 5 basada en la capacitación y +0,38 en otra diseñada de forma independiente, ambas evaluadas a ciegas. La habilidad va más allá de lo enseñado.</li>
-          <li data-i18n="pub.p2.f2"><strong>Mejor juicio sobre la IA:</strong> 9,9 pp menos de probabilidad de evaluar mal un prompt débil y 6,7 pp menos de aceptar como buena una respuesta inadecuada.</li>
-          <li data-i18n="pub.p2.f3"><strong>Las brechas se achican:</strong> las mayores ganancias fueron para los docentes por encima de la mediana de edad, 54 años, que partían más atrás.</li>
-        </ul>
-
-        <div class="pub-cta-row">
-          <a class="pub-cta pub-cta-primary" href="https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf" target="_blank" rel="noopener"><span data-i18n="pub.p2.cta.paper">Leer el paper</span> <span aria-hidden="true">→</span></a>
-          <a class="pub-cta pub-cta-secondary" href="iniciativas/la-ia-en-el-aula.html" data-i18n="pub.p2.cta.prog">Conoce el programa</a>
-        </div>
-
-        <p class="pub-fineprint" data-i18n="pub.p2.fine">Financiado por el Human Capital Project del Banco Mundial y el Microsoft AI Economy Institute. Registrado en el AEA RCT Registry, con paquete de reproducibilidad verificado.</p>
-      </article>
-
-      <article class="publication-card">
-        <div class="pub-kicker" data-i18n="pub.p1.kicker">Documento de referencia · Informe sobre el Desarrollo Mundial 2026</div>
-        <h3 class="pub-title" data-i18n="pub.p1.title">¿Puede la EdTech cerrar las brechas de aprendizaje?</h3>
-        <div class="pub-byline" data-i18n="pub.p1.byline">Alegría Burneo Terán · Lelys Dinarte-Diaz · Carolina Lopez · Ezequiel Molina</div>
-        <p class="pub-hook" data-i18n="pub.p1.hook">Meta-análisis de <strong>191 tamaños de efecto de 14 estudios en diez economías</strong> que sobreviven a un filtro estricto: grupo de control puro, atrición &lt;30 %, instrumentos validados. De 4.117 registros revisados, solo esos 14 cumplen el estándar, <strong>ninguno en un país de bajos ingresos</strong>.</p>
-
-        <ul class="pub-findings">
-          <li data-i18n="pub.p1.f1"><strong>+0,125 SD</strong>, el efecto pooled de herramientas adaptativas y de IA, por encima de la mediana de 0,10 SD para intervenciones educativas evaluadas con RCT.</li>
-          <li data-i18n="pub.p1.f2"><strong>La IA generativa no supera</strong> al software adaptativo que reemplaza: +0,022 SD (SE 0,075). Solo 3 estudios evalúan herramientas generativas.</li>
-          <li data-i18n="pub.p1.f3"><strong>0 de 14 estudios en países de bajos ingresos</strong>; solo 2 reportan costos comparables: la promesa de "personalización a fracción del costo de la tutoría" casi nunca se ha medido junto al efecto que busca justificar.</li>
-        </ul>
-
-        <div class="pub-cta-row">
-          <a class="pub-cta pub-cta-primary" href="https://lnkd.in/g69U9nFg" target="_blank" rel="noopener"><span data-i18n="pub.p1.cta.paper">Leer el paper</span> <span aria-hidden="true">→</span></a>
-          <a class="pub-cta pub-cta-secondary" href="https://lnkd.in/g2kNYgDF" target="_blank" rel="noopener" data-i18n="pub.p1.cta.nb">Interrogar la evidencia con NotebookLM</a>
-        </div>
-
-        <p class="pub-fineprint" data-i18n="pub.p1.fine">La búsqueda cerró en mayo de 2026; trabajos posteriores no están incluidos. Contexto: el paper fue preparado como documento de referencia para el <em>Informe sobre el Desarrollo Mundial 2026, La promesa de la inteligencia artificial</em>.</p>
-      </article>
-    </div>
-  </section>
-
-  <section data-view="conector" class="cx-page">
-    <div class="container">
-      <div class="section-eyebrow cx-name" data-i18n="cx.name">Conector de EvidencIA</div>
-      <div class="conn-grid">
-      <article class="publication-card connector-card" id="conector">
-        <div class="pub-kicker" data-i18n="res.mcp.kicker">Nuevo · Conector para asistentes de IA</div>
-        <h3 class="pub-title" data-i18n="res.mcp.title">Pregúntale a la evidencia desde Claude, ChatGPT o Gemini.</h3>
-        <p class="pub-hook" data-i18n="res.mcp.hook">El conector de EvidencIA lleva nuestra base a tu asistente de IA. Preguntas con tus palabras, por ejemplo <em>¿sirven los tutores de IA en secundaria?</em>, y la respuesta cita cada estudio con su enlace, dice qué tan sólida es la evidencia y avisa cuando no la hay para tu contexto.</p>
-
-        <ul class="pub-findings">
-          <li data-i18n="res.mcp.f1"><strong>Más de 1.900 documentos</strong> en cuatro niveles de evidencia, y <strong>más de 100 ensayos aleatorios</strong> que midieron aprendizaje, verificados por EvidencIA (la mayoría sobre IA).</li>
-          <li data-i18n="res.mcp.f2"><strong>Respuestas mejor sustentadas.</strong> En una evaluación ciega, las afirmaciones respaldadas por la evidencia pasaron de 45 a 87 de cada 100 en Claude, y de 56 a 85 en ChatGPT con búsqueda web.</li>
-          <li data-i18n="res.mcp.f3"><strong>Gratis, sin cuenta y de sólo lectura.</strong> No recibe ni guarda datos personales.</li>
-        </ul>
-
-        <div class="pub-cta-row">
-          <a class="pub-cta pub-cta-primary" href="https://mcp.redevidencia.org/#conectar" target="_blank" rel="noopener"><span data-i18n="res.mcp.cta1">Cómo conectarlo</span> <span aria-hidden="true">→</span></a>
-          <a class="pub-cta pub-cta-secondary" href="https://mcp.redevidencia.org/#ejemplo" target="_blank" rel="noopener" data-i18n="res.mcp.cta2">Ver una respuesta de ejemplo</a>
-        </div>
-
-        <p class="pub-fineprint" data-i18n="res.mcp.fine">Funciona en Claude, ChatGPT, Gemini y editores como VS Code o Cursor. Si tu institución no permite conectores, hay un paquete descargable con la misma evidencia.</p>
-      </article>
-      <figure class="red-video">
-        <video controls playsinline preload="none" poster="img/video/evidencia-es.jpg" src="img/video/evidencia-es.mp4"
-          data-src-es="img/video/evidencia-es.mp4" data-src-en="img/video/evidencia-en.mp4"
-          data-poster-es="img/video/evidencia-es.jpg" data-poster-en="img/video/evidencia-en.jpg"></video>
-        <figcaption data-i18n="red.video.cap">Qué es EvidencIA, en un minuto.</figcaption>
-      </figure>
-      </div>
-    </div>
-  </section>
 
   <section data-view="evals" class="photo-band" aria-hidden="false">
     <img class="band-bg" src="img/fotos/cover-tutor.jpg" alt="" loading="lazy" style="object-position:center 50%" />
@@ -3322,6 +3287,9 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'rv.embed': 'Explora la revisión: filtra por tecnología, diseño, materia o nivel, y haz clic en un estudio para ver cómo se calculó su efecto.',
+    'rv.full': 'Abrir en pantalla completa',
+    'cxb.k': 'La base del conector',
     'evh.avg': 'Promedio',
     'nav.connector': 'Conector',
     'cx.name': 'Conector de EvidencIA',
@@ -3330,7 +3298,7 @@ const I18N = {
     'rv.k': 'Nuevo · Revisión sistemática viva',
     'rv.t': 'Todos los efectos sobre aprendizaje, comparables entre sí.',
     'rv.hook': 'Cada estudio de la base que midió aprendizaje, con su efecto recalculado desde los números del paper con la regla de la revisión sistemática de la red. Se puede filtrar por tecnología, diseño, materia y nivel, y ver de dónde sale cada cifra: la página y la frase del paper.',
-    'rv.f1': '<strong>97 estudios</strong> de la base, cada uno con su nivel de evidencia.',
+    'rv.f1': '<strong>89 estudios</strong> de la base, cada uno con su nivel de evidencia.',
     'rv.f2': '<strong>Viva:</strong> se actualiza a medida que entran estudios nuevos, y de aquí sale el próximo brief de EvidencIA.',
     'rv.f3': '<strong>Se construye sobre</strong> la revisión sistemática de la red y el AI and Human Skill Atlas de Germán Reyes.',
     'cat.k': 'Qué hay en la base',
@@ -3770,6 +3738,9 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'rv.embed': 'Explore the review: filter by technology, design, subject or level, and click a study to see how its effect was computed.',
+    'rv.full': 'Open full screen',
+    'cxb.k': 'The connector’s base',
     'evh.avg': 'Average',
     'nav.connector': 'Connector',
     'cx.name': 'EvidencIA Connector',
@@ -3778,7 +3749,7 @@ const I18N = {
     'rv.k': 'New · Living systematic review',
     'rv.t': 'Every learning effect, comparable across studies.',
     'rv.hook': 'Every study in the base that measured learning, with its effect recomputed from the paper’s own numbers using the rule of the network’s systematic review. You can filter by technology, design, subject and level, and see where each figure comes from: the page and the sentence in the paper.',
-    'rv.f1': '<strong>97 studies</strong> from the base, each with its level of evidence.',
+    'rv.f1': '<strong>89 studies</strong> from the base, each with its level of evidence.',
     'rv.f2': '<strong>Living:</strong> it is updated as new studies come in, and the next EvidencIA brief comes from it.',
     'rv.f3': '<strong>Built on</strong> the network’s systematic review and Germán Reyes’s AI and Human Skill Atlas.',
     'cat.k': 'What is in the base',
@@ -4218,6 +4189,9 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'rv.embed': 'Explore a revisão: filtre por tecnologia, desenho, matéria ou nível, e clique em um estudo para ver como seu efeito foi calculado.',
+    'rv.full': 'Abrir em tela cheia',
+    'cxb.k': 'A base do conector',
     'evh.avg': 'Média',
     'nav.connector': 'Conector',
     'cx.name': 'Conector da EvidencIA',
@@ -4226,7 +4200,7 @@ const I18N = {
     'rv.k': 'Novo · Revisão sistemática viva',
     'rv.t': 'Todos os efeitos sobre aprendizagem, comparáveis entre si.',
     'rv.hook': 'Cada estudo da base que mediu aprendizagem, com seu efeito recalculado a partir dos números do paper com a regra da revisão sistemática da rede. Dá para filtrar por tecnologia, desenho, matéria e nível, e ver de onde sai cada número: a página e a frase do paper.',
-    'rv.f1': '<strong>97 estudos</strong> da base, cada um com seu nível de evidência.',
+    'rv.f1': '<strong>89 estudos</strong> da base, cada um com seu nível de evidência.',
     'rv.f2': '<strong>Viva:</strong> é atualizada à medida que entram estudos novos, e daqui sai o próximo brief da EvidencIA.',
     'rv.f3': '<strong>Construída sobre</strong> a revisão sistemática da rede e o AI and Human Skill Atlas de Germán Reyes.',
     'cat.k': 'O que há na base',
@@ -4666,6 +4640,9 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'rv.embed': 'Explorez la revue : filtrez par technologie, conception, matière ou niveau, et cliquez sur une étude pour voir comment son effet a été calculé.',
+    'rv.full': 'Ouvrir en plein écran',
+    'cxb.k': 'La base du connecteur',
     'evh.avg': 'Moyenne',
     'nav.connector': 'Connecteur',
     'cx.name': 'Connecteur EvidencIA',
@@ -4674,7 +4651,7 @@ const I18N = {
     'rv.k': 'Nouveau · Revue systématique vivante',
     'rv.t': 'Tous les effets sur l’apprentissage, comparables entre eux.',
     'rv.hook': 'Chaque étude de la base qui a mesuré l’apprentissage, avec son effet recalculé à partir des chiffres de l’article selon la règle de la revue systématique du réseau. On peut filtrer par technologie, conception, matière et niveau, et voir d’où vient chaque chiffre : la page et la phrase de l’article.',
-    'rv.f1': '<strong>97 études</strong> de la base, chacune avec son niveau de preuve.',
+    'rv.f1': '<strong>89 études</strong> de la base, chacune avec son niveau de preuve.',
     'rv.f2': '<strong>Vivante :</strong> elle est mise à jour à mesure que de nouvelles études arrivent, et la prochaine note d’EvidencIA en est tirée.',
     'rv.f3': '<strong>Elle s’appuie sur</strong> la revue systématique du réseau et l’AI and Human Skill Atlas de Germán Reyes.',
     'cat.k': 'Ce que contient la base',
