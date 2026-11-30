@@ -67,3 +67,7 @@ h1 em, .section-title em { font-style: italic; font-weight: 400; color: inherit;
 
 /* recuadros de imágenes en blanco, no gris */
 .hero-image { background: #FFFFFF !important; border: 1px solid var(--rule); }
+
+/* acento azul; el logo sigue dorado (30-nov) */
+:root { --gold: #1D4ED8; --gold-deep: #1E3A8A; }
+.brand b, .brand-word b { color: #A8701A !important; }
