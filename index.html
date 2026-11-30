@@ -1807,8 +1807,7 @@
 
   /* Pestañas (30-nov) */
   section[id], [id].form-card, #conector { scroll-margin-top: 88px; }
-  body.tabs section[data-view] { display: none; }
-  body.tabs section[data-view].view-on { display: block; }
+  body.tabs section[data-view]:not(.view-on) { display: none; }
   .nav-links .tab { position: relative; padding: 6px 2px; font-size: 14px; color: var(--ink-mute); }
   .nav-links .tab.active { color: var(--ink); }
   .nav-links .tab.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: var(--gold); }
@@ -1852,6 +1851,44 @@
     .next-item, .next-item + .next-item { padding: 24px 0; border-right: 0; border-bottom: 1px solid var(--rule); }
     .ev-step, .ev-step + .ev-step { padding: 20px 0; border-left: 0; border-bottom: 1px solid var(--rule); }
   }
+
+  /* Fotos a todo el ancho (30-nov) */
+  .hero-photo-full { position: relative; min-height: min(86vh, 820px); display: flex; align-items: flex-end; padding: 0 0 72px; color: #FFF; overflow: hidden; background: #111; }
+  .hero-photo-full .hero-bg, .photo-band .band-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+  .hero-photo-full::before, .photo-band::before { content: ""; position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(90deg, rgba(10,10,14,.78) 0%, rgba(10,10,14,.45) 45%, rgba(10,10,14,.05) 75%), linear-gradient(0deg, rgba(10,10,14,.55) 0%, rgba(10,10,14,0) 45%); }
+  .hero-inner, .band-inner { position: relative; z-index: 2; }
+  .hero-photo-full .eyebrow { color: #F1C34A; font-family: var(--mono); font-size: 12px; letter-spacing: .14em; }
+  .hero-photo-full h1 { color: #FFF; font-family: var(--display); font-weight: 700; letter-spacing: -0.035em; font-size: clamp(38px, 4.6vw, 66px); line-height: 1.02; max-width: 20ch; margin: 16px 0 20px; }
+  .hero-photo-full h1 b { color: #F1C34A; font-weight: 700; }
+  .hero-photo-full .lede { color: rgba(255,255,255,.88); font-size: clamp(17px, 1.4vw, 19px); max-width: 48ch; margin-bottom: 28px; }
+  .hero-photo-full .btn-primary { background: #FFF; color: #111; }
+  .hero-photo-full .btn-primary:hover { background: #F1C34A; color: #111; }
+  .hero-photo-full .btn-secondary { color: #FFF; border-color: rgba(255,255,255,.6); background: transparent; }
+  .hero-photo-full .btn-secondary:hover { background: #FFF; color: #111; }
+  .hero-credit { position: absolute; right: 28px; bottom: 20px; z-index: 2; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; color: rgba(255,255,255,.6); text-transform: uppercase; }
+  .hero-after { padding: 56px 0 88px; border-top: 0; }
+  .hero-after .hero-meta { margin-top: 0; border-top: 1px solid var(--ink); }
+  .hero-after .stat .num { font-family: var(--display); font-weight: 700; font-size: 44px; color: var(--ink); }
+  .hero-after .stat .lbl { color: var(--ink-mute); }
+  .hero-after .map a { background: #FFF; border: 1px solid var(--rule); color: var(--ink); }
+  .hero-after .map a:hover { border-color: var(--ink); }
+  .hero-after .map .pic { aspect-ratio: 4 / 3; background-color: var(--bg-soft); }
+  .hero-after .map .who { color: var(--gold-deep); }
+  .photo-band { position: relative; min-height: min(62vh, 560px); display: flex; align-items: flex-end; padding: 0 0 56px; border-top: 0; color: #FFF; overflow: hidden; background: #111; }
+  .band-k { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: #F1C34A; margin-bottom: 12px; }
+  .band-h { font-family: var(--display); font-weight: 700; letter-spacing: -0.03em; font-size: clamp(30px, 3.8vw, 54px); line-height: 1.05; max-width: 20ch; color: #FFF; }
+  .photo-band + section { border-top: 0; }
+  @media (max-width: 700px) {
+    .hero-photo-full { min-height: 88vh; padding-bottom: 48px; }
+    .hero-photo-full .hero-bg { object-position: 62% 30%; }
+    .hero-photo-full::before, .photo-band::before { background: linear-gradient(0deg, rgba(10,10,14,.88) 0%, rgba(10,10,14,.5) 55%, rgba(10,10,14,.15) 100%); }
+    .hero-credit { display: none; }
+    .photo-band { min-height: 46vh; padding-bottom: 36px; }
+  }
+  .band-right .band-inner { display: flex; flex-direction: column; align-items: flex-end; text-align: right; }
+  .band-right::before { background: linear-gradient(270deg, rgba(10,10,14,.8) 0%, rgba(10,10,14,.45) 45%, rgba(10,10,14,.05) 75%), linear-gradient(0deg, rgba(10,10,14,.5) 0%, rgba(10,10,14,0) 45%) !important; }
+  @media (max-width: 700px) { .band-right .band-inner { align-items: flex-start; text-align: left; } }
 </style>
 </head>
 <body>
@@ -1886,10 +1923,9 @@
 <main id="top">
 
   <!-- HERO -->
-  <section data-view="inicio" id="inicio" class="hero hero-dark" style="border-top: 0;">
-    <div class="container">
-      <div class="hero-grid">
-      <div class="hero-copy">
+  <section data-view="inicio" id="inicio" class="hero hero-photo-full" style="border-top: 0;">
+    <img class="hero-bg" src="img/fotos/mate-docente.jpg" alt="" width="2000" height="1125" fetchpriority="high" />
+    <div class="container hero-inner">
       <div class="eyebrow" data-i18n="hero.eyebrow">Red Latinoamericana de IA y Aprendizaje</div>
       <h1>
         <span data-i18n="hero.h1a">Qué IA ayuda a aprender,</span><br/>
@@ -1900,13 +1936,11 @@
         <a class="btn btn-primary btn-arrow" href="#newsletter" data-i18n="hero.cta1">Suscríbete al newsletter</a>
         <a class="btn btn-secondary" href="#sumarte" data-i18n="hero.cta2">Súmate como socio</a>
       </div>
-      </div>
-      <figure class="hero-photo">
-        <img src="img/la-ia-en-el-aula-docentes.jpg" alt="Docentes de Lima sostienen la guía La IA en el Aula: tu aliada pedagógica" width="931" height="981" />
-        <figcaption data-i18n="hero.photo">Docentes de Lima en el lanzamiento de La IA en el Aula.</figcaption>
-      </figure>
-      </div>
-
+    </div>
+    <div class="hero-credit" data-i18n="hero.photo">Una docente y un estudiante en un colegio público de Lima.</div>
+  </section>
+  <section data-view="inicio" class="hero-after">
+    <div class="container">
       <div class="hero-meta">
         <div class="stat">
           <div class="num" data-num="total">1912</div>
@@ -1921,12 +1955,11 @@
           <div class="lbl" data-i18n="hero.stat4">idiomas: ES · EN · PT · FR</div>
         </div>
       </div>
-
       <nav class="map" aria-label="Iniciativas">
         <a href="iniciativas/el-director-libre.html"><div class="pic" style="background-image:url(mk/img/cover-director-libre.jpg);background-position:center 20%"></div><div class="txt"><div class="who" data-i18n="map.dl">Directores escolares</div><div class="name">El Director LIBRE</div></div></a>
-        <a href="iniciativas/la-ia-en-el-aula.html"><div class="pic" style="background-image:url(mk/img/cover-teach.jpg)"></div><div class="txt"><div class="who" data-i18n="map.aula">Docentes</div><div class="name">La IA en el Aula · Teach + IA</div></div></a>
+        <a href="iniciativas/la-ia-en-el-aula.html"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="map.aula">Docentes</div><div class="name">La IA en el Aula · Teach + IA</div></div></a>
         <a href="iniciativas/eligiendo-mi-camino.html"><video class="pic" autoplay muted loop playsinline preload="metadata" poster="img/gallito-v2.png" style="width:100%;object-fit:cover;background:#e9e2d2"><source src="img/gallito-v2.mp4" type="video/mp4"></video><div class="txt"><div class="who" data-i18n="map.emc">Estudiantes</div><div class="name">Eligiendo Mi Camino</div></div></a>
-        <a href="iniciativas/el-salvador.html"><div class="pic" style="background-image:url(mk/img/cover-el-salvador.jpg)"></div><div class="txt"><div class="who" data-i18n="map.sv">Sistemas educativos</div><div class="name">El Salvador</div></div></a>
+        <a href="iniciativas/el-salvador.html"><div class="pic" style="background-image:url(img/fotos/card-el-salvador.jpg);background-position:center"></div><div class="txt"><div class="who" data-i18n="map.sv">Sistemas educativos</div><div class="name">El Salvador</div></div></a>
         <a href="#evidencia"><div class="pic" style="background-image:url(mk/img/cover-papers.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="map.ev">La evidencia</div><div class="name" data-i18n="map.ev.name">Base de evidencia</div></div></a>
       </nav>
     </div>
@@ -1934,6 +1967,13 @@
 
   <!-- PROBLEMA -->
   <!-- EPIGRAPH -->
+  <section data-view="red" class="photo-band band-right" aria-hidden="false">
+    <img class="band-bg" src="img/fotos/alumna-red.jpg" alt="" loading="lazy" style="object-position:center 28%" />
+    <div class="container band-inner">
+      <div class="band-k" data-i18n="nav.network">La red</div>
+      <h2 class="band-h" data-i18n="band.red.h">Investigadores, gobiernos, universidades, empresas y escuelas en la misma mesa.</h2>
+    </div>
+  </section>
   <section data-view="red" id="red" class="epigraph" style="border-top: 0;">
     <div class="container">
       <blockquote>
@@ -2308,6 +2348,13 @@
   </section>
 
   <!-- INICIATIVAS -->
+  <section data-view="iniciativas" class="photo-band" aria-hidden="false">
+    <img class="band-bg" src="img/fotos/clase.jpg" alt="" loading="lazy" style="object-position:center 40%" />
+    <div class="container band-inner">
+      <div class="band-k" data-i18n="nav.initiatives">Iniciativas</div>
+      <h2 class="band-h" data-i18n="band.init.h">Programas que ya están en las aulas.</h2>
+    </div>
+  </section>
   <section data-view="iniciativas" id="iniciativas">
     <div class="container">
       <div class="section-eyebrow" data-i18n="init.eyebrow">Iniciativas</div>
@@ -2388,6 +2435,13 @@
 
 
   <!-- BASE DE EVIDENCIA -->
+  <section data-view="evidencia" class="photo-band" aria-hidden="false">
+    <img class="band-bg" src="img/fotos/sesion.jpg" alt="" loading="lazy" style="object-position:center 45%" />
+    <div class="container band-inner">
+      <div class="band-k" data-i18n="nav.research">Evidencia</div>
+      <h2 class="band-h" data-i18n="band.ev.h">Más de 1.900 documentos, cada uno con su nivel de evidencia.</h2>
+    </div>
+  </section>
   <section data-view="evidencia" id="evidencia">
     <div class="container">
       <div class="section-eyebrow" data-i18n="res.eyebrow">Base de evidencia</div>
@@ -2538,6 +2592,13 @@
     </div>
   </section>
 
+  <section data-view="evals" class="photo-band" aria-hidden="false">
+    <img class="band-bg" src="img/fotos/cover-tutor.jpg" alt="" loading="lazy" style="object-position:center 50%" />
+    <div class="container band-inner">
+      <div class="band-k" data-i18n="nav.evals">Evals</div>
+      <h2 class="band-h" data-i18n="band.evals.h">Cada puntaje, con su evidencia.</h2>
+    </div>
+  </section>
   <section data-view="evals" id="evals" class="evals-page">
     <div class="container">
       <div class="section-eyebrow" data-i18n="res.evals.kicker">En prueba · EvidencIA Evals</div>
@@ -2923,6 +2984,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'band.ev.h': 'Más de 1.900 documentos, cada uno con su nivel de evidencia.',
+    'band.evals.h': 'Cada puntaje, con su evidencia.',
+    'band.init.h': 'Programas que ya están en las aulas.',
+    'band.red.h': 'Investigadores, gobiernos, universidades, empresas y escuelas en la misma mesa.',
     'nav.home': 'Inicio',
     'nav.evals': 'Evals',
     'nav.network': 'La red',
@@ -2953,7 +3018,7 @@ const I18N = {
     'ev.r2': '<strong>Una corrida no es unanimidad.</strong> El informe dice cuántas corridas hubo y no afirma más de lo que ellas sostienen.',
     'ev.r3': '<strong>Nada con consecuencias reales sin una firma.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere la autorización de una persona.',
     'ev.cta': '¿Quieres evaluar una plataforma? Escríbenos',
-    'hero.photo': 'Docentes de Lima en el lanzamiento de La IA en el Aula.',
+    'hero.photo': 'Una docente y un estudiante en un colegio público de Lima.',
     'map.dl': 'Directores escolares',
     'map.aula': 'Docentes',
     'map.emc': 'Estudiantes',
@@ -3321,6 +3386,10 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'band.ev.h': 'More than 1,900 documents, each with its level of evidence.',
+    'band.evals.h': 'Every score, with its evidence.',
+    'band.init.h': 'Programs already in classrooms.',
+    'band.red.h': 'Researchers, governments, universities, companies and schools at the same table.',
     'nav.home': 'Home',
     'nav.evals': 'Evals',
     'nav.network': 'The network',
@@ -3351,7 +3420,7 @@ const I18N = {
     'ev.r2': '<strong>One run is not consensus.</strong> The report says how many runs there were and claims no more than they support.',
     'ev.r3': '<strong>Nothing with real consequences without a signature.</strong> Using real data from minors, writing to real accounts or moving money requires a person’s authorization.',
     'ev.cta': 'Want to evaluate a platform? Write to us',
-    'hero.photo': 'Lima teachers at the launch of La IA en el Aula.',
+    'hero.photo': 'A teacher and a student in a public school in Lima.',
     'map.dl': 'School leaders',
     'map.aula': 'Teachers',
     'map.emc': 'Students',
@@ -3719,6 +3788,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'band.ev.h': 'Mais de 1.900 documentos, cada um com seu nível de evidência.',
+    'band.evals.h': 'Cada pontuação, com sua evidência.',
+    'band.init.h': 'Programas que já estão nas salas de aula.',
+    'band.red.h': 'Pesquisadores, governos, universidades, empresas e escolas na mesma mesa.',
     'nav.home': 'Início',
     'nav.evals': 'Evals',
     'nav.network': 'A rede',
@@ -3749,7 +3822,7 @@ const I18N = {
     'ev.r2': '<strong>Uma rodada não é unanimidade.</strong> O relatório diz quantas rodadas houve e não afirma mais do que elas sustentam.',
     'ev.r3': '<strong>Nada com consequências reais sem uma assinatura.</strong> Usar dados reais de menores, escrever em contas reais ou movimentar dinheiro exige a autorização de uma pessoa.',
     'ev.cta': 'Quer avaliar uma plataforma? Escreva para nós',
-    'hero.photo': 'Professores de Lima no lançamento de La IA en el Aula.',
+    'hero.photo': 'Uma professora e um estudante em uma escola pública de Lima.',
     'map.dl': 'Diretores escolares',
     'map.aula': 'Professores',
     'map.emc': 'Estudantes',
@@ -4117,6 +4190,10 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'band.ev.h': 'Plus de 1 900 documents, chacun avec son niveau de preuve.',
+    'band.evals.h': 'Chaque note, avec sa preuve.',
+    'band.init.h': 'Des programmes déjà dans les classes.',
+    'band.red.h': 'Chercheurs, gouvernements, universités, entreprises et écoles autour de la même table.',
     'nav.home': 'Accueil',
     'nav.evals': 'Evals',
     'nav.network': 'Le réseau',
@@ -4147,7 +4224,7 @@ const I18N = {
     'ev.r2': '<strong>Un passage n’est pas l’unanimité.</strong> Le rapport indique combien de passages ont eu lieu et n’affirme rien de plus que ce qu’ils permettent.',
     'ev.r3': '<strong>Rien qui ait des conséquences réelles sans signature.</strong> Utiliser de vraies données de mineurs, écrire dans de vrais comptes ou engager de l’argent exige l’autorisation d’une personne.',
     'ev.cta': 'Vous voulez évaluer une plateforme ? Écrivez-nous',
-    'hero.photo': 'Enseignants de Lima au lancement de La IA en el Aula.',
+    'hero.photo': 'Une enseignante et un élève dans une école publique de Lima.',
     'map.dl': 'Chefs d’établissement',
     'map.aula': 'Enseignants',
     'map.emc': 'Élèves',
@@ -4374,7 +4451,7 @@ const I18N = {
     current = view;
     secs.forEach(x => x.classList.toggle('view-on', x.dataset.view === view));
     tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === view));
-    secs.filter(x => x.dataset.view === view).forEach(x => x.classList.add('visible', 'in'));
+    secs.filter(x => x.dataset.view === view).forEach(x => { x.classList.add('visible', 'in'); x.querySelectorAll('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; }); });
     window.dispatchEvent(new Event('scroll'));
   };
   const top0 = () => { window.scrollTo({ top: 0, behavior: 'instant' }); setTimeout(() => window.scrollTo({ top: 0, behavior: 'instant' }), 0); };
@@ -4389,8 +4466,10 @@ const I18N = {
       if (el === first) top0(); else setTimeout(() => el.scrollIntoView({ block: 'start', behavior: 'instant' }), 0);
     } else { show('inicio'); }
   };
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   window.addEventListener('hashchange', route);
   route();
+  window.addEventListener('load', () => setTimeout(route, 0));
 })();
 
 const PAPERS = [
