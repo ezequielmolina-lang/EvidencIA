@@ -2111,6 +2111,36 @@
     .conn-grid .red-video { position: static; max-width: 420px; }
   }
   #evidencia > .container > .section-eyebrow, #evidencia > .container > .section-title { display: none; }
+
+  /* Evidencia: puntos que caen (30-nov) */
+  .swarm { margin: 0; }
+  .sw-label { height: 34px; font-size: 18px; color: var(--ink-soft); margin-bottom: 8px; }
+  .sw-label b { font-family: var(--display); font-weight: 500; color: var(--ink); font-size: 22px; }
+  .sw-label .pos { color: var(--acento-osc); font-weight: 600; } .sw-label .neg { color: var(--fails); font-weight: 600; }
+  .sw-stage { position: relative; height: 210px; border-bottom: 1px solid var(--ink); }
+  .sw-zero { position: absolute; top: 0; bottom: 0; left: 40%; width: 1px; background: rgba(20,23,31,.35); }
+  .sw-dot { position: absolute; width: 13px; height: 13px; margin-left: -6.5px; border-radius: 50%; opacity: 0;
+    transform: translateY(-190px); transition: transform .55s cubic-bezier(.3,1.35,.5,1), opacity .25s; }
+  .sw-dot.in { opacity: 1; transform: translateY(0); }
+  .sw-dot.pos { background: var(--acento); } .sw-dot.neg { background: var(--fails); }
+  .sw-axis { position: relative; height: 22px; margin-top: 8px; font-size: 13px; color: var(--ink-mute); }
+  .sw-axis span { position: absolute; transform: translateX(-50%); }
+  .swarm figcaption { margin-top: 12px; font-size: 14px; color: var(--ink-mute); }
+
+  /* Evidencia: qué hay en la base (30-nov) */
+  .ev-live-text .section-title { max-width: none !important; }
+  .ev-live-text .section-lede { max-width: none !important; }
+  .cats-h { font-size: 13px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-mute); margin: 36px 0 12px; }
+  .cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(20px, 3vw, 44px); }
+  .cat { border-top: 1px solid var(--ink); padding-top: 14px; }
+  .cat b { display: block; font-family: var(--display); font-weight: 500; font-size: clamp(36px, 3.6vw, 54px); line-height: 1; color: var(--acento); margin-bottom: 10px; }
+  .cat h3 { font-family: var(--display); font-weight: 500; font-size: 22px; margin-bottom: 6px; }
+  .cat p { font-size: 15.5px; line-height: 1.5; color: var(--ink-soft); margin: 0; }
+  .cats-src { font-size: 13.5px; color: var(--ink-mute); margin-top: 14px; }
+  .chart-lede { margin-top: clamp(48px, 5vw, 72px); font-size: 19px !important; }
+  @media (max-width: 900px) { .cats { grid-template-columns: 1fr 1fr; } }
+  /* Ancho (30-nov): usar los costados */
+  .container { max-width: 1600px !important; padding: 0 clamp(22px, 3.5vw, 64px) !important; }
 </style>
 </head>
 <body>
@@ -2243,17 +2273,6 @@
           <p class="chart-note" data-i18n="know.chart.note">Las salvaguardas frenan el daño; la estructura trae las ganancias. Ensayos aleatorios de IA generativa de la base de EvidencIA, con aprendizaje medido sin IA, promedios de efectos aleatorios por grupo, 16 de octubre de 2026. Un patrón con pocos ensayos por celda, todavía por confirmar.</p>
         </div>
       </div>
-      <div class="design">
-        <div class="side bad">
-          <div class="side-h" data-i18n="know.bad">Librada a sí misma</div>
-          <div class="cards"><div class="r neg"><b data-i18n="know.c1.b">−17%</b><span data-i18n="know.c1.s">en un examen sin IA</span><em data-i18n="know.c1.e">Turquía · acceso libre a GPT-4 en matemática de secundaria</em></div><div class="r neg"><b data-i18n="know.c2.b">−20%</b><span data-i18n="know.c2.s">en exámenes mensuales a seis meses</span><em data-i18n="know.c2.e">China · 26.811 estudiantes con apps generales de IA, sin aleatorización</em></div></div>
-        </div>
-        <div class="side good">
-          <div class="side-h" data-i18n="know.good">Con la guía incorporada</div>
-          <div class="cards"><div class="r zero"><b data-i18n="know.c3.b">0</b><span data-i18n="know.c3.s">el daño desaparece, pero sin ganancia</span><em data-i18n="know.c3.e">Turquía · el mismo ensayo, un tutor con salvaguardas</em></div><div class="r pos"><b data-i18n="know.c4.b">+0,22 DE</b><span data-i18n="know.c4.s">en el examen final</span><em data-i18n="know.c4.e">Chile · 384 estudiantes a quienes se les explicó cómo usarla como tutor</em></div><div class="r pos"><b data-i18n="know.c5.b">+0,26 DE</b><span data-i18n="know.c5.s">en matemática</span><em data-i18n="know.c5.e">Sierra Leona · ocho semanas de lecciones en un modo guiado</em></div></div>
-        </div>
-      </div>
-      <p class="know-note" data-i18n="know.note">La misma tecnología en los cinco resultados. Cada uno tiene su propia medida: las direcciones se comparan, los tamaños no. Bastani et al. (2025); Strömberg, Lei y Wu (2026); Gallegos (2026); LearnLM Team y Fab AI (2026).</p>
       <div class="know-res">
         <div class="side-h" data-i18n="know.res">Investigación</div>
         <ul>
@@ -2546,12 +2565,22 @@
       <div class="ev-live-text">
         <div class="section-eyebrow" data-i18n="nav.research">Evidencia</div>
         <h2 class="section-title" data-i18n="band.ev.h">Más de 1.900 documentos, cada uno con su nivel de evidencia.</h2>
-        <p class="section-lede" data-i18n="evh.p">Aquí, los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA, ordenados del mayor al menor efecto.</p>
-        <a class="ev-live-link" href="https://claude.ai/artifact/3J6qKeuEFEX4AtVcXEMcBF" target="_blank" rel="noopener" data-i18n="evh.link">Ver cada estudio y cómo se calculó</a>
+
+        <div class="cats-h" data-i18n="cat.k">Qué hay en la base</div>
+        <div class="cats">
+          <div class="cat"><b>205</b><h3 data-i18n="cat1.h">IA y aprendizaje</h3><p data-i18n="cat1.p">estudios que miden un efecto de la IA; 71 son ensayos aleatorios verificados que midieron aprendizaje.</p></div>
+          <div class="cat"><b>30</b><h3 data-i18n="cat2.h">Aprender sin IA</h3><p data-i18n="cat2.p">ensayos aleatorios verificados de lo que funciona sin IA, como la tutoría humana o el acompañamiento docente, para comparar.</p></div>
+          <div class="cat"><b>143</b><h3 data-i18n="cat3.h">Ciencia del aprendizaje</h3><p data-i18n="cat3.p">documentos sobre cómo se aprende: práctica de recuperación, espaciado, matemática y marcos.</p></div>
+          <div class="cat"><b>176</b><h3 data-i18n="cat4.h">Políticas de IA</h3><p data-i18n="cat4.p">políticas y guías de IA en educación, 157 de ellas de gobiernos.</p></div>
+        </div>
+        <p class="cats-src" data-i18n="cat.src">Base del conector de EvidencIA, corte del 16 de octubre de 2026.</p>
+        <p class="section-lede chart-lede" data-i18n="evh.p">Cada punto es uno de los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.</p>
+        <a class="ev-live-link" hidden href="estudios/" data-i18n="evh.link">Ver cada estudio y cómo se calculó</a>
       </div>
-      <figure class="forest" aria-label="Aquí, los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA, ordenados del mayor al menor efecto.">
-        <div class="forest-win"><div class="forest-roll" id="forest-roll"></div></div>
-        <div class="forest-axis"><span>−1</span><span>0</span><span>+1</span><span>+1,5</span></div>
+      <figure class="swarm" id="swarm">
+        <div class="sw-label" id="sw-label" aria-live="off"></div>
+        <div class="sw-stage" id="sw-stage"><div class="sw-zero"></div></div>
+        <div class="sw-axis" id="sw-axis"></div>
         <figcaption data-i18n="evh.axis">Efecto en el aprendizaje (DE del grupo de control)</figcaption>
       </figure>
     </div>
@@ -2576,7 +2605,7 @@
       <div class="conn-grid">
       <article class="publication-card connector-card" id="conector">
         <div class="pub-kicker" data-i18n="res.mcp.kicker">Nuevo · Conector para asistentes de IA</div>
-        <h3 class="pub-title" data-i18n="res.mcp.title">Pregúntale a la evidencia desde Claude o ChatGPT.</h3>
+        <h3 class="pub-title" data-i18n="res.mcp.title">Pregúntale a la evidencia desde Claude, ChatGPT o Gemini.</h3>
         <p class="pub-hook" data-i18n="res.mcp.hook">El conector de EvidencIA lleva nuestra base a tu asistente de IA. Preguntas con tus palabras, por ejemplo <em>¿sirven los tutores de IA en secundaria?</em>, y la respuesta cita cada estudio con su enlace, dice qué tan sólida es la evidencia y avisa cuando no la hay para tu contexto.</p>
 
         <ul class="pub-findings">
@@ -3176,7 +3205,7 @@ const I18N = {
     'res.title': 'Todo lo que sabemos sobre IA y aprendizaje, y cuánto peso puede cargar cada pieza.',
     'res.lede': 'La base reúne más de 1.900 documentos de cuatro fuentes y se mantiene al día. Cubre todo el rango: ensayos aleatorios, cuasi experimentos, estudios descriptivos y las políticas y guías que escriben los países. También incluye ensayos rigurosos de lo que funciona sin IA, como la tutoría humana, el acompañamiento docente o la práctica de recuperación, como vara para medir a la IA.',
     'res.mcp.kicker': 'Nuevo · Conector para asistentes de IA',
-    'res.mcp.title': 'Pregúntale a la evidencia desde Claude o ChatGPT.',
+    'res.mcp.title': 'Pregúntale a la evidencia desde Claude, ChatGPT o Gemini.',
     'res.mcp.hook': 'El conector de EvidencIA lleva nuestra base a tu asistente de IA. Preguntas con tus palabras, por ejemplo <em>¿sirven los tutores de IA en secundaria?</em>, y la respuesta cita cada estudio con su enlace, dice qué tan sólida es la evidencia y avisa cuando no la hay para tu contexto.',
     'res.mcp.f1': '<strong>Más de 1.900 documentos</strong> en cuatro niveles de evidencia, y <strong>más de 100 ensayos aleatorios</strong> que midieron aprendizaje, verificados por EvidencIA (la mayoría sobre IA).',
     'res.mcp.f2': '<strong>Respuestas mejor sustentadas.</strong> En una evaluación ciega, las afirmaciones respaldadas por la evidencia pasaron de 45 a 87 de cada 100 en Claude, y de 56 a 85 en ChatGPT con búsqueda web.',
@@ -3231,7 +3260,18 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
-    'evh.p': 'Aquí, los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA, ordenados del mayor al menor efecto.',
+    'cat.k': 'Qué hay en la base',
+    'cat1.h': 'IA y aprendizaje',
+    'cat1.p': 'estudios que miden un efecto de la IA; 71 son ensayos aleatorios verificados que midieron aprendizaje.',
+    'cat2.h': 'Aprender sin IA',
+    'cat2.p': 'ensayos aleatorios verificados de lo que funciona sin IA, como la tutoría humana o el acompañamiento docente, para comparar.',
+    'cat3.h': 'Ciencia del aprendizaje',
+    'cat3.p': 'documentos sobre cómo se aprende: práctica de recuperación, espaciado, matemática y marcos.',
+    'cat4.h': 'Políticas de IA',
+    'cat4.p': 'políticas y guías de IA en educación, 157 de ellas de gobiernos.',
+    'cat.src': 'Base del conector de EvidencIA, corte del 16 de octubre de 2026.',
+    'evh.end': '{n} de {N} ensayos encontraron un efecto mayor que cero.',
+    'evh.p': 'Cada punto es uno de los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.',
     'evh.axis': 'Efecto en el aprendizaje (DE del grupo de control)',
     'evh.link': 'Ver cada estudio y cómo se calculó',
     'tc.red.t': 'Quiénes somos y cómo trabajamos',
@@ -3602,7 +3642,7 @@ const I18N = {
     'res.title': 'Everything we know about AI and learning, and how much weight each piece can carry.',
     'res.lede': 'The base holds more than 1,900 documents, gathered from four sources and kept current. It covers the full range: randomized trials, quasi-experiments, descriptive studies, and the policies and guides that countries are writing. It also includes rigorous trials of what works without AI, such as human tutoring, teacher coaching and retrieval practice, as a yardstick for AI.',
     'res.mcp.kicker': 'New · Connector for AI assistants',
-    'res.mcp.title': 'Ask the evidence from Claude or ChatGPT.',
+    'res.mcp.title': 'Ask the evidence from Claude, ChatGPT or Gemini.',
     'res.mcp.hook': 'The EvidencIA connector brings our evidence base into your AI assistant. Ask in your own words, for example <em>do AI tutors work in secondary school?</em>, and the answer cites every study with its link, says how solid the evidence is, and tells you when there is none for your context.',
     'res.mcp.f1': '<strong>Over 1,900 documents</strong> across four levels of evidence, and <strong>over 100 randomized trials</strong> that measured learning, verified by EvidencIA (most of them on AI).',
     'res.mcp.f2': '<strong>Better-supported answers.</strong> In a blind evaluation, claims supported by the evidence rose from 45 to 87 out of 100 for Claude, and from 56 to 85 for ChatGPT with web search.',
@@ -3657,7 +3697,18 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
-    'evh.p': 'Here are the 43 level-1 randomized trials of generative AI that measured learning with a test taken without AI, from largest to smallest effect.',
+    'cat.k': 'What is in the base',
+    'cat1.h': 'AI and learning',
+    'cat1.p': 'studies that measure an effect of AI; 71 are verified randomized trials that measured learning.',
+    'cat2.h': 'Learning without AI',
+    'cat2.p': 'verified randomized trials of what works without AI, such as human tutoring or teacher coaching, for comparison.',
+    'cat3.h': 'Science of learning',
+    'cat3.p': 'documents on how people learn: retrieval practice, spacing, math and frameworks.',
+    'cat4.h': 'AI policies',
+    'cat4.p': 'AI-in-education policies and guides, 157 of them from governments.',
+    'cat.src': 'EvidencIA connector base, cut of 16 October 2026.',
+    'evh.end': '{n} of {N} trials found an effect above zero.',
+    'evh.p': 'Each dot is one of the 43 level-1 randomized trials of generative AI that measured learning with a test taken without AI. Right of zero, AI improved learning; left of zero, it made it worse.',
     'evh.axis': 'Effect on learning (SD of the control group)',
     'evh.link': 'See each study and how it was computed',
     'tc.red.t': 'Who we are and how we work',
@@ -4028,7 +4079,7 @@ const I18N = {
     'res.title': 'Tudo o que sabemos sobre IA e aprendizagem, e quanto peso cada peça pode sustentar.',
     'res.lede': 'A base reúne mais de 1.900 documentos de quatro fontes e é mantida atualizada. Cobre todo o espectro: ensaios randomizados, quase experimentos, estudos descritivos e as políticas e guias que os países estão escrevendo. Também inclui ensaios rigorosos do que funciona sem IA, como a tutoria humana, o acompanhamento docente e a prática de recuperação, como régua para medir a IA.',
     'res.mcp.kicker': 'Novo · Conector para assistentes de IA',
-    'res.mcp.title': 'Pergunte à evidência pelo Claude ou pelo ChatGPT.',
+    'res.mcp.title': 'Pergunte à evidência pelo Claude, pelo ChatGPT ou pelo Gemini.',
     'res.mcp.hook': 'O conector da EvidencIA leva a nossa base ao seu assistente de IA. Você pergunta com suas palavras, por exemplo <em>tutores de IA funcionam no ensino médio?</em>, e a resposta cita cada estudo com seu link, diz quão sólida é a evidência e avisa quando não há evidência para o seu contexto.',
     'res.mcp.f1': '<strong>Mais de 1.900 documentos</strong> em quatro níveis de evidência, e <strong>mais de 100 ensaios randomizados</strong> que mediram aprendizagem, verificados pela EvidencIA (a maioria sobre IA).',
     'res.mcp.f2': '<strong>Respostas mais bem fundamentadas.</strong> Em uma avaliação cega, as afirmações sustentadas pela evidência passaram de 45 para 87 em cada 100 no Claude, e de 56 para 85 no ChatGPT com busca na web.',
@@ -4083,7 +4134,18 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
-    'evh.p': 'Aqui, os 43 ensaios randomizados de nível 1 sobre IA generativa que mediram aprendizagem com uma prova sem IA, do maior ao menor efeito.',
+    'cat.k': 'O que há na base',
+    'cat1.h': 'IA e aprendizagem',
+    'cat1.p': 'estudos que medem um efeito da IA; 71 são ensaios randomizados verificados que mediram aprendizagem.',
+    'cat2.h': 'Aprender sem IA',
+    'cat2.p': 'ensaios randomizados verificados do que funciona sem IA, como a tutoria humana ou o acompanhamento docente, para comparar.',
+    'cat3.h': 'Ciência da aprendizagem',
+    'cat3.p': 'documentos sobre como se aprende: prática de recuperação, espaçamento, matemática e marcos.',
+    'cat4.h': 'Políticas de IA',
+    'cat4.p': 'políticas e guias de IA na educação, 157 delas de governos.',
+    'cat.src': 'Base do conector da EvidencIA, corte de 16 de outubro de 2026.',
+    'evh.end': '{n} de {N} ensaios encontraram um efeito acima de zero.',
+    'evh.p': 'Cada ponto é um dos 43 ensaios randomizados de nível 1 sobre IA generativa que mediram aprendizagem com uma prova sem IA. À direita do zero, a IA melhorou a aprendizagem; à esquerda, piorou.',
     'evh.axis': 'Efeito na aprendizagem (DP do grupo de controle)',
     'evh.link': 'Ver cada estudo e como foi calculado',
     'tc.red.t': 'Quem somos e como trabalhamos',
@@ -4454,7 +4516,7 @@ const I18N = {
     'res.title': 'Tout ce que nous savons sur l’IA et l’apprentissage, et le poids que chaque élément peut porter.',
     'res.lede': 'La base réunit plus de 1 900 documents issus de quatre sources et tenus à jour. Elle couvre tout l’éventail : essais randomisés, quasi-expériences, études descriptives, et les politiques et guides que rédigent les pays. Elle inclut aussi des essais rigoureux sur ce qui fonctionne sans IA, comme le tutorat humain, l’accompagnement des enseignants ou la pratique de récupération, pour servir d’étalon à l’IA.',
     'res.mcp.kicker': 'Nouveau · Connecteur pour assistants d’IA',
-    'res.mcp.title': 'Interrogez les données probantes depuis Claude ou ChatGPT.',
+    'res.mcp.title': 'Interrogez les données probantes depuis Claude, ChatGPT ou Gemini.',
     'res.mcp.hook': 'Le connecteur d’EvidencIA apporte notre base à votre assistant d’IA. Vous posez vos questions avec vos propres mots, par exemple <em>les tuteurs IA sont-ils efficaces au secondaire ?</em>, et la réponse cite chaque étude avec son lien, indique la solidité des données et vous prévient lorsqu’il n’en existe pas pour votre contexte.',
     'res.mcp.f1': '<strong>Plus de 1 900 documents</strong> répartis sur quatre niveaux de preuve, et <strong>plus de 100 essais randomisés</strong> ayant mesuré les apprentissages, vérifiés par EvidencIA (la plupart sur l’IA).',
     'res.mcp.f2': '<strong>Des réponses mieux étayées.</strong> Lors d’une évaluation à l’aveugle, les affirmations appuyées par les données sont passées de 45 à 87 sur 100 avec Claude, et de 56 à 85 avec ChatGPT doté de la recherche web.',
@@ -4509,7 +4571,18 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
-    'evh.p': 'Voici les 43 essais randomisés de niveau 1 sur l’IA générative qui ont mesuré l’apprentissage avec un test sans IA, du plus grand au plus petit effet.',
+    'cat.k': 'Ce que contient la base',
+    'cat1.h': 'IA et apprentissage',
+    'cat1.p': 'études qui mesurent un effet de l’IA ; 71 sont des essais randomisés vérifiés qui ont mesuré l’apprentissage.',
+    'cat2.h': 'Apprendre sans IA',
+    'cat2.p': 'essais randomisés vérifiés sur ce qui fonctionne sans IA, comme le tutorat humain ou l’accompagnement des enseignants, pour comparer.',
+    'cat3.h': 'Science de l’apprentissage',
+    'cat3.p': 'documents sur la façon dont on apprend : pratique de récupération, espacement, mathématiques et cadres.',
+    'cat4.h': 'Politiques d’IA',
+    'cat4.p': 'politiques et guides sur l’IA en éducation, dont 157 de gouvernements.',
+    'cat.src': 'Base du connecteur EvidencIA, arrêtée au 16 octobre 2026.',
+    'evh.end': '{n} essais sur {N} ont trouvé un effet supérieur à zéro.',
+    'evh.p': 'Chaque point est l’un des 43 essais randomisés de niveau 1 sur l’IA générative qui ont mesuré l’apprentissage avec un test sans IA. À droite de zéro, l’IA a amélioré l’apprentissage ; à gauche, elle l’a dégradé.',
     'evh.axis': 'Effet sur l’apprentissage (ET du groupe témoin)',
     'evh.link': 'Voir chaque étude et son calcul',
     'tc.red.t': 'Qui nous sommes et comment nous travaillons',
@@ -4818,20 +4891,47 @@ const I18N = {
 
 // Evidencia: gráfico de bosque que se desplaza solo, con los ensayos de nivel 1 de la base.
 const FOREST = [{"c": "Akgun y Toker (2025)", "g": 1.26, "lo": 0.74, "hi": 1.77}, {"c": "Hou et al. (2026)", "g": 1.13, "lo": 0.6, "hi": 1.66}, {"c": "Kumar et al. (2026)", "g": 0.98, "lo": 0.79, "hi": 1.17}, {"c": "Ba et al. (2024)", "g": 0.74, "lo": 0.22, "hi": 1.26}, {"c": "Kestin et al. (2025)", "g": 0.63, "lo": 0.4, "hi": 0.85}, {"c": "Wen et al. (2026)", "g": 0.61, "lo": 0.25, "hi": 0.97}, {"c": "Huang et al. (2025)", "g": 0.6, "lo": 0.31, "hi": 0.9}, {"c": "Yang et al. (2025)", "g": 0.58, "lo": 0.28, "hi": 0.87}, {"c": "Kavadella et al. (2024)", "g": 0.53, "lo": 0.06, "hi": 1.0}, {"c": "Kumar et al. (2026)", "g": 0.52, "lo": null, "hi": null}, {"c": "Heldreth et al. (2026)", "g": 0.49, "lo": -0.01, "hi": 1.0}, {"c": "Gan et al. (2024)", "g": 0.4, "lo": 0.03, "hi": 0.78}, {"c": "Lira et al. (2026)", "g": 0.37, "lo": 0.27, "hi": 0.48}, {"c": "Pardos y Bhandari (2024)", "g": 0.37, "lo": 0.09, "hi": 0.66}, {"c": "Harrison et al. (2026)", "g": 0.33, "lo": 0.18, "hi": 0.48}, {"c": "Autor et al. (2026)", "g": 0.32, "lo": 0.03, "hi": 0.61}, {"c": "Northcutt et al. (2026)", "g": 0.32, "lo": 0.11, "hi": 0.54}, {"c": "LearnLM Team y Fab AI (2026)", "g": 0.3, "lo": 0.04, "hi": 0.56}, {"c": "Contractor y Reyes (2026)", "g": 0.28, "lo": 0.04, "hi": 0.52}, {"c": "De Simone et al. (2025)", "g": 0.24, "lo": 0.1, "hi": 0.37}, {"c": "Fischer et al. (2025)", "g": 0.23, "lo": 0.02, "hi": 0.43}, {"c": "Gallegos (2026)", "g": 0.22, "lo": 0.02, "hi": 0.41}, {"c": "Dai et al. (2025)", "g": 0.21, "lo": -0.09, "hi": 0.51}, {"c": "Barrera-Osorio y Muñoz-Morales (2026)", "g": 0.21, "lo": 0.01, "hi": 0.4}, {"c": "Wang et al. (2025)", "g": 0.1, "lo": 0.03, "hi": 0.17}, {"c": "Lehmann et al. (2025)", "g": 0.09, "lo": -0.24, "hi": 0.42}, {"c": "Oreopoulos et al. (2026)", "g": 0.07, "lo": -0.0, "hi": 0.15}, {"c": "Maier et al. (2026)", "g": 0.06, "lo": -0.17, "hi": 0.29}, {"c": "Oreopoulos y Low (2026)", "g": 0.05, "lo": 0.01, "hi": 0.1}, {"c": "Franco et al. (2026)", "g": 0.04, "lo": -0.16, "hi": 0.24}, {"c": "Bastani et al. (2025)", "g": -0.01, "lo": -0.11, "hi": 0.08}, {"c": "Singh et al. (2026)", "g": -0.02, "lo": -0.67, "hi": 0.64}, {"c": "Sungu et al. (2026)", "g": -0.02, "lo": -0.09, "hi": 0.05}, {"c": "Bassner et al. (2026)", "g": -0.07, "lo": -0.36, "hi": 0.21}, {"c": "Dickey, Mertzanidis y Psomas (2026)", "g": -0.08, "lo": -0.34, "hi": 0.18}, {"c": "Fan et al. (2025)", "g": -0.1, "lo": -0.62, "hi": 0.41}, {"c": "Liu et al. (2026)", "g": -0.19, "lo": -0.35, "hi": -0.03}, {"c": "Bastani et al. (2025)", "g": -0.2, "lo": -0.35, "hi": -0.04}, {"c": "Liu et al. (2026)", "g": -0.28, "lo": -0.59, "hi": 0.03}, {"c": "Kreijkes et al. (2026)", "g": -0.38, "lo": -0.51, "hi": -0.24}, {"c": "Barcaui (2025)", "g": -0.64, "lo": -1.07, "hi": -0.21}, {"c": "Shen y Tamkin (2026)", "g": -0.7, "lo": -1.24, "hi": -0.17}, {"c": "Bergh et al. (2026)", "g": -0.8, "lo": -1.34, "hi": -0.26}];
+let SW_TIMER = null, SW_LANG = 'es';
 function renderForest(lang) {
-  const roll = document.getElementById('forest-roll'); if (!roll) return;
-  const comma = lang !== 'en';
-  const MIN = -1, MAX = 1.5, pct = v => ((Math.max(MIN, Math.min(MAX, v)) - MIN) / (MAX - MIN)) * 100;
+  SW_LANG = lang || 'es';
+  const stage = document.getElementById('sw-stage'), axis = document.getElementById('sw-axis'), label = document.getElementById('sw-label');
+  if (!stage) return;
+  const comma = SW_LANG !== 'en';
+  const MIN = -1, MAX = 1.5, BIN = 0.1;
+  const pct = v => ((Math.max(MIN, Math.min(MAX, v)) - MIN) / (MAX - MIN)) * 100;
   const f = v => { const t = (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2); return comma ? t.replace('.', ',') : t; };
-  const row = r => {
-    const lo = r.lo == null ? r.g : r.lo, hi = r.hi == null ? r.g : r.hi;
-    const cls = r.g > 0 ? 'pos' : 'neg';
-    return '<div class="fr"><span class="fr-c">' + r.c + '</span><span class="fr-plot"><i class="fr-ci" style="left:' + pct(lo) + '%;width:' + Math.max(0.6, pct(hi) - pct(lo)) + '%"></i><b class="fr-pt ' + cls + '" style="left:' + pct(r.g) + '%"></b>' + (r.g > MAX || hi > MAX ? '<em class="fr-arrow">›</em>' : '') + '</span><span class="fr-v ' + cls + '">' + f(r.g) + '</span></div>';
+  const ticks = [[-1, '−1'], [-0.5, '−0.5'], [0, '0'], [0.5, '+0.5'], [1, '+1'], [1.5, '+1.5']];
+  axis.innerHTML = ticks.map(t => '<span style="left:' + pct(t[0]) + '%">' + (comma ? t[1].replace('.', ',') : t[1]) + '</span>').join('');
+  // orden pseudoaleatorio fijo
+  const order = FOREST.map((r, i) => i).sort((a, b) => ((a * 37) % 43) - ((b * 37) % 43));
+  const stacks = {};
+  const pos = FOREST.map(r => { const b = Math.round(Math.max(MIN, Math.min(MAX, r.g)) / BIN); stacks[b] = (stacks[b] || 0) + 1; return { b, k: stacks[b] - 1 }; });
+  stage.querySelectorAll('.sw-dot').forEach(d => d.remove());
+  const dots = FOREST.map((r, i) => {
+    const d = document.createElement('i');
+    d.className = 'sw-dot ' + (r.g > 0 ? 'pos' : 'neg');
+    d.style.left = pct(pos[i].b * BIN) + '%';
+    d.style.bottom = (pos[i].k * 15) + 'px';
+    stage.appendChild(d); return d;
+  });
+  if (SW_TIMER) clearTimeout(SW_TIMER);
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { dots.forEach(d => d.classList.add('in')); label.textContent = ''; return; }
+  let n = 0;
+  const step = () => {
+    if (n < order.length) {
+      const i = order[n++], r = FOREST[i];
+      dots[i].classList.add('in');
+      label.innerHTML = '<b>' + r.c + '</b> <span class="' + (r.g > 0 ? 'pos' : 'neg') + '">' + f(r.g) + '</span>';
+      SW_TIMER = setTimeout(step, 260);
+    } else {
+      const npos = FOREST.filter(r => r.g > 0).length;
+      const tpl = (I18N[SW_LANG] && I18N[SW_LANG]['evh.end']) || '{n} / {N}';
+      label.innerHTML = '<b>' + tpl.replace('{n}', npos).replace('{N}', FOREST.length) + '</b>';
+      SW_TIMER = setTimeout(() => { dots.forEach(d => d.classList.remove('in')); n = 0; SW_TIMER = setTimeout(step, 900); }, 5000);
+    }
   };
-  const html = FOREST.map(row).join('');
-  roll.innerHTML = html + html;
-  const ax = document.querySelector('.forest-axis');
-  if (ax) ax.lastElementChild.textContent = comma ? '+1,5' : '+1.5';
+  SW_TIMER = setTimeout(step, 400);
 }
 renderForest(document.documentElement.lang || 'es');
 
