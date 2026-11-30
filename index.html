@@ -2282,6 +2282,23 @@
     .product .p-tag { margin-top: 18px; }
     footer.site a { display: inline-block; padding: 6px 0; }
   }
+
+  /* Papers recientes de la revisión viva (30-nov) */
+  .rp { margin: clamp(48px, 6vw, 80px) 0 clamp(40px, 5vw, 64px); }
+  .rp-h { font-family: var(--display); font-weight: 500; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.15; margin: 6px 0 10px; color: var(--ink); }
+  .rp-p { color: var(--ink-soft); max-width: 60ch; margin: 0 0 28px; }
+  .rp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 clamp(20px, 2.4vw, 36px); }
+  .rp-card { display: flex; flex-direction: column; border-top: 1px solid var(--ink); padding: 16px 0 22px; color: var(--ink); text-decoration: none; }
+  .rp-k { font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-mute); font-weight: 600; }
+  .rp-t { font-family: var(--display); font-weight: 500; font-size: 20px; line-height: 1.3; margin: 10px 0 8px; }
+  .rp-c { font-size: 14.5px; color: var(--ink-soft); }
+  .rp-ef { margin-top: auto; padding-top: 16px; display: flex; align-items: baseline; gap: 10px; font-size: 13.5px; color: var(--ink-mute); }
+  .rp-ef b { font-family: var(--display); font-size: 28px; font-weight: 500; color: var(--acento); font-variant-numeric: tabular-nums; }
+  .rp-ef b.neg { color: #C2410C; }
+  .rp-open { margin-top: 12px; font-size: 14.5px; font-weight: 600; color: var(--ink); align-self: flex-start; border-bottom: 1px solid var(--acento); padding-bottom: 2px; }
+  .rp-card:hover .rp-t { color: var(--acento); }
+  @media (max-width: 1000px) { .rp-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .rp-grid { grid-template-columns: 1fr; } .rp-t { font-size: 19px; } }
 </style>
 </head>
 <body>
@@ -2416,16 +2433,6 @@
           <div class="row"><span class="lab" data-i18n="know.r5">23 resultados de 19 estudios</span><span class="bar"><i class="pos" style="--v:0.27"></i></span><span class="val" data-i18n="know.v5">+0,27</span></div>
           <p class="chart-note" data-i18n="know.chart.note">Los mismos resultados que la pestaña Revisión viva: ensayos de IA generativa con aprendizaje medido sin IA, promedio de efectos aleatorios; 30 de noviembre de 2026. El uso libre tiene pocos resultados y un rango amplio: un patrón, todavía por confirmar.</p>
         </div>
-      </div>
-      <div class="know-res">
-        <div class="side-h" data-i18n="know.res">Investigación</div>
-        <ul>
-          <li><a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf" target="_blank" rel="noopener">Can EdTech Close Learning Gaps?</a><small>Burneo Terán et al. 2026 · WDR 2026</small></li>
-          <li><a href="https://doi.org/10.1073/pnas.2422633122" target="_blank" rel="noopener">Generative AI without guardrails can harm learning</a><small>Bastani et al. 2025 · PNAS</small></li>
-          <li><a href="https://www.iza.org/publications/dp/18513" target="_blank" rel="noopener">Gallegos 2026</a><small>IZA DP 18513</small></li>
-          <li><a href="https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf" target="_blank" rel="noopener">Teaching with Gemini</a><small>LearnLM Team · Fab AI 2026</small></li>
-          <li><a href="https://blogs.worldbank.org/en/education/is-ai-making-us-smarter-or-just-making-us-look-smart-" target="_blank" rel="noopener">Is AI making us smarter or just making us look smart?</a><small>Saavedra &amp; Molina · World Bank Blogs</small></li>
-        </ul>
       </div>
     </div>
   </section>
@@ -2764,6 +2771,12 @@
         <figcaption data-i18n="evh.axis">Efecto en el aprendizaje (DE del grupo de control)</figcaption>
       </figure>
         <p class="section-lede chart-lede after" data-i18n="evh.p">Cada punto es un resultado de aprendizaje de los ensayos de IA generativa de la revisión sistemática viva: 36 resultados de 32 estudios, medidos con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.</p>
+      <div class="rp" id="rp" hidden>
+        <div class="section-eyebrow" data-i18n="rp.k">Papers recientes</div>
+        <h3 class="rp-h" data-i18n="rp.h">Los ensayos más nuevos de la revisión.</h3>
+        <p class="rp-p" data-i18n="rp.p">Ensayos aleatorios de IA generativa que midieron aprendizaje sin IA. Cambian cada semana; el efecto está en desviaciones estándar del grupo de control.</p>
+        <div class="rp-grid" id="rp-grid"></div>
+      </div>
       <p class="rv-embed-p" data-i18n="rv.embed">Explora la revisión: filtra por tecnología, diseño, materia o nivel, y haz clic en un estudio para ver cómo se calculó su efecto.</p>
       <div class="rv-embed"><iframe id="rv-frame" src="estudios/?embed=1" title="Revisión sistemática viva de EvidencIA" scrolling="no"></iframe></div>
       <article class="publication-card brief-card" id="brief">
@@ -3374,6 +3387,13 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'rp.k': 'Papers recientes',
+    'rp.h': 'Los ensayos más nuevos de la revisión.',
+    'rp.p': 'Ensayos aleatorios de IA generativa que midieron aprendizaje sin IA. Cambian cada semana; el efecto está en desviaciones estándar del grupo de control.',
+    'rp.campo': 'Ensayo de campo',
+    'rp.lab': 'Experimento de laboratorio',
+    'rp.ef': 'Efecto en el aprendizaje',
+    'rp.open': 'Leer el paper',
     'part.g.intl': 'Organismos internacionales',
     'part.g.edtech': 'EdTech',
     'know.g0': 'Promedio de todos los resultados',
@@ -3842,6 +3862,13 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'rp.k': 'Recent papers',
+    'rp.h': 'The newest trials in the review.',
+    'rp.p': 'Randomized trials of generative AI that measured learning without AI. They change every week; effects are in standard deviations of the control group.',
+    'rp.campo': 'Field trial',
+    'rp.lab': 'Lab experiment',
+    'rp.ef': 'Effect on learning',
+    'rp.open': 'Read the paper',
     'part.g.intl': 'International organizations',
     'part.g.edtech': 'EdTech',
     'know.g0': 'Average across all results',
@@ -4310,6 +4337,13 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'rp.k': 'Artigos recentes',
+    'rp.h': 'Os ensaios mais novos da revisão.',
+    'rp.p': 'Ensaios randomizados de IA generativa que mediram a aprendizagem sem IA. Mudam toda semana; o efeito está em desvios padrão do grupo de controle.',
+    'rp.campo': 'Ensaio de campo',
+    'rp.lab': 'Experimento de laboratório',
+    'rp.ef': 'Efeito na aprendizagem',
+    'rp.open': 'Ler o artigo',
     'part.g.intl': 'Organismos internacionais',
     'part.g.edtech': 'EdTech',
     'know.g0': 'Média de todos os resultados',
@@ -4778,6 +4812,13 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'rp.k': 'Articles récents',
+    'rp.h': 'Les essais les plus récents de la revue.',
+    'rp.p': 'Essais randomisés d’IA générative ayant mesuré l’apprentissage sans IA. Ils changent chaque semaine ; l’effet est en écarts types du groupe témoin.',
+    'rp.campo': 'Essai de terrain',
+    'rp.lab': 'Expérience en laboratoire',
+    'rp.ef': 'Effet sur l’apprentissage',
+    'rp.open': 'Lire l’article',
     'part.g.intl': 'Organisations internationales',
     'part.g.edtech': 'EdTech',
     'know.g0': 'Moyenne de tous les résultats',
@@ -5236,6 +5277,40 @@ function renderFeatured(lang) {
   }).join('');
 }
 renderFeatured(document.documentElement.lang || 'es');
+
+// Papers recientes: se leen de la revisión viva (estudios/) para que un estudio nuevo aparezca solo.
+let RP = null;
+function pintarRecientes(lang) {
+  const box = document.getElementById('rp'), g = document.getElementById('rp-grid'); if (!box || !g || !RP) return;
+  const l = I18N[lang] ? lang : 'es', t = k => (I18N[l] && I18N[l][k]) || I18N.es[k];
+  const sem = Math.floor(Date.now() / 604800000), n = Math.min(4, RP.pool.length);
+  const ini = (sem * n) % RP.pool.length;
+  const lista = Array.from({length: n}, (_, i) => RP.pool[(ini + i) % RP.pool.length]);
+  const num = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2).replace('.', l === 'en' ? '.' : ',');
+  const pais = e => e.pais.map(p => (l === 'en' || l === 'fr') ? (RP.dic[p] || p) : p).filter(p => !/^(no|not) /i.test(p)).join(', ');
+  const esc = x => String(x || '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  g.innerHTML = lista.map(e => '<a class="rp-card" href="' + esc(e.url) + '" target="_blank" rel="noopener">'
+    + '<div class="rp-k">' + t(e.clase_diseno === 'lab' ? 'rp.lab' : 'rp.campo') + (pais(e) ? ' · ' + esc(pais(e)) : '') + '</div>'
+    + '<h4 class="rp-t">' + esc(l === 'es' && e.titulo_es ? e.titulo_es : e.titulo) + '</h4>'
+    + '<div class="rp-c">' + esc(e.cita) + '</div>'
+    + '<div class="rp-ef"><b class="' + (e.g < 0 ? 'neg' : '') + '">' + num(e.g) + '</b>' + t('rp.ef') + '</div>'
+    + '<span class="rp-open">' + t('rp.open') + ' ↗</span></a>').join('');
+  box.hidden = false;
+}
+fetch('estudios/').then(r => r.ok ? r.text() : Promise.reject()).then(html => {
+  const a = html.indexOf('<script id="datos"'); if (a < 0) return;
+  const ini = html.indexOf('>', a) + 1, fin = html.indexOf('<\/script>', ini);
+  const D = JSON.parse(html.slice(ini, fin));
+  let dic = {}; const m = html.match(/pais:\s*(\{[^}]*\})/); if (m) { try { dic = JSON.parse(m[1]); } catch (_) {} }
+  const ppal = {};
+  D.filas.forEach(f => { if (f.principal && !f.con_ia && !(f.estudio in ppal)) ppal[f.estudio] = f.g; });
+  const ok = D.estudios.filter(e => e.nivel1 && e.generativa && !e.fuera_del_promedio && e.url && (e.id in ppal));
+  const tope = Math.max(...ok.map(e => e.anio));
+  const pool = ok.filter(e => e.anio >= tope).map(e => Object.assign({}, e, {g: ppal[e.id]}))
+    .sort((x, y) => x.id.localeCompare(y.id));
+  if (!pool.length) return;
+  RP = {pool, dic}; pintarRecientes(document.documentElement.lang || 'es');
+}).catch(() => {});
 
 const PAPERS = [
   // ============ WB GUIDES ============
@@ -5890,6 +5965,7 @@ function applyLang(lang) {
   });
   renderEvidenceBlocks(lang);
   if (typeof renderFeatured === 'function') renderFeatured(lang);
+  if (typeof pintarRecientes === 'function') pintarRecientes(lang);
   if (typeof renderForest === 'function') renderForest(lang);
   document.querySelectorAll('video[data-src-es]').forEach(v => { const l = (lang === 'en' || lang === 'fr') ? 'en' : 'es'; if (!v.src.endsWith(v.dataset['src' + l[0].toUpperCase() + l.slice(1)])) { v.pause(); v.src = v.dataset['src' + l[0].toUpperCase() + l.slice(1)]; v.poster = v.dataset['poster' + l[0].toUpperCase() + l.slice(1)]; } });
   try { localStorage.setItem('evidencia-lang', lang); } catch (_) {}
