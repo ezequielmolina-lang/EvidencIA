@@ -1,0 +1,66 @@
+/* Sistema de diseño de redevidencia.org para las páginas internas (30-nov-2026).
+   El mismo de la portada: Source Serif 4 en títulos e Inter en el texto, fondo blanco y grises
+   neutros (nunca crema: Ezequiel, «the cream may make people think of Claude»), un solo acento
+   dorado, mucho aire y pocas cajas. Se carga después del estilo propio de cada página, así que
+   sólo pisa lo necesario: tokens, tipografía, botones y radios. */
+
+:root {
+  --bg: #FFFFFF;
+  --bg-soft: #F4F4F6;
+  --ink: #14171F;
+  --ink-soft: #3A3F4B;
+  --ink-mute: #6A6F7C;
+  --rule: #E4E4E8;
+  --gold: #A8701A;
+  --gold-deep: #8C5C12;
+  --works: #2F6B4F;
+  --fails: #B5482A;
+}
+
+body { background: #FFFFFF; color: var(--ink-soft); font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+
+header.site { background: rgba(255, 255, 255, .94) !important; border-bottom: 1px solid var(--rule); }
+
+/* títulos: serif 500, como en eligiendomicamino.org */
+h1, h2, h3, .section-title, .hero h1, .stat-num, .pull-quote, .cr-num, .side-num, .name, .p-name, .brand {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.012em;
+}
+h1 em, .section-title em { font-style: italic; font-weight: 400; color: inherit; }
+.section-title { color: var(--ink); line-height: 1.1; }
+.section-lede, .hero-lede { color: var(--ink-soft); }
+
+/* rótulos: Inter en mayúsculas, gris, sin la rayita dorada */
+.section-eyebrow, .hero-eyebrow, .res-tag, .side-eyebrow, .refs-eyebrow, .libre-badge, .tool-badge {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+}
+.hero-eyebrow::before, .section-eyebrow::before { display: none !important; }
+
+/* botones: píldora con el acento */
+.cta-btn, .res-cta, .tool-cta, .btn {
+  border-radius: 999px;
+}
+.cta-btn, .btn-primary { background: var(--gold) !important; color: #FFFFFF !important; border-color: var(--gold) !important; }
+.cta-btn:hover, .btn-primary:hover { background: var(--gold-deep) !important; }
+
+/* menos cajas: tarjetas blancas con filete fino, sin sombras de más */
+.col-card, .res-card, .team-card, .partner, .testi, .tool, .libre-step {
+  background: #FFFFFF;
+  border-color: var(--rule);
+  box-shadow: none;
+}
+.hero-image, .video-wrap { border-radius: 16px; }
+
+/* selector de idioma como texto, igual que en la portada */
+.lang { border: 0 !important; background: transparent !important; padding: 0 !important; gap: 4px; }
+.lang button { border-radius: 0 !important; padding: 4px 6px !important; font-size: 13.5px !important; font-weight: 500 !important; color: var(--ink-mute) !important; background: transparent !important; }
+.lang button.active { color: var(--ink) !important; font-weight: 700 !important; background: transparent !important; }
+
+.back-link { color: var(--ink-soft); }
+.back-link:hover { color: var(--gold); }
