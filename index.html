@@ -2251,6 +2251,13 @@
   .photo-band { aspect-ratio: auto !important; width: 100% !important; height: min(68vh, 640px) !important; min-height: 420px !important; max-height: none !important; }
 
   .lg-eedi { height: 30px; } .lg-udocz { height: 34px; }
+  /* Gráfico del inicio con los colores de los puntos de la revisión viva (30-nov) */
+  #problema .row:has([data-i18n="know.r1"]) .bar i { background: #E4572E !important; }
+  #problema .row:has([data-i18n="know.r5"]) .bar i { background: #1D4ED8 !important; }
+  #problema .grp[data-i18n="know.g1"]::before, #problema .grp[data-i18n="know.g3"]::before, #problema .grp[data-i18n="know.g0"]::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 10px; vertical-align: 1px; }
+  #problema .grp[data-i18n="know.g1"]::before { background: #E4572E; }
+  #problema .grp[data-i18n="know.g3"]::before { background: linear-gradient(90deg, #1D4ED8 50%, #0E9F8E 50%); }
+  #problema .grp[data-i18n="know.g0"]::before { background: var(--ink); }
 </style>
 </head>
 <body>
