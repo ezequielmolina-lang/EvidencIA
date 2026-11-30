@@ -2176,6 +2176,16 @@
   /* Recuadros de imágenes en blanco (30-nov) */
   .init-stage, .init-media { background: #FFFFFF !important; }
   .init-stage { border: 1px solid var(--rule); }
+
+  /* Gráfico de puntos: final suave (30-nov) */
+  .sw-label { transition: opacity .45s ease; opacity: 1; }
+  .sw-label.fading { opacity: 0; }
+  .sw-label.fin { font-family: Inter, system-ui, sans-serif; font-size: 19px; line-height: 1.5; color: var(--ink-soft); }
+  .sw-label.fin b, .sw-label.fin { font-weight: 400; }
+  .sw-label.fin { font-family: "Source Serif 4", Georgia, serif; font-size: clamp(19px, 1.5vw, 22px); }
+  .sw-dot.out { opacity: 0 !important; transform: none !important; transition: opacity 1.2s ease !important; }
+  .sw-dot.reset { transition: none !important; }
+  .sw-avg { transition: opacity 1.2s ease; }
 </style>
 </head>
 <body>
@@ -5017,21 +5027,28 @@ function renderForest(lang) {
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) { dots.forEach(d => d.classList.add('in')); avg.classList.add('in'); label.textContent = ''; return; }
   let n = 0;
+  const fade = (html, cls) => { label.classList.add('fading'); setTimeout(() => { label.innerHTML = html; label.className = 'sw-label ' + (cls || ''); }, 450); };
   const step = () => {
     if (n < order.length) {
       const i = order[n++], r = FOREST[i];
       dots[i].classList.add('in');
+      label.className = 'sw-label';
       label.innerHTML = '<b>' + r.c + '</b> <span class="' + (r.g > 0 ? 'pos' : 'neg') + '">' + f(r.g) + '</span>';
-      SW_TIMER = setTimeout(step, 130);
+      SW_TIMER = setTimeout(step, 210);
     } else {
       const npos = FOREST.filter(r => r.g > 0).length;
       const tpl = (I18N[SW_LANG] && I18N[SW_LANG]['evh.end']) || '{n} / {N}';
-      avg.classList.add('in');
-      label.innerHTML = '<b>' + tpl.replace('{n}', npos).replace('{N}', FOREST.length).replace('{avg}', f(POOLED)).replace('{p}', PCT) + '</b>';
-      SW_TIMER = setTimeout(() => { dots.forEach(d => d.classList.remove('in')); avg.classList.remove('in'); n = 0; SW_TIMER = setTimeout(step, 700); }, 9000);
+      SW_TIMER = setTimeout(() => {
+        avg.classList.add('in');
+        fade(tpl.replace('{n}', npos).replace('{N}', FOREST.length).replace('{avg}', f(POOLED)).replace('{p}', PCT), 'fin');
+        SW_TIMER = setTimeout(() => {
+          dots.forEach(d => d.classList.add('out')); avg.classList.remove('in'); label.classList.add('fading');
+          SW_TIMER = setTimeout(() => { dots.forEach(d => { d.classList.add('reset'); d.classList.remove('in', 'out'); void d.offsetWidth; d.classList.remove('reset'); }); n = 0; SW_TIMER = setTimeout(step, 500); }, 1300);
+        }, 10000);
+      }, 900);
     }
   };
-  SW_TIMER = setTimeout(step, 400);
+  SW_TIMER = setTimeout(step, 600);
 }
 renderForest(document.documentElement.lang || 'es');
 

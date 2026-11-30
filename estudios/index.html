@@ -25,8 +25,16 @@ table th:nth-child(7), table td:nth-child(7), table th:nth-child(8), table td:nt
 .fuente, .nota-atlas, .nota-atlas + *:empty { display:none !important; }
 section.metodo > div:has(h2[data-t="d_tit"]), section.metodo > div:has(h2[data-t="c_tit"]) { display:none !important; }
 </style>
+
+<style>
+.barra-sup .conmutador[aria-label="Language / Idioma"] { display:none !important; }
+.sitio-der { display:flex; align-items:center; gap:22px; }
+.sitio-lang { display:flex; gap:4px; }
+.sitio-lang button { background:transparent; border:0; cursor:pointer; font:500 13.5px Inter, system-ui, sans-serif; color:#6A6F7C; padding:4px 6px; }
+.sitio-lang button.on { color:#14171F; font-weight:700; }
+</style>
 </head><body>
-<div class="sitio-barra"><a class="sitio-marca" href="../"><svg viewBox="0 0 130 60" width="46" height="22" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#14171F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#A8701A" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a><a class="sitio-volver" href="../#evidencia">← redevidencia.org</a></div>
+<div class="sitio-barra"><a class="sitio-marca" href="../"><svg viewBox="0 0 130 60" width="46" height="22" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#14171F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#A8701A" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a><div class="sitio-der"><div class="sitio-lang" role="group" aria-label="Idioma"><button type="button" data-l="es">ES</button><button type="button" data-l="en">EN</button></div><a class="sitio-volver" href="../#evidencia">← redevidencia.org</a></div></div>
 
 <title>EvidencIA · Revisión sistemática viva</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -835,4 +843,17 @@ aside.detalle{position:fixed; top:0; right:0; bottom:0; width:min(680px,100%); b
 })();
 </script>
 
+
+<script>
+(function () {
+  const bs = [...document.querySelectorAll('.sitio-lang button')];
+  const marcar = () => { const en = document.getElementById('l-en'); const l = en && en.getAttribute('aria-pressed') === 'true' ? 'en' : 'es'; bs.forEach(b => b.classList.toggle('on', b.dataset.l === l)); };
+  bs.forEach(b => b.addEventListener('click', () => {
+    const t = document.getElementById('l-' + b.dataset.l); if (t) t.click();
+    try { localStorage.setItem('evidencia-lang', b.dataset.l); } catch (e) {}
+    marcar();
+  }));
+  marcar(); setTimeout(marcar, 300);
+})();
+</script>
 </body></html>
