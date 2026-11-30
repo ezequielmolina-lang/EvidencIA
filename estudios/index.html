@@ -1,5 +1,32 @@
-<!doctype html><html lang="es" data-theme="light"><head><link rel="icon" type="image/svg+xml" href="../favicon.svg"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<div class="sitio-barra"><a class="sitio-marca" href="../"><svg viewBox="0 0 130 60" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#14171F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#A8701A" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a><a class="sitio-volver" href="../#evidencia">← redevidencia.org</a></div>
+<!doctype html><html lang="es" data-theme="light"><head><link rel="icon" type="image/svg+xml" href="../favicon.svg"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style>
+/* Estilo de redevidencia.org (30-nov-2026): blanco, grises neutros, dorado de la marca */
+:root, :root[data-theme="light"], :root:not([data-theme="light"]) {
+  color-scheme: light !important; --bg:#FFFFFF !important; --bg-soft:#F4F4F6 !important; --panel:#FFFFFF !important; --zebra:#F7F7F9 !important;
+  --ink:#14171F !important; --ink-soft:#3A3F4B !important; --mute:#6A6F7C !important; --rule:#E4E4E8 !important;
+  --gold:#A8701A !important; --gold-deep:#8C5C12 !important; --pos:#2F6B4F !important; --pos-bg:#EEF5F1 !important; --neg:#B5482A !important; --neg-bg:#FBEFEC !important;
+}
+body { background:#FFFFFF !important; font-family: Inter, system-ui, sans-serif; font-size:15px; }
+h1 { font-weight:500 !important; letter-spacing:-.012em; font-size:clamp(32px,4vw,54px) !important; }
+h2, h3, .est, .cifra .n, .g { font-weight:500 !important; }
+.lectura, .grupos, .controles, .figura-caja, .cifras, .formula { border-radius:10px !important; }
+.sitio-barra { position:sticky; top:0; z-index:30; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:14px clamp(16px,3vw,40px); background:rgba(255,255,255,.94); border-bottom:1px solid #E4E4E8; backdrop-filter:blur(10px); }
+.sitio-marca { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:#14171F; font:500 24px/1 "Source Serif 4", Georgia, serif; }
+.sitio-marca svg { width:46px; height:22px; } .sitio-marca b { color:#A8701A; font-weight:700; }
+.sitio-volver { color:#3A3F4B; text-decoration:none; font-size:14.5px; font-weight:500; border-bottom:1px solid #A8701A; }
+@media (min-width:1000px) and (min-height:760px){ .controles{ top:62px !important; } }
+</style>
+
+<style>
+/* Sólo base de EvidencIA: sin origen, sin columna del atlas, sin sección de diferencias con el atlas */
+.campo:has(#f-fuente) { display:none !important; }
+table th:nth-child(7), table td:nth-child(7), table th:nth-child(8), table td:nth-child(8) { display:none !important; }
+.cifras .cifra:nth-child(n+4) { display:none !important; }
+.fuente, .nota-atlas, .nota-atlas + *:empty { display:none !important; }
+section.metodo > div:has(h2[data-t="d_tit"]), section.metodo > div:has(h2[data-t="c_tit"]) { display:none !important; }
+</style>
+</head><body>
+<div class="sitio-barra"><a class="sitio-marca" href="../"><svg viewBox="0 0 130 60" width="46" height="22" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#14171F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#A8701A" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a><a class="sitio-volver" href="../#evidencia">← redevidencia.org</a></div>
 
 <title>EvidencIA · Revisión sistemática viva</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -449,7 +476,7 @@ aside.detalle{position:fixed; top:0; right:0; bottom:0; width:min(680px,100%); b
   const FORMA = {Math:"circulo", Coding:"cuadrado", Language:"rombo", Writing:"triangulo", Science:"circulo", Medicine:"cuadrado", Economics:"rombo", Engineering:"triangulo", Mixed:"circulo", Other:"cuadrado"};
 
   let L = "en";
-  try { const h = location.hash.replace("#", ""); L = (h === "es" || h === "en") ? h : (localStorage.getItem("atlas-combinado-idioma") || "en"); } catch (e) {}
+  try { const h = location.hash.replace("#", ""); const sitio = localStorage.getItem("evidencia-lang"); const deSitio = sitio ? ((sitio === "en" || sitio === "fr") ? "en" : "es") : null; L = (h === "es" || h === "en") ? h : (deSitio || "es"); } catch (e) {}
   // En inglés el percentil va como ordinal: 73rd, no 73th (lo vio el usuario el 2026-10-16 al preparar el video).
   const ordEn = n => { const m = Number(n); if (!Number.isFinite(m)) return n; const c = m % 100; return m + (c >= 11 && c <= 13 ? "th" : ({1: "st", 2: "nd", 3: "rd"}[m % 10] || "th")); };
   const t = (k, vars = {}) => { let s = T[L][k] ?? k; Object.entries(vars).forEach(([a, b]) => s = s.split(`{${a}}`).join(L === "en" && a === "p" ? ordEn(b) : b)); return s; };
@@ -808,31 +835,4 @@ aside.detalle{position:fixed; top:0; right:0; bottom:0; width:min(680px,100%); b
 })();
 </script>
 
-
-<style>
-/* Estilo de redevidencia.org (30-nov-2026): blanco, grises neutros, dorado de la marca */
-:root, :root[data-theme="light"], :root:not([data-theme="light"]) {
-  color-scheme: light !important; --bg:#FFFFFF !important; --bg-soft:#F4F4F6 !important; --panel:#FFFFFF !important; --zebra:#F7F7F9 !important;
-  --ink:#14171F !important; --ink-soft:#3A3F4B !important; --mute:#6A6F7C !important; --rule:#E4E4E8 !important;
-  --gold:#A8701A !important; --gold-deep:#8C5C12 !important; --pos:#2F6B4F !important; --pos-bg:#EEF5F1 !important; --neg:#B5482A !important; --neg-bg:#FBEFEC !important;
-}
-body { background:#FFFFFF !important; font-family: Inter, system-ui, sans-serif; font-size:15px; }
-h1 { font-weight:500 !important; letter-spacing:-.012em; font-size:clamp(32px,4vw,54px) !important; }
-h2, h3, .est, .cifra .n, .g { font-weight:500 !important; }
-.lectura, .grupos, .controles, .figura-caja, .cifras, .formula { border-radius:10px !important; }
-.sitio-barra { position:sticky; top:0; z-index:30; display:flex; justify-content:space-between; align-items:center; gap:16px; padding:14px clamp(16px,3vw,40px); background:rgba(255,255,255,.94); border-bottom:1px solid #E4E4E8; backdrop-filter:blur(10px); }
-.sitio-marca { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:#14171F; font:500 24px/1 "Source Serif 4", Georgia, serif; }
-.sitio-marca svg { width:46px; height:22px; } .sitio-marca b { color:#A8701A; font-weight:700; }
-.sitio-volver { color:#3A3F4B; text-decoration:none; font-size:14.5px; font-weight:500; border-bottom:1px solid #A8701A; }
-@media (min-width:1000px) and (min-height:760px){ .controles{ top:62px !important; } }
-</style>
-
-<style>
-/* Sólo base de EvidencIA: sin origen, sin columna del atlas, sin sección de diferencias con el atlas */
-.campo:has(#f-fuente) { display:none !important; }
-table th:nth-child(7), table td:nth-child(7), table th:nth-child(8), table td:nth-child(8) { display:none !important; }
-.cifras .cifra:nth-child(n+4) { display:none !important; }
-.fuente, .nota-atlas, .nota-atlas + *:empty { display:none !important; }
-section.metodo > div:has(h2[data-t="d_tit"]), section.metodo > div:has(h2[data-t="c_tit"]) { display:none !important; }
-</style>
 </body></html>

@@ -64,3 +64,6 @@ h1 em, .section-title em { font-style: italic; font-weight: 400; color: inherit;
 
 .back-link { color: var(--ink-soft); }
 .back-link:hover { color: var(--gold); }
+
+/* recuadros de imágenes en blanco, no gris */
+.hero-image { background: #FFFFFF !important; border: 1px solid var(--rule); }
