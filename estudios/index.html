@@ -1,7 +1,7 @@
 <!doctype html><html lang="es" data-theme="light"><head><link rel="icon" type="image/svg+xml" href="../favicon.svg"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <div class="sitio-barra"><a class="sitio-marca" href="../"><svg viewBox="0 0 130 60" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#14171F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#A8701A" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a><a class="sitio-volver" href="../#evidencia">← redevidencia.org</a></div>
 
-<title>EvidencIA: efectos en el aprendizaje</title>
+<title>EvidencIA · Revisión sistemática viva</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap">
@@ -276,10 +276,10 @@ aside.detalle{position:fixed; top:0; right:0; bottom:0; width:min(680px,100%); b
   // ───────────── Textos de la interfaz, en los dos idiomas
   const T = {
     en: {
-      sello: "EvidencIA database · trials that measured learning",
-      titulo: "EvidencIA: effects on learning, in one place",
-      bajada: "Everything EvidencIA has on learning outcomes: the studies in its database, in one place. Every effect is recomputed from the paper's own numbers with a single rule, the one in the network's meta-analysis, so the studies can be compared with each other.",
-      creditos: `Database: <a href="https://redevidencia.org" target="_blank" rel="noopener">EvidencIA</a>, the Latin American network on AI and the science of learning. Click any row to open the study and compare it with the atlas estimates.`,
+      sello: "Living systematic review",
+      titulo: "A living systematic review of AI and learning",
+      bajada: "The studies in the EvidencIA database that measured learning outcomes, in one place. Every effect is recomputed from the paper’s own numbers with a single rule, the one in the network’s systematic review, so the studies can be compared with each other. It is updated as new studies come in: it is a living review, and the next EvidencIA brief comes from it.",
+      creditos: `Built on two pieces of work, with thanks: the network’s systematic review, <a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf" target="_blank" rel="noopener">Can EdTech Close Learning Gaps?</a> (Burneo Terán, Dinarte-Diaz, Lopez and Molina, 2026), which sets the rule used to recompute every effect, and Germán Reyes’s <a href="https://aiskillatlas.org/" target="_blank" rel="noopener">AI and Human Skill Atlas</a>, which helped us find and compare studies. Click any row to open the study and see how its effect was computed.`,
       lect_tit: "How to read an effect in standard deviations",
       lect_txt: "Effects are in standard deviations (SD) of the outcome in the control group. An effect of 0.20 SD means that the average student who used the AI tool scored 0.20 standard deviations above the average student in the control group. For a student in the middle of the control group, that is a move from the 50th to about the 58th percentile.",
       frase: "Across the {n} estimates shown, the pooled effect is <b>{m} SD</b> (95% CI {lo} to {hi}). A student in the middle of the control group would move from the 50th to about the <b>{p} percentile</b>.",
@@ -352,10 +352,10 @@ aside.detalle{position:fixed; top:0; right:0; bottom:0; width:min(680px,100%); b
       sin_g: "{n} further estimates could not be standardized with any rule, because the paper reports neither the SD, nor the standard error, nor an effect in SD. They are not shown, which leaves out {k} studies: {lista}.",
     },
     es: {
-      sello: "Base de EvidencIA · ensayos que midieron aprendizaje",
-      titulo: "EvidencIA: los efectos en el aprendizaje, en un solo lugar",
-      bajada: "Todo lo que EvidencIA reúne sobre resultados de aprendizaje: los estudios de su base, en un solo lugar. Cada efecto está recalculado desde los números del paper con una misma regla, la del meta-análisis de la red, para que se puedan comparar entre sí.",
-      creditos: `Base: <a href="https://redevidencia.org" target="_blank" rel="noopener">EvidencIA</a>, red latinoamericana sobre IA y ciencia del aprendizaje. Haz clic en una fila para ver el estudio y compararlo con las estimaciones del atlas.`,
+      sello: "Revisión sistemática viva",
+      titulo: "Una revisión sistemática viva sobre IA y aprendizaje",
+      bajada: "Los estudios de la base de EvidencIA que midieron resultados de aprendizaje, en un solo lugar. Cada efecto está recalculado desde los números del paper con una misma regla, la de la revisión sistemática de la red, para que se puedan comparar entre sí. Se actualiza a medida que entran estudios nuevos: es una revisión viva, y de aquí sale el próximo brief de EvidencIA.",
+      creditos: `Se construye sobre dos trabajos, a los que agradecemos: la revisión sistemática de la red, <a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf" target="_blank" rel="noopener">Can EdTech Close Learning Gaps?</a> (Burneo Terán, Dinarte-Diaz, Lopez y Molina, 2026), que fija la regla con la que se recalcula cada efecto, y <a href="https://aiskillatlas.org/" target="_blank" rel="noopener">The AI and Human Skill Atlas</a> de Germán Reyes, que nos ayudó a encontrar y comparar estudios. Haz clic en una fila para ver el estudio y cómo se calculó su efecto.`,
       lect_tit: "Cómo leer un efecto en desviaciones estándar",
       lect_txt: "Los efectos están en desviaciones estándar (DE) del resultado en el grupo de control. Un efecto de 0,20 DE quiere decir que el estudiante promedio que usó la herramienta de IA sacó 0,20 desviaciones estándar más que el estudiante promedio del grupo de control. Para un estudiante en la mitad del grupo de control, es pasar del percentil 50 a cerca del 58.",
       frase: "En las {n} estimaciones que se ven, el efecto combinado es de <b>{m} DE</b> (IC 95 %: {lo} a {hi}). Un estudiante en la mitad del grupo de control pasaría del percentil 50 a cerca del <b>percentil {p}</b>.",
