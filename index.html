@@ -2223,6 +2223,22 @@
   .base-more .section-lede { margin: 0; max-width: none; }
   .base-more .evidence-levels { max-width: none; margin: 0; }
   @media (max-width: 900px) { .base-more { grid-template-columns: 1fr; } }
+
+  /* Reportes destacados (30-nov) */
+  .featured { margin-top: clamp(64px, 7vw, 112px); padding-top: 28px; border-top: 1px solid var(--rule); }
+  .fx-h { max-width: none !important; font-size: clamp(28px, 2.9vw, 42px) !important; }
+  .fx-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 3vw, 44px); margin-top: 28px; }
+  .fx-card { display: block; text-decoration: none; color: var(--ink); }
+  .fx-pic { aspect-ratio: 4 / 3; background: #F4F4F6; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 18px; }
+  .fx-pic img { max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 10px 28px -16px rgba(20,23,31,.35); }
+  .fx-org { font-size: 12.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-mute); margin: 16px 0 6px; }
+  .fx-t { font-family: var(--display); font-weight: 500; font-size: 21px; line-height: 1.25; margin-bottom: 8px; }
+  .fx-p { font-size: 15.5px; line-height: 1.55; color: var(--ink-soft); margin: 0 0 10px; }
+  .fx-open { font-size: 14.5px; font-weight: 600; border-bottom: 1px solid var(--acento); }
+  .fx-card:hover .fx-t { color: var(--acento); }
+  .fx-note { font-size: 14.5px; color: var(--ink-mute); margin-top: 24px; }
+  @media (max-width: 1000px) { .fx-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 600px) { .fx-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -2733,7 +2749,13 @@
 
 
 
-      <div id="papers-blocks"></div>
+            <div class="featured">
+        <div class="section-eyebrow" data-i18n="fx.k">Reportes destacados</div>
+        <h2 class="section-title fx-h" data-i18n="fx.h">Lo último del Banco Mundial y de los socios de la red.</h2>
+        <div class="fx-grid" id="fx-grid"></div>
+        <p class="fx-note" data-i18n="fx.note">Van cambiando con el tiempo. Estos y los más de 1.900 documentos de la base están en el conector.</p>
+      </div>
+      <div id="papers-blocks" hidden></div>
 
       <div class="papers-companions">
         <a class="companion-card" href="https://empirical.criscob.chatgpt.site/" target="_blank" rel="noopener">
@@ -3308,6 +3330,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'fx.k': 'Reportes destacados',
+    'fx.h': 'Lo último del Banco Mundial y de los socios de la red.',
+    'fx.note': 'Van cambiando con el tiempo. Estos y los más de 1.900 documentos de la base están en el conector.',
+    'fx.open': 'Abrir',
     'sw.tutor': 'Tutor guiado',
     'sw.orientacion': 'Guía de uso',
     'sw.abierta': 'Uso libre',
@@ -3766,6 +3792,10 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'fx.k': 'Featured reports',
+    'fx.h': 'The latest from the World Bank and the network’s partners.',
+    'fx.note': 'They change over time. These and the 1,900+ documents in the base are in the connector.',
+    'fx.open': 'Open',
     'sw.tutor': 'Guided tutor',
     'sw.orientacion': 'Usage guide',
     'sw.abierta': 'Free use',
@@ -4224,6 +4254,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'fx.k': 'Relatórios em destaque',
+    'fx.h': 'O mais recente do Banco Mundial e dos parceiros da rede.',
+    'fx.note': 'Vão mudando com o tempo. Estes e os mais de 1.900 documentos da base estão no conector.',
+    'fx.open': 'Abrir',
     'sw.tutor': 'Tutor guiado',
     'sw.orientacion': 'Guia de uso',
     'sw.abierta': 'Uso livre',
@@ -4682,6 +4716,10 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'fx.k': 'Rapports à la une',
+    'fx.h': 'Le plus récent de la Banque mondiale et des partenaires du réseau.',
+    'fx.note': 'Ils changent avec le temps. Ceux-ci et les plus de 1 900 documents de la base sont dans le connecteur.',
+    'fx.open': 'Ouvrir',
     'sw.tutor': 'Tuteur guidé',
     'sw.orientacion': 'Guide d’usage',
     'sw.abierta': 'Usage libre',
@@ -5106,6 +5144,25 @@ renderForest(document.documentElement.lang || 'es');
   window.addEventListener('hashchange', () => setTimeout(() => { fit(); vp(); }, 60));
   window.addEventListener('resize', () => { fit(); vp(); });
 })();
+
+
+// Reportes destacados: los dos más recientes siempre primero; el resto rota cada semana. Hasta seis.
+const FEATURED = [{"k": "dm", "fecha": "2026-11-05", "url": "https://arxiv.org/abs/2611.05417", "titulo": "Organizing Intelligence", "org": {"es": "Google DeepMind · noviembre de 2026", "en": "Google DeepMind · November 2026", "pt": "Google DeepMind · novembro de 2026", "fr": "Google DeepMind · novembre 2026"}, "txt": {"es": "Imas, Koh y Legg, junto al ensayo The Economics of Intelligence: cómo la capacidad de la IA para coordinarse podría cambiar el tamaño de las empresas y los salarios. Es un modelo, no resultados observados.", "en": "Imas, Koh and Legg, alongside the essay The Economics of Intelligence: how AI’s ability to coordinate could change firm size and wages. It is a model, not observed results.", "pt": "Imas, Koh e Legg, junto ao ensaio The Economics of Intelligence: como a capacidade da IA de se coordenar poderia mudar o tamanho das empresas e os salários. É um modelo, não resultados observados.", "fr": "Imas, Koh et Legg, avec l’essai The Economics of Intelligence : comment la capacité de l’IA à se coordonner pourrait changer la taille des entreprises et les salaires. C’est un modèle, pas des résultats observés."}}, {"k": "ms", "fecha": "2026-10-26", "url": "https://blogs.microsoft.com/on-the-issues/2026/10/26/learning-curves-the-future-of-education-from-classrooms-to-careers-in-an-ai-driven-world/", "titulo": "Learning Curves: Rethinking Education from Classrooms to Careers in an AI-driven World", "org": {"es": "Microsoft AI Economy Institute · 2026", "en": "Microsoft AI Economy Institute · 2026", "pt": "Microsoft AI Economy Institute · 2026", "fr": "Microsoft AI Economy Institute · 2026"}, "txt": {"es": "El libro de la segunda cohorte del instituto sobre IA, escuela y trabajo. El capítulo 9, de la red, cuenta el ensayo con 1.269 docentes en Lima.", "en": "The institute’s second-cohort book on AI, school and work. Chapter 9, by the network, tells the story of the trial with 1,269 teachers in Lima.", "pt": "O livro da segunda turma do instituto sobre IA, escola e trabalho. O capítulo 9, da rede, conta o ensaio com 1.269 professores em Lima.", "fr": "Le livre de la deuxième promotion de l’institut sur l’IA, l’école et le travail. Le chapitre 9, du réseau, raconte l’essai mené avec 1 269 enseignants à Lima."}}, {"k": "wdr", "fecha": "2026-09-15", "url": "https://openknowledge.worldbank.org/entities/publication/8d048ad2-5cc3-4fc0-ba22-2e1f82f5d7de", "titulo": "World Development Report 2026: The Promise of Artificial Intelligence", "org": {"es": "Banco Mundial · 2026", "en": "World Bank · 2026", "pt": "Banco Mundial · 2026", "fr": "Banque mondiale · 2026"}, "txt": {"es": "Qué significa la IA para los países de ingreso bajo y mediano y qué política pública debería seguir. El marco para leer el resto de la evidencia.", "en": "What AI means for low- and middle-income countries and the public policy that should follow. The frame for reading the rest of the evidence.", "pt": "O que a IA significa para países de baixa e média renda e qual política pública deve segui-la. O quadro para ler o restante da evidência.", "fr": "Ce que l’IA signifie pour les pays à revenu faible et intermédiaire et les politiques publiques qui devraient suivre. Le cadre pour lire le reste des données probantes."}}, {"k": "anth", "fecha": "2026-09-01", "url": "https://www.anthropic.com/economic-index", "titulo": "Anthropic Economic Index", "org": {"es": "Anthropic", "en": "Anthropic", "pt": "Anthropic", "fr": "Anthropic"}, "txt": {"es": "Datos abiertos sobre cómo se usa Claude en distintas tareas y países. Describe el uso de la IA, no el efecto sobre los empleos.", "en": "Open data on how Claude is used across tasks and countries. It describes AI use, not its effect on jobs.", "pt": "Dados abertos sobre como o Claude é usado em diferentes tarefas e países. Descreve o uso da IA, não o efeito sobre os empregos.", "fr": "Des données ouvertes sur l’usage de Claude selon les tâches et les pays. Elles décrivent l’usage de l’IA, pas son effet sur l’emploi."}}, {"k": "costing", "fecha": "2026-07-15", "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099317007132640857", "titulo": "Costing AI Use in Education in Low- and Middle-Income Countries", "org": {"es": "Banco Mundial · julio de 2026", "en": "World Bank · July 2026", "pt": "Banco Mundial · julho de 2026", "fr": "Banque mondiale · juillet 2026"}, "txt": {"es": "Los costos reales de adoptar IA en educación y cómo presupuestarla más allá del piloto.", "en": "The real costs of adopting AI in education and how to budget for it beyond the pilot.", "pt": "Os custos reais de adotar IA na educação e como orçá-la além do piloto.", "fr": "Les coûts réels de l’adoption de l’IA en éducation et comment la budgétiser au-delà du pilote."}}, {"k": "airev", "fecha": "2024-06-01", "url": "https://documentos.bancomundial.org/en/publication/documents-reports/documentdetail/099734306182493324", "url_es": "https://documentos.bancomundial.org/es/publication/documents-reports/documentdetail/099355206192434920", "url_pt": "https://documentos.bancomundial.org/pt/publication/documents-reports/documentdetail/099735306272422279", "titulo": "AI Revolution in Education: What You Need to Know", "org": {"es": "Banco Mundial · 2024", "en": "World Bank · 2024", "pt": "Banco Mundial · 2024", "fr": "Banque mondiale · 2024"}, "txt": {"es": "Qué funciona en IA y aprendizaje, qué no, y por qué la diferencia está en el diseño.", "en": "What works in AI and learning, what does not, and why the difference lies in the design.", "pt": "O que funciona em IA e aprendizagem, o que não funciona, e por que a diferença está no desenho.", "fr": "Ce qui fonctionne en matière d’IA et d’apprentissage, ce qui ne fonctionne pas, et pourquoi la différence tient à la conception."}}];
+function renderFeatured(lang) {
+  const g = document.getElementById('fx-grid'); if (!g) return;
+  const l = I18N[lang] ? lang : 'es';
+  const items = FEATURED.slice().sort((a, b) => b.fecha.localeCompare(a.fecha));
+  const fijos = items.slice(0, 2), resto = items.slice(2);
+  const sem = Math.floor(Date.now() / 604800000), k = resto.length ? sem % resto.length : 0;
+  const lista = fijos.concat(resto.slice(k), resto.slice(0, k)).slice(0, 6);
+  const abrir = (I18N[l] && I18N[l]['fx.open']) || 'Abrir';
+  g.innerHTML = lista.map(it => {
+    const url = it['url_' + l] || it.url;
+    return '<a class="fx-card" href="' + url + '" target="_blank" rel="noopener"><div class="fx-pic"><img src="img/reportes/' + it.k + '.jpg" alt="" loading="lazy"></div>'
+      + '<div class="fx-org">' + it.org[l] + '</div><h3 class="fx-t">' + it.titulo + '</h3><p class="fx-p">' + it.txt[l] + '</p><span class="fx-open">' + abrir + '</span></a>';
+  }).join('');
+}
+renderFeatured(document.documentElement.lang || 'es');
 
 const PAPERS = [
   // ============ WB GUIDES ============
@@ -5759,6 +5816,7 @@ function applyLang(lang) {
     b.classList.toggle('active', b.dataset.lang === lang);
   });
   renderEvidenceBlocks(lang);
+  if (typeof renderFeatured === 'function') renderFeatured(lang);
   if (typeof renderForest === 'function') renderForest(lang);
   document.querySelectorAll('video[data-src-es]').forEach(v => { const l = (lang === 'en' || lang === 'fr') ? 'en' : 'es'; if (!v.src.endsWith(v.dataset['src' + l[0].toUpperCase() + l.slice(1)])) { v.pause(); v.src = v.dataset['src' + l[0].toUpperCase() + l.slice(1)]; v.poster = v.dataset['poster' + l[0].toUpperCase() + l.slice(1)]; } });
   try { localStorage.setItem('evidencia-lang', lang); } catch (_) {}
