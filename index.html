@@ -1804,13 +1804,61 @@
   .hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 35%; border-radius: 4px; }
   .hero-photo figcaption { margin-top: 10px; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: rgba(244,244,247,0.55); }
   @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 32px; } .hero-photo img { aspect-ratio: 16 / 10; } }
+
+  /* Pestañas (30-nov) */
+  section[id], [id].form-card, #conector { scroll-margin-top: 88px; }
+  body.tabs section[data-view] { display: none; }
+  body.tabs section[data-view].view-on { display: block; }
+  .nav-links .tab { position: relative; padding: 6px 2px; font-size: 14px; color: var(--ink-mute); }
+  .nav-links .tab.active { color: var(--ink); }
+  .nav-links .tab.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; background: var(--gold); }
+  .nav-links .nav-cta { border: 1px solid var(--ink); color: var(--ink); padding: 7px 14px; border-radius: 3px; }
+  .nav-links .nav-cta.active::after { display: none; }
+  .nav-links .nav-cta.active, .nav-links .nav-cta:hover { background: var(--ink); color: #FFF; }
+  .nav-links { gap: 22px; }
+  @media (max-width: 1080px) { .nav-links a[href="#problema"], .nav-links a[href="#newsletter-preview"] { display: inline; } }
+  @media (max-width: 900px) {
+    .nav { flex-wrap: wrap; row-gap: 6px; }
+    .nav-links { order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; gap: 18px; padding-bottom: 4px; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a:not(.nav-cta), .nav-links .tab { display: inline-block !important; }
+  }
+  /* Lo que viene */
+  .next-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--ink); margin-top: 8px; }
+  .next-item { display: block; padding: 28px 28px 32px 0; text-decoration: none; color: var(--ink); border-right: 1px solid var(--rule); }
+  .next-item + .next-item { padding-left: 28px; }
+  .next-item:last-child { border-right: 0; }
+  .next-k { font-family: var(--mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); margin-bottom: 14px; }
+  .next-item h3 { font-family: var(--display); font-weight: 700; font-size: 24px; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 12px; }
+  .next-item p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; }
+  .next-cta { display: inline-block; margin-top: 16px; font-size: 14px; font-weight: 600; border-bottom: 1px solid var(--gold); }
+  .next-item:hover h3 { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+  /* Página de Evals */
+  .evals-page .section-title { max-width: 20ch; }
+  .ev-h { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-mute); margin: 56px 0 16px; }
+  .ev-steps { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--ink); }
+  .ev-step { padding: 24px 24px 8px 0; }
+  .ev-step + .ev-step { padding-left: 24px; border-left: 1px solid var(--rule); }
+  .ev-n { font-family: var(--mono); color: var(--gold); font-size: 13px; margin-bottom: 14px; }
+  .ev-step h3 { font-family: var(--display); font-weight: 700; font-size: 24px; letter-spacing: -0.02em; margin-bottom: 8px; }
+  .ev-step p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; }
+  .ev-rules ul { list-style: none; padding: 0; margin: 0; max-width: 860px; }
+  .ev-rules li { padding: 18px 0; border-top: 1px solid var(--rule); font-size: 17px; line-height: 1.65; color: var(--ink-soft); }
+  .ev-rules li strong { color: var(--ink); }
+  .ev-fine { color: var(--ink-mute); font-size: 15px; max-width: 70ch; margin: 36px 0 24px; }
+  .brief-card { border-style: dashed; }
+  @media (max-width: 900px) {
+    .next-grid, .ev-steps { grid-template-columns: 1fr; }
+    .next-item, .next-item + .next-item { padding: 24px 0; border-right: 0; border-bottom: 1px solid var(--rule); }
+    .ev-step, .ev-step + .ev-step { padding: 20px 0; border-left: 0; border-bottom: 1px solid var(--rule); }
+  }
 </style>
 </head>
 <body>
 
 <header class="site">
   <div class="container nav">
-    <a class="brand" href="#top" aria-label="EvidencIA">
+    <a class="brand" href="#inicio" aria-label="EvidencIA">
       <svg class="brand-mark" viewBox="0 0 130 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         
         <path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#0F0E0C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
@@ -1819,14 +1867,12 @@
       <span class="brand-word">Evidenc<b>IA</b></span>
     </a>
     <nav class="nav-links">
-      <a href="#problema" data-i18n="nav.problem">Lo que sabemos</a>
-      <a href="#construyendo" data-i18n="nav.building">Qué construimos</a>
-      <a href="#conversaciones" data-i18n="nav.events">Conversaciones</a>
-      <a href="#newsletter-preview" data-i18n="nav.newsletter">Newsletter</a>
-      <a href="#iniciativas" data-i18n="nav.initiatives">Iniciativas</a>
-      <a href="#publicaciones" data-i18n="nav.publications">Publicaciones</a>
-      <a href="#evidencia" data-i18n="nav.research">Evidencia</a>
-      <a href="#sumarte" data-i18n="nav.join" class="nav-cta">Súmate</a>
+      <a href="#inicio" class="tab" data-tab="inicio" data-i18n="nav.home">Inicio</a>
+      <a href="#evidencia" class="tab" data-tab="evidencia" data-i18n="nav.research">Evidencia</a>
+      <a href="#evals" class="tab" data-tab="evals" data-i18n="nav.evals">Evals</a>
+      <a href="#iniciativas" class="tab" data-tab="iniciativas" data-i18n="nav.initiatives">Iniciativas</a>
+      <a href="#red" class="tab" data-tab="red" data-i18n="nav.network">La red</a>
+      <a href="#sumarte" class="tab nav-cta" data-tab="sumarte" data-i18n="nav.join">Súmate</a>
       <div class="lang" role="tablist" aria-label="Language">
         <button data-lang="es" class="active" aria-label="Español">ES</button>
         <button data-lang="en" aria-label="English">EN</button>
@@ -1840,7 +1886,7 @@
 <main id="top">
 
   <!-- HERO -->
-  <section class="hero hero-dark" style="border-top: 0;">
+  <section data-view="inicio" id="inicio" class="hero hero-dark" style="border-top: 0;">
     <div class="container">
       <div class="hero-grid">
       <div class="hero-copy">
@@ -1888,7 +1934,7 @@
 
   <!-- PROBLEMA -->
   <!-- EPIGRAPH -->
-  <section class="epigraph" style="border-top: 0;">
+  <section data-view="red" id="red" class="epigraph" style="border-top: 0;">
     <div class="container">
       <blockquote>
         <span data-i18n="epi.quote">La memoria es el residuo del pensamiento.</span>
@@ -1900,7 +1946,7 @@
   </section>
 
   <!-- WHY EVIDENCIA, mission essay -->
-  <section class="essay" id="por-que">
+  <section data-view="red" class="essay" id="por-que">
     <div class="container">
       <div class="section-eyebrow" data-i18n="essay.eyebrow">Por qué EvidencIA</div>
       <blockquote class="essay-pullquote" data-i18n="essay.pullquote">Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.</blockquote>
@@ -1924,7 +1970,7 @@
     </div>
   </section>
 
-  <section id="problema" class="know">
+  <section data-view="inicio" id="problema" class="know">
     <div class="container">
       <div class="know-intro">
         <div class="know-text">
@@ -1971,9 +2017,34 @@
     </div>
   </section>
 
+  <section data-view="inicio" id="lo-que-viene" class="next">
+    <div class="container">
+      <div class="section-eyebrow" data-i18n="next.eyebrow">Lo que viene</div>
+      <div class="next-grid">
+        <a class="next-item" href="#publicaciones">
+          <div class="next-k" data-i18n="next.brief.k">Próximamente · Brief</div>
+          <h3 data-i18n="next.brief.t">¿La IA ayuda a aprender? ¿Bajo qué condiciones?</h3>
+          <p data-i18n="next.brief.p">Un brief corto con lo que muestran los ensayos aleatorios de la base: cuándo la IA mejora el aprendizaje, cuándo lo daña y qué falta saber.</p>
+        </a>
+        <a class="next-item" href="#evals">
+          <div class="next-k" data-i18n="next.evals.k">En prueba · EvidencIA Evals</div>
+          <h3 data-i18n="next.evals.t">Evaluar plataformas educativas con evidencia que se puede reabrir.</h3>
+          <p data-i18n="next.evals.p">Para quienes compran plataformas con dinero público y después tienen que defender la decisión.</p>
+          <span class="next-cta" data-i18n="next.evals.cta">Cómo funciona</span>
+        </a>
+        <a class="next-item" href="#conversaciones">
+          <div class="next-k" data-i18n="next.ife.k">28 de enero de 2027 · Lanzamiento</div>
+          <h3 data-i18n="next.ife.t">Aprender de verdad. Qué IA sí, qué IA no.</h3>
+          <p data-i18n="next.ife.p">Plenario en la Conferencia IFE del Tecnológico de Monterrey.</p>
+          <span class="next-cta" data-i18n="next.ife.cta">Ver el evento</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- CONSTRUYENDO -->
   <!-- SOCIOS -->
-  <section id="socios">
+  <section data-view="red" id="socios">
     <div class="container">
       <div class="section-eyebrow" data-i18n="part.eyebrow">Socios</div>
       <h2 class="section-title" data-i18n="part.title">Quiénes forman la red.</h2>
@@ -2022,7 +2093,7 @@
     </div>
   </section>
 
-  <section id="construyendo">
+  <section data-view="red" id="construyendo">
     <div class="container">
       <div class="section-eyebrow" data-i18n="build.eyebrow">Qué construimos</div>
       <h2 class="section-title" data-i18n="build.title">Newsletter, seminarios y comunidad.</h2>
@@ -2061,7 +2132,7 @@
   </section>
 
   <!-- CONVERSACIONES -->
-  <section id="conversaciones">
+  <section data-view="red" id="conversaciones">
     <div class="container">
       <div class="section-eyebrow" data-i18n="conv.eyebrow">Conversaciones</div>
       <h2 class="section-title" data-i18n="conv.title">Encuentros públicos de la red.</h2>
@@ -2133,7 +2204,7 @@
   </section>
 
   <!-- NEWSLETTER PREVIEW -->
-  <section id="newsletter-preview">
+  <section data-view="red" id="newsletter-preview">
     <div class="container">
       <div class="section-eyebrow" data-i18n="nlp.eyebrow">Cómo se ve el newsletter</div>
       <h2 class="section-title" data-i18n="nlp.title">Cinco secciones, dos minutos de lectura.</h2>
@@ -2237,7 +2308,7 @@
   </section>
 
   <!-- INICIATIVAS -->
-  <section id="iniciativas">
+  <section data-view="iniciativas" id="iniciativas">
     <div class="container">
       <div class="section-eyebrow" data-i18n="init.eyebrow">Iniciativas</div>
       <h2 class="section-title" data-i18n="init.title">Programas en marcha en la región.</h2>
@@ -2315,57 +2386,9 @@
     </div>
   </section>
 
-  <!-- PUBLICACIONES DE LA RED -->
-  <section id="publicaciones">
-    <div class="container">
-      <div class="section-eyebrow" data-i18n="pub.eyebrow">Publicaciones de la red</div>
-      <h2 class="section-title" data-i18n="pub.title">Investigación propia con estándares de rigor.</h2>
-      <p class="section-lede" data-i18n="pub.lede">Papers, síntesis y meta-análisis producidos por los socios de la red. Aporte propio a la conversación regional, distinto en categoría de la curaduría de terceros que vive en la <a href="#evidencia">Base de evidencia</a>.</p>
-
-      <article class="publication-card">
-        <div class="pub-kicker" data-i18n="pub.p2.kicker">Policy Research Working Paper 11476 · Banco Mundial, octubre de 2026</div>
-        <h3 class="pub-title">Not Faster, but Better: Generative AI and Teacher Skill in Peru</h3>
-        <div class="pub-byline">Carla Z. Glave · Carolina Lopez · Ezequiel Molina · Román Andrés Zárate</div>
-        <p class="pub-hook" data-i18n="pub.p2.hook">Ensayo aleatorizado con <strong>1.269 docentes de 6to grado en 390 escuelas públicas de Lima</strong>. Un día de capacitación, una licencia de Copilot y ocho meses de seguimiento por WhatsApp elevan con fuerza el uso de la IA, pero <strong>no ahorran tiempo en ninguna de siete tareas centrales</strong>.</p>
-
-        <ul class="pub-findings">
-          <li data-i18n="pub.p2.f1"><strong>Mejores prompts:</strong> +0,29 puntos en una rúbrica de 5 basada en la capacitación y +0,38 en otra diseñada de forma independiente, ambas evaluadas a ciegas. La habilidad va más allá de lo enseñado.</li>
-          <li data-i18n="pub.p2.f2"><strong>Mejor juicio sobre la IA:</strong> 9,9 pp menos de probabilidad de evaluar mal un prompt débil y 6,7 pp menos de aceptar como buena una respuesta inadecuada.</li>
-          <li data-i18n="pub.p2.f3"><strong>Las brechas se achican:</strong> las mayores ganancias fueron para los docentes por encima de la mediana de edad, 54 años, que partían más atrás.</li>
-        </ul>
-
-        <div class="pub-cta-row">
-          <a class="pub-cta pub-cta-primary" href="https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf" target="_blank" rel="noopener"><span data-i18n="pub.p2.cta.paper">Leer el paper</span> <span aria-hidden="true">→</span></a>
-          <a class="pub-cta pub-cta-secondary" href="iniciativas/la-ia-en-el-aula.html" data-i18n="pub.p2.cta.prog">Conoce el programa</a>
-        </div>
-
-        <p class="pub-fineprint" data-i18n="pub.p2.fine">Financiado por el Human Capital Project del Banco Mundial y el Microsoft AI Economy Institute. Registrado en el AEA RCT Registry, con paquete de reproducibilidad verificado.</p>
-      </article>
-
-      <article class="publication-card">
-        <div class="pub-kicker" data-i18n="pub.p1.kicker">Documento de referencia · Informe sobre el Desarrollo Mundial 2026</div>
-        <h3 class="pub-title" data-i18n="pub.p1.title">¿Puede la EdTech cerrar las brechas de aprendizaje?</h3>
-        <div class="pub-byline" data-i18n="pub.p1.byline">Alegría Burneo Terán · Lelys Dinarte-Diaz · Carolina Lopez · Ezequiel Molina</div>
-        <p class="pub-hook" data-i18n="pub.p1.hook">Meta-análisis de <strong>191 tamaños de efecto de 14 estudios en diez economías</strong> que sobreviven a un filtro estricto: grupo de control puro, atrición &lt;30 %, instrumentos validados. De 4.117 registros revisados, solo esos 14 cumplen el estándar, <strong>ninguno en un país de bajos ingresos</strong>.</p>
-
-        <ul class="pub-findings">
-          <li data-i18n="pub.p1.f1"><strong>+0,125 SD</strong>, el efecto pooled de herramientas adaptativas y de IA, por encima de la mediana de 0,10 SD para intervenciones educativas evaluadas con RCT.</li>
-          <li data-i18n="pub.p1.f2"><strong>La IA generativa no supera</strong> al software adaptativo que reemplaza: +0,022 SD (SE 0,075). Solo 3 estudios evalúan herramientas generativas.</li>
-          <li data-i18n="pub.p1.f3"><strong>0 de 14 estudios en países de bajos ingresos</strong>; solo 2 reportan costos comparables: la promesa de "personalización a fracción del costo de la tutoría" casi nunca se ha medido junto al efecto que busca justificar.</li>
-        </ul>
-
-        <div class="pub-cta-row">
-          <a class="pub-cta pub-cta-primary" href="https://lnkd.in/g69U9nFg" target="_blank" rel="noopener"><span data-i18n="pub.p1.cta.paper">Leer el paper</span> <span aria-hidden="true">→</span></a>
-          <a class="pub-cta pub-cta-secondary" href="https://lnkd.in/g2kNYgDF" target="_blank" rel="noopener" data-i18n="pub.p1.cta.nb">Interrogar la evidencia con NotebookLM</a>
-        </div>
-
-        <p class="pub-fineprint" data-i18n="pub.p1.fine">La búsqueda cerró en mayo de 2026; trabajos posteriores no están incluidos. Contexto: el paper fue preparado como documento de referencia para el <em>Informe sobre el Desarrollo Mundial 2026, La promesa de la inteligencia artificial</em>.</p>
-      </article>
-    </div>
-  </section>
 
   <!-- BASE DE EVIDENCIA -->
-  <section id="evidencia">
+  <section data-view="evidencia" id="evidencia">
     <div class="container">
       <div class="section-eyebrow" data-i18n="res.eyebrow">Base de evidencia</div>
       <h2 class="section-title" data-i18n="res.title">Todo lo que sabemos sobre IA y aprendizaje, y cuánto peso puede cargar cada pieza.</h2>
@@ -2401,12 +2424,6 @@
         <p class="pub-fineprint" data-i18n="res.mcp.fine">Funciona en Claude, ChatGPT, Gemini y editores como VS Code o Cursor. Si tu institución no permite conectores, hay un paquete descargable con la misma evidencia.</p>
       </article>
 
-      <article class="publication-card connector-card evals-card" id="evals">
-        <div class="pub-kicker" data-i18n="res.evals.kicker">En prueba · EvidencIA Evals</div>
-        <h3 class="pub-title" data-i18n="res.evals.title">Revisar una plataforma educativa con evidencia que se puede reabrir.</h3>
-        <p class="pub-hook" data-i18n="res.evals.hook">EvidencIA Evals recorre una plataforma de aprendizaje como lo haría un estudiante y entrega un diagnóstico en el que cada puntaje cita su evidencia: una captura y el texto de la página, guardados para poder revisarlos un año después. Lo que no se pudo observar se informa como no evaluado, nunca como un cero.</p>
-        <p class="pub-fineprint" data-i18n="res.evals.fine">Pensado para quienes compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados.</p>
-      </article>
 
       <div id="papers-blocks"></div>
 
@@ -2465,8 +2482,89 @@
     </div>
   </section>
 
+  <!-- PUBLICACIONES DE LA RED -->
+  <section data-view="evidencia" id="publicaciones">
+    <div class="container">
+      <div class="section-eyebrow" data-i18n="pub.eyebrow">Publicaciones de la red</div>
+      <h2 class="section-title" data-i18n="pub.title">Investigación propia con estándares de rigor.</h2>
+      <p class="section-lede" data-i18n="pub.lede">Papers, síntesis y meta-análisis producidos por los socios de la red. Aporte propio a la conversación regional, distinto en categoría de la curaduría de terceros que vive en la <a href="#evidencia">Base de evidencia</a>.</p>
+
+      <article class="publication-card brief-card">
+        <div class="pub-kicker" data-i18n="next.brief.k">Próximamente · Brief</div>
+        <h3 class="pub-title" data-i18n="next.brief.t">¿La IA ayuda a aprender? ¿Bajo qué condiciones?</h3>
+        <p class="pub-hook" data-i18n="next.brief.p">Un brief corto con lo que muestran los ensayos aleatorios de la base: cuándo la IA mejora el aprendizaje, cuándo lo daña y qué falta saber.</p>
+        <div class="pub-cta-row"><a class="pub-cta pub-cta-secondary" href="#newsletter" data-i18n="next.brief.cta">Recíbelo por el newsletter</a></div>
+      </article>
+
+      <article class="publication-card">
+        <div class="pub-kicker" data-i18n="pub.p2.kicker">Policy Research Working Paper 11476 · Banco Mundial, octubre de 2026</div>
+        <h3 class="pub-title">Not Faster, but Better: Generative AI and Teacher Skill in Peru</h3>
+        <div class="pub-byline">Carla Z. Glave · Carolina Lopez · Ezequiel Molina · Román Andrés Zárate</div>
+        <p class="pub-hook" data-i18n="pub.p2.hook">Ensayo aleatorizado con <strong>1.269 docentes de 6to grado en 390 escuelas públicas de Lima</strong>. Un día de capacitación, una licencia de Copilot y ocho meses de seguimiento por WhatsApp elevan con fuerza el uso de la IA, pero <strong>no ahorran tiempo en ninguna de siete tareas centrales</strong>.</p>
+
+        <ul class="pub-findings">
+          <li data-i18n="pub.p2.f1"><strong>Mejores prompts:</strong> +0,29 puntos en una rúbrica de 5 basada en la capacitación y +0,38 en otra diseñada de forma independiente, ambas evaluadas a ciegas. La habilidad va más allá de lo enseñado.</li>
+          <li data-i18n="pub.p2.f2"><strong>Mejor juicio sobre la IA:</strong> 9,9 pp menos de probabilidad de evaluar mal un prompt débil y 6,7 pp menos de aceptar como buena una respuesta inadecuada.</li>
+          <li data-i18n="pub.p2.f3"><strong>Las brechas se achican:</strong> las mayores ganancias fueron para los docentes por encima de la mediana de edad, 54 años, que partían más atrás.</li>
+        </ul>
+
+        <div class="pub-cta-row">
+          <a class="pub-cta pub-cta-primary" href="https://documents1.worldbank.org/curated/en/099309210012625906/pdf/IDU-c261aadb-6c32-48af-a07c-9cff5e86c716.pdf" target="_blank" rel="noopener"><span data-i18n="pub.p2.cta.paper">Leer el paper</span> <span aria-hidden="true">→</span></a>
+          <a class="pub-cta pub-cta-secondary" href="iniciativas/la-ia-en-el-aula.html" data-i18n="pub.p2.cta.prog">Conoce el programa</a>
+        </div>
+
+        <p class="pub-fineprint" data-i18n="pub.p2.fine">Financiado por el Human Capital Project del Banco Mundial y el Microsoft AI Economy Institute. Registrado en el AEA RCT Registry, con paquete de reproducibilidad verificado.</p>
+      </article>
+
+      <article class="publication-card">
+        <div class="pub-kicker" data-i18n="pub.p1.kicker">Documento de referencia · Informe sobre el Desarrollo Mundial 2026</div>
+        <h3 class="pub-title" data-i18n="pub.p1.title">¿Puede la EdTech cerrar las brechas de aprendizaje?</h3>
+        <div class="pub-byline" data-i18n="pub.p1.byline">Alegría Burneo Terán · Lelys Dinarte-Diaz · Carolina Lopez · Ezequiel Molina</div>
+        <p class="pub-hook" data-i18n="pub.p1.hook">Meta-análisis de <strong>191 tamaños de efecto de 14 estudios en diez economías</strong> que sobreviven a un filtro estricto: grupo de control puro, atrición &lt;30 %, instrumentos validados. De 4.117 registros revisados, solo esos 14 cumplen el estándar, <strong>ninguno en un país de bajos ingresos</strong>.</p>
+
+        <ul class="pub-findings">
+          <li data-i18n="pub.p1.f1"><strong>+0,125 SD</strong>, el efecto pooled de herramientas adaptativas y de IA, por encima de la mediana de 0,10 SD para intervenciones educativas evaluadas con RCT.</li>
+          <li data-i18n="pub.p1.f2"><strong>La IA generativa no supera</strong> al software adaptativo que reemplaza: +0,022 SD (SE 0,075). Solo 3 estudios evalúan herramientas generativas.</li>
+          <li data-i18n="pub.p1.f3"><strong>0 de 14 estudios en países de bajos ingresos</strong>; solo 2 reportan costos comparables: la promesa de "personalización a fracción del costo de la tutoría" casi nunca se ha medido junto al efecto que busca justificar.</li>
+        </ul>
+
+        <div class="pub-cta-row">
+          <a class="pub-cta pub-cta-primary" href="https://lnkd.in/g69U9nFg" target="_blank" rel="noopener"><span data-i18n="pub.p1.cta.paper">Leer el paper</span> <span aria-hidden="true">→</span></a>
+          <a class="pub-cta pub-cta-secondary" href="https://lnkd.in/g2kNYgDF" target="_blank" rel="noopener" data-i18n="pub.p1.cta.nb">Interrogar la evidencia con NotebookLM</a>
+        </div>
+
+        <p class="pub-fineprint" data-i18n="pub.p1.fine">La búsqueda cerró en mayo de 2026; trabajos posteriores no están incluidos. Contexto: el paper fue preparado como documento de referencia para el <em>Informe sobre el Desarrollo Mundial 2026, La promesa de la inteligencia artificial</em>.</p>
+      </article>
+    </div>
+  </section>
+
+  <section data-view="evals" id="evals" class="evals-page">
+    <div class="container">
+      <div class="section-eyebrow" data-i18n="res.evals.kicker">En prueba · EvidencIA Evals</div>
+      <h2 class="section-title" data-i18n="res.evals.title">Revisar una plataforma educativa con evidencia que se puede reabrir.</h2>
+      <p class="section-lede" data-i18n="res.evals.hook">EvidencIA Evals recorre una plataforma de aprendizaje como lo haría un estudiante y entrega un diagnóstico en el que cada puntaje cita su evidencia: una captura y el texto de la página, guardados para poder revisarlos un año después. Lo que no se pudo observar se informa como no evaluado, nunca como un cero.</p>
+      <div class="ev-h" data-i18n="ev.steps.h">Cómo funciona</div>
+      <div class="ev-steps">
+        <div class="ev-step"><div class="ev-n">01</div><h3 data-i18n="ev.s1.h">Recorre</h3><p data-i18n="ev.s1.p">Entra a la plataforma con cuentas de prueba y la usa como lo haría un estudiante o un docente.</p></div>
+        <div class="ev-step"><div class="ev-n">02</div><h3 data-i18n="ev.s2.h">Guarda</h3><p data-i18n="ev.s2.p">Cada pantalla queda guardada con su texto y una huella digital que prueba que no cambió.</p></div>
+        <div class="ev-step"><div class="ev-n">03</div><h3 data-i18n="ev.s3.h">Juzga</h3><p data-i18n="ev.s3.p">Un modelo evalúa cada criterio y solo puede citar evidencia que de verdad recibió.</p></div>
+        <div class="ev-step"><div class="ev-n">04</div><h3 data-i18n="ev.s4.h">Informa</h3><p data-i18n="ev.s4.p">Un informe en lenguaje claro, en HTML y PDF, donde cada puntaje lleva su evidencia.</p></div>
+      </div>
+      <div class="ev-rules">
+        <div class="ev-h" data-i18n="ev.rules.h">Tres reglas</div>
+        <ul>
+          <li data-i18n="ev.r1"><strong>Lo que no se vio no es un cero.</strong> Se informa como no evaluado, con la evidencia que habría hecho falta. Esconder una parte de la plataforma no mejora la nota.</li>
+          <li data-i18n="ev.r2"><strong>Una corrida no es unanimidad.</strong> El informe dice cuántas corridas hubo y no afirma más de lo que ellas sostienen.</li>
+          <li data-i18n="ev.r3"><strong>Nada con consecuencias reales sin una firma.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere la autorización de una persona.</li>
+        </ul>
+      </div>
+      <p class="ev-fine" data-i18n="res.evals.fine">Pensado para quienes compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados.</p>
+      <a class="btn btn-primary btn-arrow" href="#sumarte" data-i18n="ev.cta">¿Quieres evaluar una plataforma? Escríbenos</a>
+    </div>
+  </section>
+
   <!-- SUMARTE -->
-  <section id="sumarte" class="join-section">
+  <section data-view="sumarte" id="sumarte" class="join-section">
     <div class="container">
       <div class="section-eyebrow" data-i18n="join.eyebrow">Súmate a EvidencIA</div>
       <h2 class="section-title" data-i18n="join.title">Dos formas de empezar.</h2>
@@ -2825,6 +2923,36 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'nav.home': 'Inicio',
+    'nav.evals': 'Evals',
+    'nav.network': 'La red',
+    'next.eyebrow': 'Lo que viene',
+    'next.brief.k': 'Próximamente · Brief',
+    'next.brief.t': '¿La IA ayuda a aprender? ¿Bajo qué condiciones?',
+    'next.brief.p': 'Un brief corto con lo que muestran los ensayos aleatorios de la base: cuándo la IA mejora el aprendizaje, cuándo lo daña y qué falta saber.',
+    'next.brief.cta': 'Recíbelo por el newsletter',
+    'next.evals.k': 'En prueba · EvidencIA Evals',
+    'next.evals.t': 'Evaluar plataformas educativas con evidencia que se puede reabrir.',
+    'next.evals.p': 'Para quienes compran plataformas con dinero público y después tienen que defender la decisión.',
+    'next.evals.cta': 'Cómo funciona',
+    'next.ife.k': '28 de enero de 2027 · Lanzamiento',
+    'next.ife.t': 'Aprender de verdad. Qué IA sí, qué IA no.',
+    'next.ife.p': 'Plenario en la Conferencia IFE del Tecnológico de Monterrey.',
+    'next.ife.cta': 'Ver el evento',
+    'ev.steps.h': 'Cómo funciona',
+    'ev.s1.h': 'Recorre',
+    'ev.s1.p': 'Entra a la plataforma con cuentas de prueba y la usa como lo haría un estudiante o un docente.',
+    'ev.s2.h': 'Guarda',
+    'ev.s2.p': 'Cada pantalla queda guardada con su texto y una huella digital que prueba que no cambió.',
+    'ev.s3.h': 'Juzga',
+    'ev.s3.p': 'Un modelo evalúa cada criterio y solo puede citar evidencia que de verdad recibió.',
+    'ev.s4.h': 'Informa',
+    'ev.s4.p': 'Un informe en lenguaje claro, en HTML y PDF, donde cada puntaje lleva su evidencia.',
+    'ev.rules.h': 'Tres reglas',
+    'ev.r1': '<strong>Lo que no se vio no es un cero.</strong> Se informa como no evaluado, con la evidencia que habría hecho falta. Esconder una parte de la plataforma no mejora la nota.',
+    'ev.r2': '<strong>Una corrida no es unanimidad.</strong> El informe dice cuántas corridas hubo y no afirma más de lo que ellas sostienen.',
+    'ev.r3': '<strong>Nada con consecuencias reales sin una firma.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere la autorización de una persona.',
+    'ev.cta': '¿Quieres evaluar una plataforma? Escríbenos',
     'hero.photo': 'Docentes de Lima en el lanzamiento de La IA en el Aula.',
     'map.dl': 'Directores escolares',
     'map.aula': 'Docentes',
@@ -3193,6 +3321,36 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'nav.home': 'Home',
+    'nav.evals': 'Evals',
+    'nav.network': 'The network',
+    'next.eyebrow': 'What’s next',
+    'next.brief.k': 'Coming soon · Brief',
+    'next.brief.t': 'Does AI help students learn? Under what conditions?',
+    'next.brief.p': 'A short brief on what the randomized trials in the base show: when AI improves learning, when it harms it, and what we still don’t know.',
+    'next.brief.cta': 'Get it in the newsletter',
+    'next.evals.k': 'In testing · EvidencIA Evals',
+    'next.evals.t': 'Reviewing learning platforms with evidence you can reopen.',
+    'next.evals.p': 'For those who buy platforms with public money and later have to defend the decision.',
+    'next.evals.cta': 'How it works',
+    'next.ife.k': '28 January 2027 · Launch',
+    'next.ife.t': 'Real learning. Which AI helps, which does not.',
+    'next.ife.p': 'Plenary at the IFE Conference, Tecnológico de Monterrey.',
+    'next.ife.cta': 'See the event',
+    'ev.steps.h': 'How it works',
+    'ev.s1.h': 'Walks through',
+    'ev.s1.p': 'Logs into the platform with test accounts and uses it as a student or teacher would.',
+    'ev.s2.h': 'Records',
+    'ev.s2.p': 'Every screen is stored with its text and a digital fingerprint that proves it has not changed.',
+    'ev.s3.h': 'Judges',
+    'ev.s3.p': 'A model scores each criterion and can only cite evidence it actually received.',
+    'ev.s4.h': 'Reports',
+    'ev.s4.p': 'A plain-language report, in HTML and PDF, where every score carries its evidence.',
+    'ev.rules.h': 'Three rules',
+    'ev.r1': '<strong>What was not seen is not a zero.</strong> It is reported as not evaluated, with the evidence that would have been needed. Hiding part of a platform does not improve its score.',
+    'ev.r2': '<strong>One run is not consensus.</strong> The report says how many runs there were and claims no more than they support.',
+    'ev.r3': '<strong>Nothing with real consequences without a signature.</strong> Using real data from minors, writing to real accounts or moving money requires a person’s authorization.',
+    'ev.cta': 'Want to evaluate a platform? Write to us',
     'hero.photo': 'Lima teachers at the launch of La IA en el Aula.',
     'map.dl': 'School leaders',
     'map.aula': 'Teachers',
@@ -3561,6 +3719,36 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'nav.home': 'Início',
+    'nav.evals': 'Evals',
+    'nav.network': 'A rede',
+    'next.eyebrow': 'O que vem por aí',
+    'next.brief.k': 'Em breve · Brief',
+    'next.brief.t': 'A IA ajuda a aprender? Em que condições?',
+    'next.brief.p': 'Um brief curto com o que mostram os ensaios randomizados da base: quando a IA melhora a aprendizagem, quando a prejudica e o que ainda falta saber.',
+    'next.brief.cta': 'Receba pela newsletter',
+    'next.evals.k': 'Em teste · EvidencIA Evals',
+    'next.evals.t': 'Avaliar plataformas educacionais com evidência que pode ser reaberta.',
+    'next.evals.p': 'Para quem compra plataformas com dinheiro público e depois precisa defender a decisão.',
+    'next.evals.cta': 'Como funciona',
+    'next.ife.k': '28 de janeiro de 2027 · Lançamento',
+    'next.ife.t': 'Aprender de verdade. Que IA sim, que IA não.',
+    'next.ife.p': 'Plenária na Conferência IFE do Tecnológico de Monterrey.',
+    'next.ife.cta': 'Ver o evento',
+    'ev.steps.h': 'Como funciona',
+    'ev.s1.h': 'Percorre',
+    'ev.s1.p': 'Entra na plataforma com contas de teste e a usa como faria um estudante ou um professor.',
+    'ev.s2.h': 'Registra',
+    'ev.s2.p': 'Cada tela fica guardada com seu texto e uma impressão digital que prova que não mudou.',
+    'ev.s3.h': 'Julga',
+    'ev.s3.p': 'Um modelo avalia cada critério e só pode citar evidência que de fato recebeu.',
+    'ev.s4.h': 'Informa',
+    'ev.s4.p': 'Um relatório em linguagem clara, em HTML e PDF, em que cada pontuação traz sua evidência.',
+    'ev.rules.h': 'Três regras',
+    'ev.r1': '<strong>O que não foi visto não é zero.</strong> É informado como não avaliado, com a evidência que teria sido necessária. Esconder parte da plataforma não melhora a nota.',
+    'ev.r2': '<strong>Uma rodada não é unanimidade.</strong> O relatório diz quantas rodadas houve e não afirma mais do que elas sustentam.',
+    'ev.r3': '<strong>Nada com consequências reais sem uma assinatura.</strong> Usar dados reais de menores, escrever em contas reais ou movimentar dinheiro exige a autorização de uma pessoa.',
+    'ev.cta': 'Quer avaliar uma plataforma? Escreva para nós',
     'hero.photo': 'Professores de Lima no lançamento de La IA en el Aula.',
     'map.dl': 'Diretores escolares',
     'map.aula': 'Professores',
@@ -3929,6 +4117,36 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'nav.home': 'Accueil',
+    'nav.evals': 'Evals',
+    'nav.network': 'Le réseau',
+    'next.eyebrow': 'À venir',
+    'next.brief.k': 'Bientôt · Note',
+    'next.brief.t': 'L’IA aide-t-elle à apprendre ? Dans quelles conditions ?',
+    'next.brief.p': 'Une note courte sur ce que montrent les essais randomisés de la base : quand l’IA améliore l’apprentissage, quand elle lui nuit et ce qu’il reste à savoir.',
+    'next.brief.cta': 'Recevez-la par la newsletter',
+    'next.evals.k': 'En test · EvidencIA Evals',
+    'next.evals.t': 'Évaluer des plateformes éducatives avec des preuves que l’on peut rouvrir.',
+    'next.evals.p': 'Pour ceux qui achètent des plateformes avec de l’argent public et doivent ensuite défendre leur décision.',
+    'next.evals.cta': 'Comment ça marche',
+    'next.ife.k': '28 janvier 2027 · Lancement',
+    'next.ife.t': 'Apprendre pour de vrai. Quelle IA aide, laquelle non.',
+    'next.ife.p': 'Plénière à la Conférence IFE du Tecnológico de Monterrey.',
+    'next.ife.cta': 'Voir l’événement',
+    'ev.steps.h': 'Comment ça marche',
+    'ev.s1.h': 'Parcourt',
+    'ev.s1.p': 'Se connecte à la plateforme avec des comptes de test et l’utilise comme le ferait un élève ou un enseignant.',
+    'ev.s2.h': 'Enregistre',
+    'ev.s2.p': 'Chaque écran est conservé avec son texte et une empreinte numérique qui prouve qu’il n’a pas changé.',
+    'ev.s3.h': 'Juge',
+    'ev.s3.p': 'Un modèle évalue chaque critère et ne peut citer que des preuves qu’il a réellement reçues.',
+    'ev.s4.h': 'Rend compte',
+    'ev.s4.p': 'Un rapport en langage clair, en HTML et PDF, où chaque note porte sa preuve.',
+    'ev.rules.h': 'Trois règles',
+    'ev.r1': '<strong>Ce qui n’a pas été vu n’est pas un zéro.</strong> C’est signalé comme non évalué, avec la preuve qui aurait été nécessaire. Cacher une partie de la plateforme n’améliore pas sa note.',
+    'ev.r2': '<strong>Un passage n’est pas l’unanimité.</strong> Le rapport indique combien de passages ont eu lieu et n’affirme rien de plus que ce qu’ils permettent.',
+    'ev.r3': '<strong>Rien qui ait des conséquences réelles sans signature.</strong> Utiliser de vraies données de mineurs, écrire dans de vrais comptes ou engager de l’argent exige l’autorisation d’une personne.',
+    'ev.cta': 'Vous voulez évaluer une plateforme ? Écrivez-nous',
     'hero.photo': 'Enseignants de Lima au lancement de La IA en el Aula.',
     'map.dl': 'Chefs d’établissement',
     'map.aula': 'Enseignants',
@@ -4140,6 +4358,39 @@ const I18N = {
   window.addEventListener('scroll', pick, { passive: true });
   window.addEventListener('resize', pick);
   pick();
+})();
+
+
+// Pestañas: cada vista agrupa secciones; el hash elige la vista y los enlaces internos siguen funcionando.
+;(function () {
+  const secs = [...document.querySelectorAll('section[data-view]')];
+  if (!secs.length) return;
+  document.body.classList.add('tabs');
+  const views = new Set(secs.map(x => x.dataset.view));
+  const tabs = [...document.querySelectorAll('.nav-links .tab')];
+  let current = null;
+  const show = (view) => {
+    if (view === current) return;
+    current = view;
+    secs.forEach(x => x.classList.toggle('view-on', x.dataset.view === view));
+    tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === view));
+    secs.filter(x => x.dataset.view === view).forEach(x => x.classList.add('visible', 'in'));
+    window.dispatchEvent(new Event('scroll'));
+  };
+  const top0 = () => { window.scrollTo({ top: 0, behavior: 'instant' }); setTimeout(() => window.scrollTo({ top: 0, behavior: 'instant' }), 0); };
+  const route = () => {
+    const h = decodeURIComponent(location.hash.slice(1)) || 'inicio';
+    if (views.has(h)) { show(h); top0(); return; }
+    const el = document.getElementById(h);
+    const sec = el && (el.matches('section[data-view]') ? el : el.closest('section[data-view]'));
+    if (sec) {
+      show(sec.dataset.view);
+      const first = secs.find(x => x.dataset.view === sec.dataset.view);
+      if (el === first) top0(); else setTimeout(() => el.scrollIntoView({ block: 'start', behavior: 'instant' }), 0);
+    } else { show('inicio'); }
+  };
+  window.addEventListener('hashchange', route);
+  route();
 })();
 
 const PAPERS = [
