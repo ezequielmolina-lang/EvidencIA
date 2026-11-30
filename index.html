@@ -2243,6 +2243,10 @@
   #problema .row .bar { background: linear-gradient(to right, transparent calc(50% - 1px), rgba(20,23,31,.55) calc(50% - 1px), rgba(20,23,31,.55) 50%, transparent 50%) !important; overflow: hidden; }
   #problema .bar i.pos { left: 50% !important; right: auto !important; width: calc(var(--v) / 0.4 * 50%) !important; }
   #problema .bar i.neg { right: 50% !important; left: auto !important; width: calc(var(--v) * -1 / 0.4 * 50%) !important; }
+
+  /* Promedio y lo que esconde (30-nov) */
+  #problema .row.avg .bar i.pos { background: var(--ink) !important; }
+  .know-hide { font-family: var(--display); font-size: clamp(18px, 1.5vw, 21px); line-height: 1.4; color: var(--ink); margin: 18px 0 6px; padding: 14px 0 0; border-top: 1px solid var(--rule); }
 </style>
 </head>
 <body>
@@ -2368,6 +2372,9 @@
         </div>
         <div class="chart" role="img" aria-label="Efecto promedio en el aprendizaje en escuelas, según el diseño (DE)">
           <div class="chart-h" data-i18n="know.chart.h">Efecto promedio en el aprendizaje en escuelas, según el diseño (DE)</div>
+          <div class="grp" data-i18n="know.g0">Promedio de todos los ensayos en escuelas</div>
+          <div class="row avg"><span class="lab" data-i18n="know.r0">14 ensayos</span><span class="bar"><i class="pos" style="--v:0.07"></i></span><span class="val" data-i18n="know.v0">+0,07</span></div>
+          <p class="know-hide" data-i18n="know.hide">Ese promedio esconde dos historias opuestas: cuando la IA piensa por el estudiante, el aprendizaje baja; cuando lo guía, sube.</p>
           <div class="grp" data-i18n="know.g1">Uso libre de un chatbot general</div>
           <div class="row"><span class="lab" data-i18n="know.r1">2 ensayos</span><span class="bar"><i class="neg" style="--v:-0.29"></i></span><span class="val" data-i18n="know.v1">−0,29</span></div>
           <div class="grp" data-i18n="know.g3">Estructura que enseña: un tutor guiado o una guía de uso</div>
@@ -2760,23 +2767,6 @@
         <p class="fx-note" data-i18n="fx.note">Van cambiando con el tiempo. Estos y los más de 1.900 documentos de la base están en el conector.</p>
       </div>
       <div id="papers-blocks" hidden></div>
-
-      <div class="papers-companions">
-        <a class="companion-card" href="https://empirical.criscob.chatgpt.site/" target="_blank" rel="noopener">
-          <div class="companion-stat">
-            <span class="companion-num">169</span>
-            <span class="companion-num-label" data-i18n="res.comp.lib.numlabel">recursos</span>
-          </div>
-          <div class="companion-meta">
-            <div class="companion-title" data-i18n="res.comp.lib.title">Empirical · Biblioteca de Cristóbal Cobo</div>
-            <p class="companion-desc" data-i18n="res.comp.lib.desc">Repositorio independiente curado por Cristóbal Cobo (Banco Mundial). Marcos, guías, evaluaciones y casos país sobre EdTech e IA, organizados por decisión de política.</p>
-            <span class="companion-cta" data-i18n="res.comp.lib.cta">Explorar biblioteca →</span>
-          </div>
-        </a>
-      </div>
-      <p class="papers-dashlink">
-        <a href="https://ezequielmolina-lang.github.io/wb-downloads-dashboard/hd-digital-ai.html" target="_blank" rel="noopener" data-i18n="res.dashlink">Dashboard con descargas por país e idioma →</a>
-      </p>
 
       <div class="placeholder-card study-proposal-card" style="margin-top: 48px;">
         <div class="ph-eyebrow" data-i18n="res.add.eyebrow">¿Quieres sumar un estudio?</div>
@@ -3334,6 +3324,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'know.g0': 'Promedio de todos los ensayos en escuelas',
+    'know.r0': '14 ensayos',
+    'know.v0': '+0,07',
+    'know.hide': 'Ese promedio esconde dos historias opuestas: cuando la IA piensa por el estudiante, el aprendizaje baja; cuando lo guía, sube.',
     'fx.k': 'Reportes destacados',
     'fx.h': 'Lo último del Banco Mundial y de los socios de la red.',
     'fx.note': 'Van cambiando con el tiempo. Estos y los más de 1.900 documentos de la base están en el conector.',
@@ -3796,6 +3790,10 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'know.g0': 'Average across all school trials',
+    'know.r0': '14 trials',
+    'know.v0': '+0.07',
+    'know.hide': 'That average hides two opposite stories: when AI does the thinking for the student, learning drops; when it guides them, learning rises.',
     'fx.k': 'Featured reports',
     'fx.h': 'The latest from the World Bank and the network’s partners.',
     'fx.note': 'They change over time. These and the 1,900+ documents in the base are in the connector.',
@@ -4258,6 +4256,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'know.g0': 'Média de todos os ensaios em escolas',
+    'know.r0': '14 ensaios',
+    'know.v0': '+0,07',
+    'know.hide': 'Essa média esconde duas histórias opostas: quando a IA pensa pelo estudante, a aprendizagem cai; quando o orienta, sobe.',
     'fx.k': 'Relatórios em destaque',
     'fx.h': 'O mais recente do Banco Mundial e dos parceiros da rede.',
     'fx.note': 'Vão mudando com o tempo. Estes e os mais de 1.900 documentos da base estão no conector.',
@@ -4720,6 +4722,10 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'know.g0': 'Moyenne de tous les essais à l’école',
+    'know.r0': '14 essais',
+    'know.v0': '+0,07',
+    'know.hide': 'Cette moyenne cache deux histoires opposées : quand l’IA pense à la place de l’élève, l’apprentissage baisse ; quand elle le guide, il progresse.',
     'fx.k': 'Rapports à la une',
     'fx.h': 'Le plus récent de la Banque mondiale et des partenaires du réseau.',
     'fx.note': 'Ils changent avec le temps. Ceux-ci et les plus de 1 900 documents de la base sont dans le connecteur.',
