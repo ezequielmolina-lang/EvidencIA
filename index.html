@@ -2190,7 +2190,7 @@
   /* Evidencia con la revisión embebida; la base en Conector (30-nov) */
   .ev-live .brief-card { margin-top: clamp(40px, 4vw, 64px); }
   .ev-live .review-card { margin-top: clamp(56px, 6vw, 96px); }
-  .rv-embed-p { font-size: 17px; color: var(--ink-mute); margin: 24px 0 12px; }
+  .rv-embed-p { font-size: 17px; color: var(--ink-mute); margin: clamp(48px, 5vw, 80px) 0 12px; }
   .rv-embed { border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; height: min(1100px, 92vh); background: #FFF; }
   .rv-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
   .rv-full { margin-top: 14px; }
@@ -2669,17 +2669,6 @@
         <figcaption data-i18n="evh.axis">Efecto en el aprendizaje (DE del grupo de control)</figcaption>
       </figure>
         <p class="section-lede chart-lede after" data-i18n="evh.p">Cada punto es un resultado de aprendizaje de los ensayos de IA generativa de la revisión sistemática viva: 36 resultados de 32 estudios, medidos con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.</p>
-      <article class="publication-card review-card" id="revision-viva">
-        <div class="pub-kicker" data-i18n="rv.k">Nuevo · Revisión sistemática viva</div>
-        <h3 class="pub-title" data-i18n="rv.t">Todos los efectos sobre aprendizaje, comparables entre sí.</h3>
-        <p class="pub-hook" data-i18n="rv.hook">Cada estudio de la base que midió aprendizaje, con su efecto recalculado desde los números del paper con la regla de la revisión sistemática de la red. Se puede filtrar por tecnología, diseño, materia y nivel, y ver de dónde sale cada cifra: la página y la frase del paper.</p>
-        <ul class="pub-findings">
-          <li data-i18n="rv.f1"><strong>89 estudios</strong> de la base, cada uno con su nivel de evidencia.</li>
-          <li data-i18n="rv.f2"><strong>Viva:</strong> se actualiza a medida que entran estudios nuevos, y de aquí sale el próximo brief de EvidencIA.</li>
-          <li data-i18n="rv.f3"><strong>Se construye sobre</strong> la revisión sistemática de la red y el AI and Human Skill Atlas de Germán Reyes.</li>
-        </ul>
-        <div class="pub-cta-row"><a class="pub-cta pub-cta-primary" href="estudios/"><span data-i18n="evh.link">Abrir la revisión sistemática viva</span> <span aria-hidden="true">→</span></a></div>
-      </article>
       <p class="rv-embed-p" data-i18n="rv.embed">Explora la revisión: filtra por tecnología, diseño, materia o nivel, y haz clic en un estudio para ver cómo se calculó su efecto.</p>
       <div class="rv-embed"><iframe src="estudios/?embed=1" title="Revisión sistemática viva de EvidencIA" loading="lazy"></iframe></div>
       <a class="ev-live-link rv-full" href="estudios/" data-i18n="rv.full">Abrir en pantalla completa</a>
