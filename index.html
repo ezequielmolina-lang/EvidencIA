@@ -2034,6 +2034,83 @@
   :root { --bg: #FFFFFF; --bg-soft: #F4F4F6; --crema: #F4F4F6; --rule: #E4E4E8; }
   body { background: #FFFFFF; }
   header.site { background: rgba(255,255,255,.94); }
+
+  /* Orden (30-nov) */
+  .tabmap { grid-template-columns: repeat(4, 1fr) !important; }
+  .tabmap .name { font-size: 22px !important; line-height: 1.25; }
+  .cta-red { text-align: left; }
+  .cta-red .container { border-top: 1px solid var(--ink); padding-top: 28px; }
+  .cta-red h2 { font-family: var(--display); font-weight: 500; font-size: clamp(32px, 3.6vw, 54px); line-height: 1.1; margin-bottom: 12px; }
+  .cta-red p { font-size: clamp(19px, 1.55vw, 22px); color: var(--ink-soft); margin-bottom: 24px; }
+  .essay-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+  .red-video { margin: 0; position: sticky; top: 100px; }
+  .red-video video { width: 100%; aspect-ratio: 4 / 5; border-radius: var(--radio); background: #000; display: block; }
+  .red-video figcaption { margin-top: 10px; font-size: 14.5px; color: var(--ink-mute); }
+  .ev-example { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(32px, 5vw, 80px); align-items: start; margin-top: clamp(56px, 6vw, 96px); border-top: 1px solid var(--ink); padding-top: 8px; }
+  .ev-ex-h { font-family: var(--display); font-weight: 500; font-size: clamp(28px, 2.9vw, 42px); line-height: 1.12; margin-bottom: 16px; }
+  .ev-ex-text p { color: var(--ink-soft); }
+  .ev-score-h { font-size: 13px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-mute); margin: 28px 0 10px; }
+  .ev-score { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(16px, 2vw, 32px); }
+  .ev-score div { border-top: 1px solid var(--ink); padding-top: 12px; }
+  .ev-score b { display: block; font-family: var(--display); font-weight: 500; font-size: clamp(36px, 3.6vw, 54px); line-height: 1; color: var(--ink); margin-bottom: 8px; }
+  .ev-score div:first-child b { color: var(--works); } .ev-score div:nth-child(2) b { color: var(--acento); } .ev-score div:nth-child(3) b { color: var(--fails); } .ev-score div:nth-child(4) b { color: var(--ink-mute); }
+  .ev-score span { font-size: 15.5px; color: var(--ink-soft); }
+  .ev-facts { list-style: none; padding: 0; margin: 32px 0 28px; }
+  .ev-facts li { padding: 14px 0; border-top: 1px solid var(--rule); font-size: 17px; line-height: 1.55; color: var(--ink-soft); }
+  .ev-ex-doc { display: block; position: sticky; top: 100px; }
+  .ev-ex-doc img { width: 100%; border: 1px solid var(--rule); border-radius: var(--radio-i); box-shadow: 0 1px 2px rgba(20,23,31,.05), 0 24px 48px -32px rgba(20,23,31,.3); }
+  @media (max-width: 900px) {
+    .tabmap { grid-template-columns: 1fr 1fr !important; }
+    .essay-grid, .ev-example { grid-template-columns: 1fr; }
+    .red-video, .ev-ex-doc { position: static; max-width: 420px; }
+    .ev-score { grid-template-columns: 1fr 1fr; }
+  }
+
+  /* Evidencia: gráfico vivo (30-nov) */
+  .ev-live { padding-top: clamp(56px, 6vw, 96px) !important; }
+  .ev-live-grid { display: grid; grid-template-columns: 1fr; gap: clamp(28px, 3vw, 44px); }
+  .ev-live-text .section-title { max-width: 26ch; }
+  .ev-live-text .section-lede { max-width: 820px; }
+  .ev-live-link { display: inline-block; margin-top: 18px; font-weight: 600; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--acento); }
+  .ev-live-link::after { content: " \2192"; color: var(--acento); }
+  .forest { margin: 0; }
+  .forest-win { position: relative; height: 400px; overflow: hidden; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 88%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 12%, #000 88%, transparent 100%); }
+  .forest-win::before { content: ""; position: absolute; top: 0; bottom: 0; z-index: 1; left: calc(190px + 12px + (100% - 190px - 12px - 12px - 64px) * 0.4); width: 1px; background: rgba(20,23,31,.55); }
+  .forest-roll { animation: forest-up 70s linear infinite; }
+  .forest:hover .forest-roll { animation-play-state: paused; }
+  @keyframes forest-up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+  .fr { display: grid; grid-template-columns: 190px minmax(0, 1fr) 64px; gap: 12px; align-items: center; height: 34px; border-bottom: 1px solid #F0F0F2; font-size: 14px; }
+  .fr-c { color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fr-plot { position: relative; height: 100%; }
+  .fr-ci { position: absolute; top: 50%; height: 2px; margin-top: -1px; background: #B9BCC4; border-radius: 1px; }
+  .fr-pt { position: absolute; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; }
+  .fr-pt.pos { background: var(--acento); } .fr-pt.neg { background: var(--fails); }
+  .fr-arrow { position: absolute; right: -2px; top: 50%; transform: translateY(-52%); font-style: normal; color: #9A9DA6; font-size: 18px; }
+  .fr-v { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .fr-v.pos { color: var(--acento-osc); } .fr-v.neg { color: var(--fails); }
+  .forest-axis { display: grid; grid-template-columns: 190px 1fr 64px; gap: 12px; font-size: 13px; color: var(--ink-mute); margin-top: 8px; position: relative; height: 18px; }
+  .forest-axis span { position: absolute; transform: translateX(-50%); }
+  .forest-axis span:nth-child(1) { left: calc(202px + (100% - 278px) * 0); }
+  .forest-axis span:nth-child(2) { left: calc(202px + (100% - 278px) * 0.4); }
+  .forest-axis span:nth-child(3) { left: calc(202px + (100% - 278px) * 0.8); }
+  .forest-axis span:nth-child(4) { left: calc(202px + (100% - 278px) * 1); }
+  .forest figcaption { margin-top: 16px; font-size: 14px; color: var(--ink-mute); }
+  @media (prefers-reduced-motion: reduce) { .forest-roll { animation: none; } .forest-win { overflow-y: auto; } }
+  .essay-grid { display: block; }
+  .conn-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(28px, 4vw, 56px); align-items: start; margin-top: 8px; }
+  .conn-grid .red-video { position: sticky; top: 100px; }
+  @media (max-width: 900px) {
+    .ev-live-grid, .conn-grid { grid-template-columns: 1fr; }
+    .fr, .forest-axis { grid-template-columns: 120px minmax(0, 1fr) 56px; font-size: 13px; }
+    .forest-win::before { left: calc(120px + 12px + (100% - 120px - 12px - 12px - 56px) * 0.4); }
+    .forest-axis span:nth-child(1) { left: calc(132px + (100% - 200px) * 0); }
+    .forest-axis span:nth-child(2) { left: calc(132px + (100% - 200px) * 0.4); }
+    .forest-axis span:nth-child(3) { left: calc(132px + (100% - 200px) * 0.8); }
+    .forest-axis span:nth-child(4) { left: calc(132px + (100% - 200px) * 1); }
+    .conn-grid .red-video { position: static; max-width: 420px; }
+  }
+  #evidencia > .container > .section-eyebrow, #evidencia > .container > .section-title { display: none; }
 </style>
 </head>
 <body>
@@ -2049,11 +2126,10 @@
       <span class="brand-word">Evidenc<b>IA</b></span>
     </a>
     <nav class="nav-links">
-      <a href="#inicio" class="tab" data-tab="inicio" data-i18n="nav.home">Inicio</a>
+      <a href="#red" class="tab" data-tab="red" data-i18n="nav.network">La red</a>
       <a href="#evidencia" class="tab" data-tab="evidencia" data-i18n="nav.research">Evidencia</a>
       <a href="#evals" class="tab" data-tab="evals" data-i18n="nav.evals">Evals</a>
       <a href="#iniciativas" class="tab" data-tab="iniciativas" data-i18n="nav.initiatives">Iniciativas</a>
-      <a href="#red" class="tab" data-tab="red" data-i18n="nav.network">La red</a>
       <a href="#sumarte" class="tab nav-cta" data-tab="sumarte" data-i18n="nav.join">Súmate</a>
       <div class="lang" role="tablist" aria-label="Language">
         <button data-lang="es" class="active" aria-label="Español">ES</button>
@@ -2069,7 +2145,7 @@
 
   <!-- HERO -->
   <section data-view="inicio" id="inicio" class="hero hero-photo-full" style="border-top: 0;">
-    <img class="hero-bg" src="img/fotos/mate-docente.jpg" alt="" width="2000" height="1125" fetchpriority="high" />
+    <picture><source media="(max-width: 700px)" srcset="img/fotos/heroe-movil.jpg"><img class="hero-bg" src="img/fotos/heroe.jpg" alt="" width="2000" height="1125" fetchpriority="high" /></picture>
     <div class="container hero-inner">
       <div class="eyebrow" data-i18n="hero.eyebrow">Red Latinoamericana de IA y Aprendizaje</div>
       <h1>
@@ -2082,30 +2158,29 @@
         <a class="btn btn-secondary" href="#sumarte" data-i18n="hero.cta2">Súmate como socio</a>
       </div>
     </div>
-    <div class="hero-credit" data-i18n="hero.photo">Una docente y un estudiante en un colegio público de Lima.</div>
+    <div class="hero-credit" data-i18n="hero.photo">Una estudiante de un colegio público de Lima.</div>
   </section>
   <section data-view="inicio" class="hero-after">
     <div class="container">
-      <nav class="map" aria-label="Iniciativas">
-        <a href="iniciativas/el-director-libre.html"><div class="pic" style="background-image:url(mk/img/cover-director-libre.jpg);background-position:center 20%"></div><div class="txt"><div class="who" data-i18n="map.dl">Directores escolares</div><div class="name">El Director LIBRE</div></div></a>
-        <a href="iniciativas/la-ia-en-el-aula.html"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="map.aula">Docentes</div><div class="name">La IA en el Aula · Teach + IA</div></div></a>
-        <a href="iniciativas/eligiendo-mi-camino.html"><video class="pic" autoplay muted loop playsinline preload="metadata" poster="img/gallito-v2.png" style="width:100%;object-fit:cover;background:#e9e2d2"><source src="img/gallito-v2.mp4" type="video/mp4"></video><div class="txt"><div class="who" data-i18n="map.emc">Estudiantes</div><div class="name">Eligiendo Mi Camino</div></div></a>
-        <a href="iniciativas/el-salvador.html"><div class="pic" style="background-image:url(img/fotos/card-el-salvador.jpg);background-position:center"></div><div class="txt"><div class="who" data-i18n="map.sv">Sistemas educativos</div><div class="name">El Salvador</div></div></a>
-        <a href="#evidencia"><div class="pic" style="background-image:url(mk/img/cover-papers.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="map.ev">La evidencia</div><div class="name" data-i18n="map.ev.name">Base de evidencia</div></div></a>
+      <nav class="map tabmap" aria-label="Secciones">
+        <a href="#red"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
+        <a href="#evidencia"><div class="pic" style="background-image:url(img/fotos/sesion.jpg);background-position:center 45%"></div><div class="txt"><div class="who" data-i18n="nav.research">Evidencia</div><div class="name" data-i18n="tc.ev.t">Más de 1.900 documentos, cada uno con su nivel</div></div></a>
+        <a href="#evals"><div class="pic" style="background-image:url(img/fotos/cover-tutor.jpg);background-position:center 50%"></div><div class="txt"><div class="who">Evals</div><div class="name" data-i18n="tc.evals.t">Probar plataformas antes de que lleguen al aula</div></div></a>
+        <a href="#iniciativas"><div class="pic" style="background-image:url(img/fotos/clase.jpg);background-position:center 40%"></div><div class="txt"><div class="who" data-i18n="nav.initiatives">Iniciativas</div><div class="name" data-i18n="band.init.h">Programas que ya están en las aulas.</div></div></a>
       </nav>
     </div>
   </section>
 
   <!-- PROBLEMA -->
   <!-- EPIGRAPH -->
-  <section data-view="red" class="photo-band band-right" aria-hidden="false">
-    <img class="band-bg" src="img/fotos/alumna-red.jpg" alt="" loading="lazy" style="object-position:center 28%" />
+  <section data-view="red" id="red" class="photo-band" aria-hidden="false">
+    <img class="band-bg" src="img/fotos/mate-docente.jpg" alt="" loading="lazy" style="object-position:center 30%" />
     <div class="container band-inner">
       <div class="band-k" data-i18n="nav.network">La red</div>
       <h2 class="band-h" data-i18n="band.red.h">Todos en la misma mesa.</h2>
     </div>
   </section>
-  <section data-view="red" id="red" class="epigraph" style="border-top: 0;">
+  <section data-view="archivo" class="epigraph" style="border-top: 0;">
     <div class="container">
       <blockquote>
         <span data-i18n="epi.quote">La memoria es el residuo del pensamiento.</span>
@@ -2119,6 +2194,8 @@
   <!-- WHY EVIDENCIA, mission essay -->
   <section data-view="red" class="essay" id="por-que">
     <div class="container">
+      <div class="essay-grid">
+      <div class="essay-text">
       <div class="section-eyebrow" data-i18n="essay.eyebrow">Por qué EvidencIA</div>
       <blockquote class="essay-pullquote" data-i18n="essay.pullquote">Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.</blockquote>
       <div class="essay-body">
@@ -2137,6 +2214,8 @@
         </ul>
         <h3 data-i18n="essay.how.h">Cómo funciona</h3>
         <p data-i18n="essay.how.p">Sumarse es gratis y abierto, sin convenios que firmar. Los socios cuentan lo que están haciendo y participan en las conversaciones que les importan. Las colaboraciones más valiosas nacen de los propios socios.</p>
+      </div>
+      </div>
       </div>
     </div>
   </section>
@@ -2210,6 +2289,14 @@
           <span class="next-cta" data-i18n="next.ife.cta">Ver el evento</span>
         </a>
       </div>
+    </div>
+  </section>
+
+  <section data-view="inicio" class="cta-red">
+    <div class="container">
+      <h2 data-i18n="cta.red.h">¿Quieres saber qué es la red?</h2>
+      <p data-i18n="cta.red.p">En un minuto: qué es EvidencIA, quiénes la forman y cómo usarla.</p>
+      <a class="btn btn-primary btn-arrow" href="#red" data-i18n="cta.red.btn">Conoce la red</a>
     </div>
   </section>
 
@@ -2374,109 +2461,6 @@
     </div>
   </section>
 
-  <!-- NEWSLETTER PREVIEW -->
-  <section data-view="red" id="newsletter-preview">
-    <div class="container">
-      <div class="section-eyebrow" data-i18n="nlp.eyebrow">Cómo se ve el newsletter</div>
-      <h2 class="section-title" data-i18n="nlp.title">Cinco secciones, dos minutos de lectura.</h2>
-
-      <div class="newsletter-block">
-        <div class="nl-intro">
-          <h3 data-i18n="nlp.h">El filtro: ciencia del aprendizaje</h3>
-          <p data-i18n="nlp.p1">No es un catálogo de herramientas. No recomendamos productos. Evaluamos principios de diseño.</p>
-          <p data-i18n="nlp.p2">No es hype ni miedo. Es evidencia, con sus matices y limitaciones.</p>
-          <p data-i18n="nlp.p3">Diseñado para que cualquier educador, decano, o tomador de decisiones pueda leerlo en dos minutos y salir con algo accionable.</p>
-          <ul>
-            <li data-i18n="nlp.l1"><b>La Evidencia.</b> Un estudio riguroso con implicaciones claras.</li>
-            <li data-i18n="nlp.l2"><b>Principio de Aprendizaje.</b> Un concepto de la ciencia cognitiva y cómo la IA lo apoya o lo viola.</li>
-            <li data-i18n="nlp.l3"><b>Herramienta Bajo la Lupa.</b> Una herramienta o enfoque contra criterios de ciencia del aprendizaje.</li>
-            <li data-i18n="nlp.l4"><b>Qué Están Haciendo los Países.</b> Políticas, regulaciones, iniciativas reales.</li>
-            <li data-i18n="nlp.l5"><b>La Pregunta Difícil.</b> Una tensión real sin respuestas fáciles.</li>
-          </ul>
-        </div>
-
-        <article class="nl-card">
-          <div class="nl-card-head">
-            <div class="nl-brand">Evidenc<b>IA</b></div>
-            <div class="nl-issue" data-i18n="nlp.issue">Edición #1 · muestra</div>
-          </div>
-
-          <div class="nl-section">
-            <div class="nl-tag" data-i18n="nlp.s1tag">La Evidencia</div>
-            <h4 data-i18n="nlp.s1h">Siete estudios convergen en un solo mecanismo</h4>
-            <p data-i18n="nlp.s1p1">Turquía, Nigeria, Harvard, Chile, Taipéi, Reino Unido, Sierra Leona. Distinta geografía, distinta población, distintos modelos, el mismo hallazgo: no es <em>el acceso</em> a la IA lo que decide entre aprendizaje duradero y desempeño hueco. Es el <em>diseño instruccional</em> y las barandillas.</p>
-            <p data-i18n="nlp.s1p2">Taipéi es la prueba más nítida: cinco meses, diez escuelas, todos con el mismo tutor "aprobado". La única variable manipulada fue la secuencia adaptativa, invisible en cualquier checklist de compliance. Ganancia: <b>+0,15 SD</b> en el examen final <em>sin IA</em>. Sierra Leona (RCT preregistrado, 1.763 estudiantes, 48 aulas) apunta en la misma dirección: clases estructuradas con un tutor diseñado para coachear en vez de responder, <b>+0,258 SD</b> en matemática ajustando por la línea de base. Es un informe del propio desarrollador, sin revisión por pares.</p>
-            <p class="nl-cite" data-i18n="nlp.s1cite">Bastani et al. · De Simone et al. · Kestin et al. · Gallegos · Chung, Zhang, Kung, Bastani &amp; Bastani · LearnLM Team &amp; Eedi · DeepMind &amp; Fab AI (2025 a 2026)</p>
-          </div>
-
-          <div class="nl-section">
-            <div class="nl-tag" data-i18n="nlp.s2tag">Principio de Aprendizaje</div>
-            <h4 data-i18n="nlp.s2h">Dificultades deseables</h4>
-            <p data-i18n="nlp.s2p">La práctica de recuperación es más difícil que releer. El espaciado, más difícil que estudiar todo junto. Y producen mejor aprendizaje. Al evaluar una herramienta de IA, la pregunta es: ¿hace que <em>aprender se sienta más fácil</em>, o hace que <em>el aprendizaje ocurra</em>?</p>
-          </div>
-
-          <div class="nl-quote">
-            <span data-i18n="nlp.quote">La memoria es el residuo del pensamiento.</span>
-            <div class="nl-quote-author">— Daniel Willingham</div>
-          </div>
-        </article>
-      </div>
-
-      <div class="editions-header">
-        <div class="section-eyebrow" data-i18n="nlp.archive.eyebrow">En preparación</div>
-        <h3 class="editions-title" data-i18n="nlp.archive.title">Las dos primeras ediciones.</h3>
-        <p class="section-lede" data-i18n="nlp.archive.lede">Cada edición aborda una pregunta con evidencia. Estas dos están en cierre editorial.</p>
-      </div>
-
-      <div class="editions-grid">
-        <a class="edition-card" href="ediciones/egresados-universitarios.html">
-          <div class="edition-photo">
-            <img src="img/edicion-egresados.png" alt="Ilustración editorial, camino de logro que se desvanece" loading="lazy" />
-            <div class="edition-badge">
-              <span class="badge-num">−16%</span>
-              <span class="badge-lbl" data-i18n="nlp.ed1.stat.lbl">Empleabilidad 22–25 · sectores expuestos</span>
-            </div>
-          </div>
-          <div class="edition-body">
-            <div class="edition-meta">
-              <span class="edition-num" data-i18n="nlp.ed1.num">Edición 01</span>
-              <span class="edition-dot">·</span>
-              <span data-i18n="nlp.ed1.tag">Mercado laboral</span>
-            </div>
-            <h4 class="edition-title" data-i18n="nlp.ed1.title">Egresados universitarios: alerta temprana de la crisis del empleo</h4>
-            <p class="edition-dek" data-i18n="nlp.ed1.dek">Los recién graduados son el paciente cero de la transformación laboral por IA. Un cambio de guardia estructural, no una mala racha.</p>
-            <span class="edition-cta" data-i18n="nlp.ed.read">Leer la edición</span>
-          </div>
-        </a>
-        <a class="edition-card" href="ediciones/profesiones-encrucijada.html">
-          <div class="edition-photo">
-            <img src="img/edicion-profesiones.png" alt="Ilustración editorial, bifurcación de un camino al amanecer" loading="lazy" />
-            <div class="edition-badge split">
-              <div class="badge-side">
-                <span class="badge-num">−17%</span>
-                <span class="badge-lbl-sm" data-i18n="nlp.ed2.stat.a">Desplazamiento</span>
-              </div>
-              <div class="badge-divider"></div>
-              <div class="badge-side">
-                <span class="badge-num pos">+22%</span>
-                <span class="badge-lbl-sm" data-i18n="nlp.ed2.stat.b">Aumentación</span>
-              </div>
-            </div>
-          </div>
-          <div class="edition-body">
-            <div class="edition-meta">
-              <span class="edition-num" data-i18n="nlp.ed2.num">Edición 02</span>
-              <span class="edition-dot">·</span>
-              <span data-i18n="nlp.ed2.tag">Profesiones</span>
-            </div>
-            <h4 class="edition-title" data-i18n="nlp.ed2.title">Profesiones en la encrucijada algorítmica</h4>
-            <p class="edition-dek" data-i18n="nlp.ed2.dek">La IA apunta al trabajo mental. Dos mercados que se abren en direcciones opuestas, desplazamiento vs. aumentación.</p>
-            <span class="edition-cta" data-i18n="nlp.ed.read">Leer la edición</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
 
   <!-- INICIATIVAS -->
   <section data-view="iniciativas" class="photo-band" aria-hidden="false">
@@ -2550,15 +2534,6 @@
           </div>
         </article>
 
-        <article class="initiative">
-          <div class="init-media"><img src="img/ape-paper-sample.png" alt="APEP Autonomous Research, paper generado por APE (enero 2026)" loading="lazy" /></div>
-          <div class="init-body">
-            <div class="init-tag" data-i18n="init.ape.tag">Iniciativa externa · Global · Investigación económica</div>
-            <h3 class="init-name">APE</h3>
-            <p class="init-desc" data-i18n="init.ape.desc">Iniciativa externa del Social Catalyst Lab y la Universidad de Zúrich, que seguimos por lo que enseña. Prueba si la IA puede generar, replicar y verificar investigación de política pública con datos abiertos. Tras sus primeros 1.000 papers pausó la producción para medir sus errores, y publica todo, incluidos los fracasos.</p>
-            <a class="init-link" href="iniciativas/ape.html" data-i18n="init.ape.link">Conoce la iniciativa</a>
-          </div>
-        </article>
       </div>
       </div>
     </div>
@@ -2566,11 +2541,19 @@
 
 
   <!-- BASE DE EVIDENCIA -->
-  <section data-view="evidencia" class="photo-band" aria-hidden="false">
-    <img class="band-bg" src="img/fotos/sesion.jpg" alt="" loading="lazy" style="object-position:center 45%" />
-    <div class="container band-inner">
-      <div class="band-k" data-i18n="nav.research">Evidencia</div>
-      <h2 class="band-h" data-i18n="band.ev.h">Más de 1.900 documentos, cada uno con su nivel de evidencia.</h2>
+  <section data-view="evidencia" class="ev-live">
+    <div class="container ev-live-grid">
+      <div class="ev-live-text">
+        <div class="section-eyebrow" data-i18n="nav.research">Evidencia</div>
+        <h2 class="section-title" data-i18n="band.ev.h">Más de 1.900 documentos, cada uno con su nivel de evidencia.</h2>
+        <p class="section-lede" data-i18n="evh.p">Aquí, los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA, ordenados del mayor al menor efecto.</p>
+        <a class="ev-live-link" href="https://claude.ai/artifact/3J6qKeuEFEX4AtVcXEMcBF" target="_blank" rel="noopener" data-i18n="evh.link">Ver cada estudio y cómo se calculó</a>
+      </div>
+      <figure class="forest" aria-label="Aquí, los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA, ordenados del mayor al menor efecto.">
+        <div class="forest-win"><div class="forest-roll" id="forest-roll"></div></div>
+        <div class="forest-axis"><span>−1</span><span>0</span><span>+1</span><span>+1,5</span></div>
+        <figcaption data-i18n="evh.axis">Efecto en el aprendizaje (DE del grupo de control)</figcaption>
+      </figure>
     </div>
   </section>
   <section data-view="evidencia" id="evidencia">
@@ -2590,6 +2573,7 @@
         <p class="evl-note" data-i18n="res.lvl.note">Un blog y un ensayo aleatorio pueden responder la misma pregunta, y solo uno debería mover una decisión.</p>
       </div>
 
+      <div class="conn-grid">
       <article class="publication-card connector-card" id="conector">
         <div class="pub-kicker" data-i18n="res.mcp.kicker">Nuevo · Conector para asistentes de IA</div>
         <h3 class="pub-title" data-i18n="res.mcp.title">Pregúntale a la evidencia desde Claude o ChatGPT.</h3>
@@ -2608,6 +2592,13 @@
 
         <p class="pub-fineprint" data-i18n="res.mcp.fine">Funciona en Claude, ChatGPT, Gemini y editores como VS Code o Cursor. Si tu institución no permite conectores, hay un paquete descargable con la misma evidencia.</p>
       </article>
+      <figure class="red-video">
+        <video controls playsinline preload="none" poster="img/video/evidencia-es.jpg" src="img/video/evidencia-es.mp4"
+          data-src-es="img/video/evidencia-es.mp4" data-src-en="img/video/evidencia-en.mp4"
+          data-poster-es="img/video/evidencia-es.jpg" data-poster-en="img/video/evidencia-en.jpg"></video>
+        <figcaption data-i18n="red.video.cap">Qué es EvidencIA, en un minuto.</figcaption>
+      </figure>
+      </div>
 
 
       <div id="papers-blocks"></div>
@@ -2750,6 +2741,27 @@
           <li data-i18n="ev.r3"><strong>Nada con consecuencias reales sin una firma.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere la autorización de una persona.</li>
         </ul>
       </div>
+
+      <div class="ev-example">
+        <div class="ev-ex-text">
+          <div class="ev-h" data-i18n="ev.ex.k">Un ejemplo · Paraguay, matemática de 8.º grado</div>
+          <h3 class="ev-ex-h" data-i18n="ev.ex.h">Lo que vio en un tutor de matemática</h3>
+          <p data-i18n="ev.ex.p">Probamos EvidencIA Evals con un prototipo de tutor de matemática que el Banco Mundial armó para conversar con el Ministerio de Educación de Paraguay. Agentes de IA lo usaron como dos estudiantes, uno que acierta casi todo y otro que se equivoca seguido, durante 10 sesiones cada uno a lo largo de 55 días simulados. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.</p>
+          <div class="ev-score-h" data-i18n="ev.ex.n">42 puntos revisados</div>
+          <div class="ev-score">
+            <div><b>18</b><span data-i18n="ev.ex.s1">Lo hace</span></div>
+            <div><b>14</b><span data-i18n="ev.ex.s2">En parte</span></div>
+            <div><b>2</b><span data-i18n="ev.ex.s3">No lo hace</span></div>
+            <div><b>8</b><span data-i18n="ev.ex.s4">Sin comprobar</span></div>
+          </div>
+          <ul class="ev-facts"><li data-i18n="ev.ex.f1"><strong>Corrige según el error.</strong> En 10 de 12 respuestas incorrectas describió el error que lleva a la opción elegida.</li><li data-i18n="ev.ex.f2"><strong>Empieza con repaso.</strong> Al volver otro día, la práctica abrió con preguntas de sesiones anteriores, sin pistas.</li><li data-i18n="ev.ex.f3"><strong>Repite la misma ayuda.</strong> Tras el segundo error seguido mostró la misma corrección; la ayuda cambió recién después del tercero.</li><li data-i18n="ev.ex.f4"><strong>Queda por comprobar</strong> el aviso al docente ante una señal de angustia: se vio una sola vez.</li></ul>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-arrow" href="https://paraguay-tutor-demo.vercel.app/" target="_blank" rel="noopener" data-i18n="ev.ex.demo">Probar la demo</a>
+            <a class="btn btn-secondary" href="docs/evidencia-evals-paraguay-resumen.pdf" target="_blank" rel="noopener" data-i18n="ev.ex.pdf">Leer el resumen (PDF, 2 páginas)</a>
+          </div>
+        </div>
+        <a class="ev-ex-doc" href="docs/evidencia-evals-paraguay-resumen.pdf" target="_blank" rel="noopener"><img src="img/fotos/evals-resumen-p1.jpg" alt="Primera página del resumen del informe de EvidencIA Evals sobre el prototipo de Paraguay" loading="lazy" /></a>
+      </div>
       <p class="ev-fine" data-i18n="res.evals.fine">Pensado para quienes compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados.</p>
       <a class="btn btn-primary btn-arrow" href="#sumarte" data-i18n="ev.cta">¿Quieres evaluar una plataforma? Escríbenos</a>
     </div>
@@ -2850,6 +2862,110 @@
             <div class="form-status" id="pf-status"></div>
           </form>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER PREVIEW -->
+  <section data-view="sumarte" id="newsletter-preview">
+    <div class="container">
+      <div class="section-eyebrow" data-i18n="nlp.eyebrow">Cómo se ve el newsletter</div>
+      <h2 class="section-title" data-i18n="nlp.title">Cinco secciones, dos minutos de lectura.</h2>
+
+      <div class="newsletter-block">
+        <div class="nl-intro">
+          <h3 data-i18n="nlp.h">El filtro: ciencia del aprendizaje</h3>
+          <p data-i18n="nlp.p1">No es un catálogo de herramientas. No recomendamos productos. Evaluamos principios de diseño.</p>
+          <p data-i18n="nlp.p2">No es hype ni miedo. Es evidencia, con sus matices y limitaciones.</p>
+          <p data-i18n="nlp.p3">Diseñado para que cualquier educador, decano, o tomador de decisiones pueda leerlo en dos minutos y salir con algo accionable.</p>
+          <ul>
+            <li data-i18n="nlp.l1"><b>La Evidencia.</b> Un estudio riguroso con implicaciones claras.</li>
+            <li data-i18n="nlp.l2"><b>Principio de Aprendizaje.</b> Un concepto de la ciencia cognitiva y cómo la IA lo apoya o lo viola.</li>
+            <li data-i18n="nlp.l3"><b>Herramienta Bajo la Lupa.</b> Una herramienta o enfoque contra criterios de ciencia del aprendizaje.</li>
+            <li data-i18n="nlp.l4"><b>Qué Están Haciendo los Países.</b> Políticas, regulaciones, iniciativas reales.</li>
+            <li data-i18n="nlp.l5"><b>La Pregunta Difícil.</b> Una tensión real sin respuestas fáciles.</li>
+          </ul>
+        </div>
+
+        <article class="nl-card">
+          <div class="nl-card-head">
+            <div class="nl-brand">Evidenc<b>IA</b></div>
+            <div class="nl-issue" data-i18n="nlp.issue">Edición #1 · muestra</div>
+          </div>
+
+          <div class="nl-section">
+            <div class="nl-tag" data-i18n="nlp.s1tag">La Evidencia</div>
+            <h4 data-i18n="nlp.s1h">Siete estudios convergen en un solo mecanismo</h4>
+            <p data-i18n="nlp.s1p1">Turquía, Nigeria, Harvard, Chile, Taipéi, Reino Unido, Sierra Leona. Distinta geografía, distinta población, distintos modelos, el mismo hallazgo: no es <em>el acceso</em> a la IA lo que decide entre aprendizaje duradero y desempeño hueco. Es el <em>diseño instruccional</em> y las barandillas.</p>
+            <p data-i18n="nlp.s1p2">Taipéi es la prueba más nítida: cinco meses, diez escuelas, todos con el mismo tutor "aprobado". La única variable manipulada fue la secuencia adaptativa, invisible en cualquier checklist de compliance. Ganancia: <b>+0,15 SD</b> en el examen final <em>sin IA</em>. Sierra Leona (RCT preregistrado, 1.763 estudiantes, 48 aulas) apunta en la misma dirección: clases estructuradas con un tutor diseñado para coachear en vez de responder, <b>+0,258 SD</b> en matemática ajustando por la línea de base. Es un informe del propio desarrollador, sin revisión por pares.</p>
+            <p class="nl-cite" data-i18n="nlp.s1cite">Bastani et al. · De Simone et al. · Kestin et al. · Gallegos · Chung, Zhang, Kung, Bastani &amp; Bastani · LearnLM Team &amp; Eedi · DeepMind &amp; Fab AI (2025 a 2026)</p>
+          </div>
+
+          <div class="nl-section">
+            <div class="nl-tag" data-i18n="nlp.s2tag">Principio de Aprendizaje</div>
+            <h4 data-i18n="nlp.s2h">Dificultades deseables</h4>
+            <p data-i18n="nlp.s2p">La práctica de recuperación es más difícil que releer. El espaciado, más difícil que estudiar todo junto. Y producen mejor aprendizaje. Al evaluar una herramienta de IA, la pregunta es: ¿hace que <em>aprender se sienta más fácil</em>, o hace que <em>el aprendizaje ocurra</em>?</p>
+          </div>
+
+          <div class="nl-quote">
+            <span data-i18n="nlp.quote">La memoria es el residuo del pensamiento.</span>
+            <div class="nl-quote-author">— Daniel Willingham</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="editions-header">
+        <div class="section-eyebrow" data-i18n="nlp.archive.eyebrow">En preparación</div>
+        <h3 class="editions-title" data-i18n="nlp.archive.title">Las dos primeras ediciones.</h3>
+        <p class="section-lede" data-i18n="nlp.archive.lede">Cada edición aborda una pregunta con evidencia. Estas dos están en cierre editorial.</p>
+      </div>
+
+      <div class="editions-grid">
+        <a class="edition-card" href="ediciones/egresados-universitarios.html">
+          <div class="edition-photo">
+            <img src="img/edicion-egresados.png" alt="Ilustración editorial, camino de logro que se desvanece" loading="lazy" />
+            <div class="edition-badge">
+              <span class="badge-num">−16%</span>
+              <span class="badge-lbl" data-i18n="nlp.ed1.stat.lbl">Empleabilidad 22–25 · sectores expuestos</span>
+            </div>
+          </div>
+          <div class="edition-body">
+            <div class="edition-meta">
+              <span class="edition-num" data-i18n="nlp.ed1.num">Edición 01</span>
+              <span class="edition-dot">·</span>
+              <span data-i18n="nlp.ed1.tag">Mercado laboral</span>
+            </div>
+            <h4 class="edition-title" data-i18n="nlp.ed1.title">Egresados universitarios: alerta temprana de la crisis del empleo</h4>
+            <p class="edition-dek" data-i18n="nlp.ed1.dek">Los recién graduados son el paciente cero de la transformación laboral por IA. Un cambio de guardia estructural, no una mala racha.</p>
+            <span class="edition-cta" data-i18n="nlp.ed.read">Leer la edición</span>
+          </div>
+        </a>
+        <a class="edition-card" href="ediciones/profesiones-encrucijada.html">
+          <div class="edition-photo">
+            <img src="img/edicion-profesiones.png" alt="Ilustración editorial, bifurcación de un camino al amanecer" loading="lazy" />
+            <div class="edition-badge split">
+              <div class="badge-side">
+                <span class="badge-num">−17%</span>
+                <span class="badge-lbl-sm" data-i18n="nlp.ed2.stat.a">Desplazamiento</span>
+              </div>
+              <div class="badge-divider"></div>
+              <div class="badge-side">
+                <span class="badge-num pos">+22%</span>
+                <span class="badge-lbl-sm" data-i18n="nlp.ed2.stat.b">Aumentación</span>
+              </div>
+            </div>
+          </div>
+          <div class="edition-body">
+            <div class="edition-meta">
+              <span class="edition-num" data-i18n="nlp.ed2.num">Edición 02</span>
+              <span class="edition-dot">·</span>
+              <span data-i18n="nlp.ed2.tag">Profesiones</span>
+            </div>
+            <h4 class="edition-title" data-i18n="nlp.ed2.title">Profesiones en la encrucijada algorítmica</h4>
+            <p class="edition-dek" data-i18n="nlp.ed2.dek">La IA apunta al trabajo mental. Dos mercados que se abren en direcciones opuestas, desplazamiento vs. aumentación.</p>
+            <span class="edition-cta" data-i18n="nlp.ed.read">Leer la edición</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
@@ -3115,6 +3231,30 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'evh.p': 'Aquí, los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA, ordenados del mayor al menor efecto.',
+    'evh.axis': 'Efecto en el aprendizaje (DE del grupo de control)',
+    'evh.link': 'Ver cada estudio y cómo se calculó',
+    'tc.red.t': 'Quiénes somos y cómo trabajamos',
+    'tc.ev.t': 'Más de 1.900 documentos, cada uno con su nivel',
+    'tc.evals.t': 'Probar plataformas antes de que lleguen al aula',
+    'cta.red.h': '¿Quieres saber qué es la red?',
+    'cta.red.p': 'En un minuto: qué es EvidencIA, quiénes la forman y cómo usarla.',
+    'cta.red.btn': 'Conoce la red',
+    'red.video.cap': 'Qué es EvidencIA, en un minuto.',
+    'ev.ex.k': 'Un ejemplo · Paraguay, matemática de 8.º grado',
+    'ev.ex.h': 'Lo que vio en un tutor de matemática',
+    'ev.ex.p': 'Probamos EvidencIA Evals con un prototipo de tutor de matemática que el Banco Mundial armó para conversar con el Ministerio de Educación de Paraguay. Agentes de IA lo usaron como dos estudiantes, uno que acierta casi todo y otro que se equivoca seguido, durante 10 sesiones cada uno a lo largo de 55 días simulados. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.',
+    'ev.ex.n': '42 puntos revisados',
+    'ev.ex.s1': 'Lo hace',
+    'ev.ex.s2': 'En parte',
+    'ev.ex.s3': 'No lo hace',
+    'ev.ex.s4': 'Sin comprobar',
+    'ev.ex.f1': '<strong>Corrige según el error.</strong> En 10 de 12 respuestas incorrectas describió el error que lleva a la opción elegida.',
+    'ev.ex.f2': '<strong>Empieza con repaso.</strong> Al volver otro día, la práctica abrió con preguntas de sesiones anteriores, sin pistas.',
+    'ev.ex.f3': '<strong>Repite la misma ayuda.</strong> Tras el segundo error seguido mostró la misma corrección; la ayuda cambió recién después del tercero.',
+    'ev.ex.f4': '<strong>Queda por comprobar</strong> el aviso al docente ante una señal de angustia: se vio una sola vez.',
+    'ev.ex.demo': 'Probar la demo',
+    'ev.ex.pdf': 'Leer el resumen (PDF, 2 páginas)',
     'band.ev.h': 'Más de 1.900 documentos, cada uno con su nivel de evidencia.',
     'band.evals.h': 'Cada puntaje, con su evidencia.',
     'band.init.h': 'Programas que ya están en las aulas.',
@@ -3149,7 +3289,7 @@ const I18N = {
     'ev.r2': '<strong>Una corrida no es unanimidad.</strong> El informe dice cuántas corridas hubo y no afirma más de lo que ellas sostienen.',
     'ev.r3': '<strong>Nada con consecuencias reales sin una firma.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere la autorización de una persona.',
     'ev.cta': '¿Quieres evaluar una plataforma? Escríbenos',
-    'hero.photo': 'Una docente y un estudiante en un colegio público de Lima.',
+    'hero.photo': 'Una estudiante de un colegio público de Lima.',
     'map.dl': 'Directores escolares',
     'map.aula': 'Docentes',
     'map.emc': 'Estudiantes',
@@ -3517,6 +3657,30 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'evh.p': 'Here are the 43 level-1 randomized trials of generative AI that measured learning with a test taken without AI, from largest to smallest effect.',
+    'evh.axis': 'Effect on learning (SD of the control group)',
+    'evh.link': 'See each study and how it was computed',
+    'tc.red.t': 'Who we are and how we work',
+    'tc.ev.t': 'More than 1,900 documents, each with its level',
+    'tc.evals.t': 'Testing platforms before they reach the classroom',
+    'cta.red.h': 'Want to know what the network is?',
+    'cta.red.p': 'In one minute: what EvidencIA is, who is in it and how to use it.',
+    'cta.red.btn': 'Meet the network',
+    'red.video.cap': 'What EvidencIA is, in one minute.',
+    'ev.ex.k': 'An example · Paraguay, 8th-grade math',
+    'ev.ex.h': 'What it saw in a math tutor',
+    'ev.ex.p': 'We tested EvidencIA Evals on a prototype math tutor that the World Bank built for conversations with Paraguay’s Ministry of Education. AI agents used it as two students, one who gets almost everything right and one who makes frequent mistakes, for 10 sessions each over 55 simulated days. The result says what the platform did; it does not measure how much real students learn.',
+    'ev.ex.n': '42 points reviewed',
+    'ev.ex.s1': 'Does it',
+    'ev.ex.s2': 'Partly',
+    'ev.ex.s3': 'Does not',
+    'ev.ex.s4': 'Not checked',
+    'ev.ex.f1': '<strong>It corrects the specific mistake.</strong> In 10 of 12 wrong answers it described the error behind the option chosen.',
+    'ev.ex.f2': '<strong>It starts with review.</strong> On a later day, practice opened with questions from earlier sessions, without hints.',
+    'ev.ex.f3': '<strong>It repeats the same help.</strong> After a second mistake in a row it showed the same correction; the help only changed after the third.',
+    'ev.ex.f4': '<strong>Still to be checked:</strong> the alert to the teacher when a student shows distress, seen only once.',
+    'ev.ex.demo': 'Try the demo',
+    'ev.ex.pdf': 'Read the summary (PDF, 2 pages, in Spanish)',
     'band.ev.h': 'More than 1,900 documents, each with its level of evidence.',
     'band.evals.h': 'Every score, with its evidence.',
     'band.init.h': 'Programs already in classrooms.',
@@ -3551,7 +3715,7 @@ const I18N = {
     'ev.r2': '<strong>One run is not consensus.</strong> The report says how many runs there were and claims no more than they support.',
     'ev.r3': '<strong>Nothing with real consequences without a signature.</strong> Using real data from minors, writing to real accounts or moving money requires a person’s authorization.',
     'ev.cta': 'Want to evaluate a platform? Write to us',
-    'hero.photo': 'A teacher and a student in a public school in Lima.',
+    'hero.photo': 'A student at a public school in Lima.',
     'map.dl': 'School leaders',
     'map.aula': 'Teachers',
     'map.emc': 'Students',
@@ -3919,6 +4083,30 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'evh.p': 'Aqui, os 43 ensaios randomizados de nível 1 sobre IA generativa que mediram aprendizagem com uma prova sem IA, do maior ao menor efeito.',
+    'evh.axis': 'Efeito na aprendizagem (DP do grupo de controle)',
+    'evh.link': 'Ver cada estudo e como foi calculado',
+    'tc.red.t': 'Quem somos e como trabalhamos',
+    'tc.ev.t': 'Mais de 1.900 documentos, cada um com seu nível',
+    'tc.evals.t': 'Testar plataformas antes que cheguem à sala de aula',
+    'cta.red.h': 'Quer saber o que é a rede?',
+    'cta.red.p': 'Em um minuto: o que é a EvidencIA, quem faz parte e como usá-la.',
+    'cta.red.btn': 'Conheça a rede',
+    'red.video.cap': 'O que é a EvidencIA, em um minuto (em espanhol).',
+    'ev.ex.k': 'Um exemplo · Paraguai, matemática do 8.º ano',
+    'ev.ex.h': 'O que viu em um tutor de matemática',
+    'ev.ex.p': 'Testamos o EvidencIA Evals com um protótipo de tutor de matemática que o Banco Mundial montou para conversar com o Ministério da Educação do Paraguai. Agentes de IA o usaram como dois estudantes, um que acerta quase tudo e outro que erra com frequência, durante 10 sessões cada um ao longo de 55 dias simulados. O resultado diz o que a plataforma fez; não mede quanto aprendem estudantes reais.',
+    'ev.ex.n': '42 pontos revisados',
+    'ev.ex.s1': 'Faz',
+    'ev.ex.s2': 'Em parte',
+    'ev.ex.s3': 'Não faz',
+    'ev.ex.s4': 'Sem verificar',
+    'ev.ex.f1': '<strong>Corrige conforme o erro.</strong> Em 10 de 12 respostas incorretas descreveu o erro que leva à opção escolhida.',
+    'ev.ex.f2': '<strong>Começa com revisão.</strong> Ao voltar outro dia, a prática abriu com perguntas de sessões anteriores, sem dicas.',
+    'ev.ex.f3': '<strong>Repete a mesma ajuda.</strong> Após o segundo erro seguido mostrou a mesma correção; a ajuda só mudou depois do terceiro.',
+    'ev.ex.f4': '<strong>Falta verificar</strong> o aviso ao professor diante de um sinal de angústia: foi visto uma única vez.',
+    'ev.ex.demo': 'Experimentar a demo',
+    'ev.ex.pdf': 'Ler o resumo (PDF, 2 páginas, em espanhol)',
     'band.ev.h': 'Mais de 1.900 documentos, cada um com seu nível de evidência.',
     'band.evals.h': 'Cada pontuação, com sua evidência.',
     'band.init.h': 'Programas que já estão nas salas de aula.',
@@ -3953,7 +4141,7 @@ const I18N = {
     'ev.r2': '<strong>Uma rodada não é unanimidade.</strong> O relatório diz quantas rodadas houve e não afirma mais do que elas sustentam.',
     'ev.r3': '<strong>Nada com consequências reais sem uma assinatura.</strong> Usar dados reais de menores, escrever em contas reais ou movimentar dinheiro exige a autorização de uma pessoa.',
     'ev.cta': 'Quer avaliar uma plataforma? Escreva para nós',
-    'hero.photo': 'Uma professora e um estudante em uma escola pública de Lima.',
+    'hero.photo': 'Uma estudante de uma escola pública de Lima.',
     'map.dl': 'Diretores escolares',
     'map.aula': 'Professores',
     'map.emc': 'Estudantes',
@@ -4321,6 +4509,30 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'evh.p': 'Voici les 43 essais randomisés de niveau 1 sur l’IA générative qui ont mesuré l’apprentissage avec un test sans IA, du plus grand au plus petit effet.',
+    'evh.axis': 'Effet sur l’apprentissage (ET du groupe témoin)',
+    'evh.link': 'Voir chaque étude et son calcul',
+    'tc.red.t': 'Qui nous sommes et comment nous travaillons',
+    'tc.ev.t': 'Plus de 1 900 documents, chacun avec son niveau',
+    'tc.evals.t': 'Tester les plateformes avant qu’elles n’arrivent en classe',
+    'cta.red.h': 'Vous voulez savoir ce qu’est le réseau ?',
+    'cta.red.p': 'En une minute : ce qu’est EvidencIA, qui en fait partie et comment l’utiliser.',
+    'cta.red.btn': 'Découvrir le réseau',
+    'red.video.cap': 'Ce qu’est EvidencIA, en une minute (en anglais).',
+    'ev.ex.k': 'Un exemple · Paraguay, mathématiques en 8e année',
+    'ev.ex.h': 'Ce qu’il a vu dans un tuteur de mathématiques',
+    'ev.ex.p': 'Nous avons testé EvidencIA Evals sur un prototype de tuteur de mathématiques que la Banque mondiale a conçu pour échanger avec le ministère de l’Éducation du Paraguay. Des agents d’IA l’ont utilisé comme deux élèves, l’un qui réussit presque tout et l’autre qui se trompe souvent, pendant 10 séances chacun sur 55 jours simulés. Le résultat dit ce que la plateforme a fait ; il ne mesure pas combien apprennent de vrais élèves.',
+    'ev.ex.n': '42 points examinés',
+    'ev.ex.s1': 'Le fait',
+    'ev.ex.s2': 'En partie',
+    'ev.ex.s3': 'Ne le fait pas',
+    'ev.ex.s4': 'Non vérifié',
+    'ev.ex.f1': '<strong>Il corrige selon l’erreur.</strong> Pour 10 réponses fausses sur 12, il a décrit l’erreur qui mène à l’option choisie.',
+    'ev.ex.f2': '<strong>Il commence par une révision.</strong> Un autre jour, la pratique s’est ouverte sur des questions des séances précédentes, sans indices.',
+    'ev.ex.f3': '<strong>Il répète la même aide.</strong> Après une deuxième erreur d’affilée, il a montré la même correction ; l’aide n’a changé qu’après la troisième.',
+    'ev.ex.f4': '<strong>Reste à vérifier :</strong> l’alerte à l’enseignant face à un signe de détresse, observée une seule fois.',
+    'ev.ex.demo': 'Essayer la démo',
+    'ev.ex.pdf': 'Lire le résumé (PDF, 2 pages, en espagnol)',
     'band.ev.h': 'Plus de 1 900 documents, chacun avec son niveau de preuve.',
     'band.evals.h': 'Chaque note, avec sa preuve.',
     'band.init.h': 'Des programmes déjà dans les classes.',
@@ -4355,7 +4567,7 @@ const I18N = {
     'ev.r2': '<strong>Un passage n’est pas l’unanimité.</strong> Le rapport indique combien de passages ont eu lieu et n’affirme rien de plus que ce qu’ils permettent.',
     'ev.r3': '<strong>Rien qui ait des conséquences réelles sans signature.</strong> Utiliser de vraies données de mineurs, écrire dans de vrais comptes ou engager de l’argent exige l’autorisation d’une personne.',
     'ev.cta': 'Vous voulez évaluer une plateforme ? Écrivez-nous',
-    'hero.photo': 'Une enseignante et un élève dans une école publique de Lima.',
+    'hero.photo': 'Une élève d’une école publique de Lima.',
     'map.dl': 'Chefs d’établissement',
     'map.aula': 'Enseignants',
     'map.emc': 'Élèves',
@@ -4602,6 +4814,26 @@ const I18N = {
   route();
   window.addEventListener('load', () => setTimeout(route, 0));
 })();
+
+
+// Evidencia: gráfico de bosque que se desplaza solo, con los ensayos de nivel 1 de la base.
+const FOREST = [{"c": "Akgun y Toker (2025)", "g": 1.26, "lo": 0.74, "hi": 1.77}, {"c": "Hou et al. (2026)", "g": 1.13, "lo": 0.6, "hi": 1.66}, {"c": "Kumar et al. (2026)", "g": 0.98, "lo": 0.79, "hi": 1.17}, {"c": "Ba et al. (2024)", "g": 0.74, "lo": 0.22, "hi": 1.26}, {"c": "Kestin et al. (2025)", "g": 0.63, "lo": 0.4, "hi": 0.85}, {"c": "Wen et al. (2026)", "g": 0.61, "lo": 0.25, "hi": 0.97}, {"c": "Huang et al. (2025)", "g": 0.6, "lo": 0.31, "hi": 0.9}, {"c": "Yang et al. (2025)", "g": 0.58, "lo": 0.28, "hi": 0.87}, {"c": "Kavadella et al. (2024)", "g": 0.53, "lo": 0.06, "hi": 1.0}, {"c": "Kumar et al. (2026)", "g": 0.52, "lo": null, "hi": null}, {"c": "Heldreth et al. (2026)", "g": 0.49, "lo": -0.01, "hi": 1.0}, {"c": "Gan et al. (2024)", "g": 0.4, "lo": 0.03, "hi": 0.78}, {"c": "Lira et al. (2026)", "g": 0.37, "lo": 0.27, "hi": 0.48}, {"c": "Pardos y Bhandari (2024)", "g": 0.37, "lo": 0.09, "hi": 0.66}, {"c": "Harrison et al. (2026)", "g": 0.33, "lo": 0.18, "hi": 0.48}, {"c": "Autor et al. (2026)", "g": 0.32, "lo": 0.03, "hi": 0.61}, {"c": "Northcutt et al. (2026)", "g": 0.32, "lo": 0.11, "hi": 0.54}, {"c": "LearnLM Team y Fab AI (2026)", "g": 0.3, "lo": 0.04, "hi": 0.56}, {"c": "Contractor y Reyes (2026)", "g": 0.28, "lo": 0.04, "hi": 0.52}, {"c": "De Simone et al. (2025)", "g": 0.24, "lo": 0.1, "hi": 0.37}, {"c": "Fischer et al. (2025)", "g": 0.23, "lo": 0.02, "hi": 0.43}, {"c": "Gallegos (2026)", "g": 0.22, "lo": 0.02, "hi": 0.41}, {"c": "Dai et al. (2025)", "g": 0.21, "lo": -0.09, "hi": 0.51}, {"c": "Barrera-Osorio y Muñoz-Morales (2026)", "g": 0.21, "lo": 0.01, "hi": 0.4}, {"c": "Wang et al. (2025)", "g": 0.1, "lo": 0.03, "hi": 0.17}, {"c": "Lehmann et al. (2025)", "g": 0.09, "lo": -0.24, "hi": 0.42}, {"c": "Oreopoulos et al. (2026)", "g": 0.07, "lo": -0.0, "hi": 0.15}, {"c": "Maier et al. (2026)", "g": 0.06, "lo": -0.17, "hi": 0.29}, {"c": "Oreopoulos y Low (2026)", "g": 0.05, "lo": 0.01, "hi": 0.1}, {"c": "Franco et al. (2026)", "g": 0.04, "lo": -0.16, "hi": 0.24}, {"c": "Bastani et al. (2025)", "g": -0.01, "lo": -0.11, "hi": 0.08}, {"c": "Singh et al. (2026)", "g": -0.02, "lo": -0.67, "hi": 0.64}, {"c": "Sungu et al. (2026)", "g": -0.02, "lo": -0.09, "hi": 0.05}, {"c": "Bassner et al. (2026)", "g": -0.07, "lo": -0.36, "hi": 0.21}, {"c": "Dickey, Mertzanidis y Psomas (2026)", "g": -0.08, "lo": -0.34, "hi": 0.18}, {"c": "Fan et al. (2025)", "g": -0.1, "lo": -0.62, "hi": 0.41}, {"c": "Liu et al. (2026)", "g": -0.19, "lo": -0.35, "hi": -0.03}, {"c": "Bastani et al. (2025)", "g": -0.2, "lo": -0.35, "hi": -0.04}, {"c": "Liu et al. (2026)", "g": -0.28, "lo": -0.59, "hi": 0.03}, {"c": "Kreijkes et al. (2026)", "g": -0.38, "lo": -0.51, "hi": -0.24}, {"c": "Barcaui (2025)", "g": -0.64, "lo": -1.07, "hi": -0.21}, {"c": "Shen y Tamkin (2026)", "g": -0.7, "lo": -1.24, "hi": -0.17}, {"c": "Bergh et al. (2026)", "g": -0.8, "lo": -1.34, "hi": -0.26}];
+function renderForest(lang) {
+  const roll = document.getElementById('forest-roll'); if (!roll) return;
+  const comma = lang !== 'en';
+  const MIN = -1, MAX = 1.5, pct = v => ((Math.max(MIN, Math.min(MAX, v)) - MIN) / (MAX - MIN)) * 100;
+  const f = v => { const t = (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2); return comma ? t.replace('.', ',') : t; };
+  const row = r => {
+    const lo = r.lo == null ? r.g : r.lo, hi = r.hi == null ? r.g : r.hi;
+    const cls = r.g > 0 ? 'pos' : 'neg';
+    return '<div class="fr"><span class="fr-c">' + r.c + '</span><span class="fr-plot"><i class="fr-ci" style="left:' + pct(lo) + '%;width:' + Math.max(0.6, pct(hi) - pct(lo)) + '%"></i><b class="fr-pt ' + cls + '" style="left:' + pct(r.g) + '%"></b>' + (r.g > MAX || hi > MAX ? '<em class="fr-arrow">›</em>' : '') + '</span><span class="fr-v ' + cls + '">' + f(r.g) + '</span></div>';
+  };
+  const html = FOREST.map(row).join('');
+  roll.innerHTML = html + html;
+  const ax = document.querySelector('.forest-axis');
+  if (ax) ax.lastElementChild.textContent = comma ? '+1,5' : '+1.5';
+}
+renderForest(document.documentElement.lang || 'es');
 
 const PAPERS = [
   // ============ WB GUIDES ============
@@ -5255,6 +5487,8 @@ function applyLang(lang) {
     b.classList.toggle('active', b.dataset.lang === lang);
   });
   renderEvidenceBlocks(lang);
+  if (typeof renderForest === 'function') renderForest(lang);
+  document.querySelectorAll('video[data-src-es]').forEach(v => { const l = (lang === 'en' || lang === 'fr') ? 'en' : 'es'; if (!v.src.endsWith(v.dataset['src' + l[0].toUpperCase() + l.slice(1)])) { v.pause(); v.src = v.dataset['src' + l[0].toUpperCase() + l.slice(1)]; v.poster = v.dataset['poster' + l[0].toUpperCase() + l.slice(1)]; } });
   try { localStorage.setItem('evidencia-lang', lang); } catch (_) {}
 }
 
