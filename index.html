@@ -2247,6 +2247,10 @@
   /* Promedio y lo que esconde (30-nov) */
   #problema .row.avg .bar i.pos { background: var(--ink) !important; }
   .know-hide { font-family: var(--display); font-size: clamp(18px, 1.5vw, 21px); line-height: 1.4; color: var(--ink); margin: 18px 0 6px; padding: 14px 0 0; border-top: 1px solid var(--rule); }
+  /* Franjas con foto: siempre a todo el ancho (30-nov) */
+  .photo-band { aspect-ratio: auto !important; width: 100% !important; height: min(68vh, 640px) !important; min-height: 420px !important; max-height: none !important; }
+
+  .lg-eedi { height: 30px; } .lg-udocz { height: 34px; }
 </style>
 </head>
 <body>
@@ -2370,16 +2374,16 @@
           <p data-i18n="know.p1">En Turquía, estudiantes de secundaria con acceso libre a GPT-4 sacaron 17 % menos en un examen hecho sin la herramienta; una versión con salvaguardas eliminó el daño, pero no produjo ganancias. Cuando la guía viene incorporada, los resultados se vuelven positivos: universitarios de Chile a quienes se les explicó cómo usar la IA como tutor ganaron 0,22 desviaciones estándar (DE) en el examen final, y estudiantes de secundaria baja en Sierra Leona ganaron 0,26 DE en matemática con lecciones en el modo guiado de Gemini.</p>
           <p data-i18n="know.p2">En promedio, nuestro documento de referencia para el Informe sobre el Desarrollo Mundial 2026 encuentra que las herramientas adaptativas y con IA mejoran el aprendizaje en 0,125 DE en 14 ensayos aleatorios, y que, por ahora, los ensayos no muestran que la IA generativa supere al software adaptativo que vino antes.</p>
         </div>
-        <div class="chart" role="img" aria-label="Efecto promedio en el aprendizaje en escuelas, según el diseño (DE)">
-          <div class="chart-h" data-i18n="know.chart.h">Efecto promedio en el aprendizaje en escuelas, según el diseño (DE)</div>
-          <div class="grp" data-i18n="know.g0">Promedio de todos los ensayos en escuelas</div>
-          <div class="row avg"><span class="lab" data-i18n="know.r0">14 ensayos</span><span class="bar"><i class="pos" style="--v:0.07"></i></span><span class="val" data-i18n="know.v0">+0,07</span></div>
-          <p class="know-hide" data-i18n="know.hide">Ese promedio esconde dos historias opuestas: cuando la IA piensa por el estudiante, el aprendizaje baja; cuando lo guía, sube.</p>
+        <div class="chart" role="img" aria-label="Efecto promedio en el aprendizaje, según el diseño (DE)">
+          <div class="chart-h" data-i18n="know.chart.h">Efecto promedio en el aprendizaje, según el diseño (DE)</div>
+          <div class="grp" data-i18n="know.g0">Promedio de todos los resultados</div>
+          <div class="row avg"><span class="lab" data-i18n="know.r0">36 resultados de 32 estudios</span><span class="bar"><i class="pos" style="--v:0.17"></i></span><span class="val" data-i18n="know.v0">+0,17</span></div>
+          <p class="know-hide" data-i18n="know.hide">Ese promedio esconde dos historias: cuando la IA piensa por el estudiante, el aprendizaje no mejora; cuando lo guía, mejora.</p>
           <div class="grp" data-i18n="know.g1">Uso libre de un chatbot general</div>
-          <div class="row"><span class="lab" data-i18n="know.r1">2 ensayos</span><span class="bar"><i class="neg" style="--v:-0.29"></i></span><span class="val" data-i18n="know.v1">−0,29</span></div>
+          <div class="row"><span class="lab" data-i18n="know.r1">9 resultados</span><span class="bar"><i class="neg" style="--v:-0.04"></i></span><span class="val" data-i18n="know.v1">−0,04</span></div>
           <div class="grp" data-i18n="know.g3">Estructura que enseña: un tutor guiado o una guía de uso</div>
-          <div class="row"><span class="lab" data-i18n="know.r5">9 ensayos</span><span class="bar"><i class="pos" style="--v:0.14"></i></span><span class="val" data-i18n="know.v5">+0,14</span></div>
-          <p class="chart-note" data-i18n="know.chart.note">Sin guía hay daño; con estructura, ganancia. Ensayos de IA generativa en escuelas de la revisión sistemática viva de EvidencIA, con aprendizaje medido sin IA; promedio de efectos aleatorios, un estudio por línea; 30 de noviembre de 2026. Pocos ensayos por grupo: un patrón, todavía por confirmar.</p>
+          <div class="row"><span class="lab" data-i18n="know.r5">23 resultados de 19 estudios</span><span class="bar"><i class="pos" style="--v:0.27"></i></span><span class="val" data-i18n="know.v5">+0,27</span></div>
+          <p class="chart-note" data-i18n="know.chart.note">Los mismos resultados que la pestaña Revisión viva: ensayos de IA generativa con aprendizaje medido sin IA, promedio de efectos aleatorios; 30 de noviembre de 2026. El uso libre tiene pocos resultados y un rango amplio: un patrón, todavía por confirmar.</p>
         </div>
       </div>
       <div class="know-res">
@@ -2450,6 +2454,13 @@
             <img src="img/partners/anthropic.svg" alt="Anthropic" class="lg-an" width="1024" height="115" loading="lazy">
             <img src="img/partners/google-for-education.png" alt="Google for Education" class="lg-go" width="720" height="76" loading="lazy">
             <img src="img/partners/microsoft.svg" alt="Microsoft" class="lg-ms" width="338" height="72" loading="lazy">
+          </div>
+        </div>
+        <div class="al-row">
+          <div class="al-label" data-i18n="part.g.edtech">Empresas de EdTech</div>
+          <div class="al-logos">
+            <img src="img/partners/eedi.png" alt="Eedi" class="lg-eedi" loading="lazy">
+            <img src="img/partners/udocz.png" alt="uDocz" class="lg-udocz" loading="lazy">
           </div>
         </div>
         <div class="al-row">
@@ -3077,7 +3088,7 @@
           </svg>
           <span>Evidenc<b>IA</b></span>
         </div>
-        <p data-i18n="foot.about">Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima y la Universidad de San Andrés.</p>
+        <p data-i18n="foot.about">Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima y la Universidad de San Andrés.</p>
       </div>
       <div>
         <h4 data-i18n="foot.explore">Explorar</h4>
@@ -3098,7 +3109,7 @@
       <div>
         <h4 data-i18n="foot.contact">Contacto</h4>
         <ul>
-          <li><a href="mailto:contacto@redevidencia.org">contacto@redevidencia.org</a></li>
+          <li><a href="mailto:evidencia@worldbank.org">evidencia@worldbank.org</a></li>
           <li><a href="https://www.linkedin.com/company/redevidencia/" target="_blank" rel="noopener">LinkedIn</a></li>
           <li><span data-i18n="foot.lang">Idiomas: ES · EN · PT · FR</span></li>
         </ul>
@@ -3123,7 +3134,7 @@
 // Until DATA_ENDPOINT is filled in, the forms fall back to opening
 // a pre-filled mailto: draft so nothing is ever lost.
 // ============================================================
-const CONTACT_EMAIL  = 'contacto@redevidencia.org';
+const CONTACT_EMAIL  = 'evidencia@worldbank.org';
 const DATA_ENDPOINT  = 'https://script.google.com/macros/s/AKfycbxv_us7aRY8bJSPCgBOXPh9Pga85QmOa3z7D1xnCIEtBkICuj1YCOIQDwVgbuEHkSzQ/exec';
 
 // ============================================================
@@ -3324,10 +3335,11 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
-    'know.g0': 'Promedio de todos los ensayos en escuelas',
-    'know.r0': '14 ensayos',
-    'know.v0': '+0,07',
-    'know.hide': 'Ese promedio esconde dos historias opuestas: cuando la IA piensa por el estudiante, el aprendizaje baja; cuando lo guía, sube.',
+    'part.g.edtech': 'Empresas de EdTech',
+    'know.g0': 'Promedio de todos los resultados',
+    'know.r0': '36 resultados de 32 estudios',
+    'know.v0': '+0,17',
+    'know.hide': 'Ese promedio esconde dos historias: cuando la IA piensa por el estudiante, el aprendizaje no mejora; cuando lo guía, mejora.',
     'fx.k': 'Reportes destacados',
     'fx.h': 'Lo último del Banco Mundial y de los socios de la red.',
     'fx.note': 'Van cambiando con el tiempo. Estos y los más de 1.900 documentos de la base están en el conector.',
@@ -3433,23 +3445,23 @@ const I18N = {
     'know.title': 'La IA puede ayudar o dañar el aprendizaje. El diseño decide cuál.',
     'know.p1': 'En Turquía, estudiantes de secundaria con acceso libre a GPT-4 sacaron 17 % menos en un examen hecho sin la herramienta; una versión con salvaguardas eliminó el daño, pero no produjo ganancias. Cuando la guía viene incorporada, los resultados se vuelven positivos: universitarios de Chile a quienes se les explicó cómo usar la IA como tutor ganaron 0,22 desviaciones estándar (DE) en el examen final, y estudiantes de secundaria baja en Sierra Leona ganaron 0,26 DE en matemática con lecciones en el modo guiado de Gemini.',
     'know.p2': 'En promedio, nuestro documento de referencia para el Informe sobre el Desarrollo Mundial 2026 encuentra que las herramientas adaptativas y con IA mejoran el aprendizaje en 0,125 DE en 14 ensayos aleatorios, y que, por ahora, los ensayos no muestran que la IA generativa supere al software adaptativo que vino antes.',
-    'know.chart.h': 'Efecto promedio en el aprendizaje en escuelas, según el diseño (DE)',
+    'know.chart.h': 'Efecto promedio en el aprendizaje, según el diseño (DE)',
     'know.g1': 'Uso libre de un chatbot general',
     'know.g2': 'Un chatbot que solo se niega a dar la respuesta',
     'know.g3': 'Estructura que enseña: un tutor guiado o una guía de uso',
-    'know.r1': '2 ensayos',
+    'know.r1': '9 resultados',
     'know.r2': 'Universidades · 14 ensayos',
     'know.r3': 'Escuelas · 1 ensayo',
     'know.r4': 'Universidades · 1 ensayo',
-    'know.r5': '9 ensayos',
+    'know.r5': '23 resultados de 19 estudios',
     'know.r6': 'Universidades · 12 ensayos',
-    'know.v1': '−0,29',
+    'know.v1': '−0,04',
     'know.v2': '+0,16',
     'know.v3': '−0,01',
     'know.v4': '−0,07',
-    'know.v5': '+0,14',
+    'know.v5': '+0,27',
     'know.v6': '+0,37',
-    'know.chart.note': 'Sin guía hay daño; con estructura, ganancia. Ensayos de IA generativa en escuelas de la revisión sistemática viva de EvidencIA, con aprendizaje medido sin IA; promedio de efectos aleatorios, un estudio por línea; 30 de noviembre de 2026. Pocos ensayos por grupo: un patrón, todavía por confirmar.',
+    'know.chart.note': 'Los mismos resultados que la pestaña Revisión viva: ensayos de IA generativa con aprendizaje medido sin IA, promedio de efectos aleatorios; 30 de noviembre de 2026. El uso libre tiene pocos resultados y un rango amplio: un patrón, todavía por confirmar.',
     'know.bad': 'Librada a sí misma',
     'know.good': 'Con la guía incorporada',
     'know.c1.b': '−17%',
@@ -3577,7 +3589,7 @@ const I18N = {
     'join.partner.message': 'Mensaje (opcional)',
     'join.partner.submit': 'Iniciar conversación',
 
-    'foot.about': 'Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima y la Universidad de San Andrés.',
+    'foot.about': 'Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima y la Universidad de San Andrés.',
     'foot.explore': 'Explorar',
     'foot.l1': 'Lo que sabemos', 'foot.l2': 'Qué construimos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Socios',
     'foot.join': 'Súmate',
@@ -3790,10 +3802,11 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
-    'know.g0': 'Average across all school trials',
-    'know.r0': '14 trials',
-    'know.v0': '+0.07',
-    'know.hide': 'That average hides two opposite stories: when AI does the thinking for the student, learning drops; when it guides them, learning rises.',
+    'part.g.edtech': 'EdTech companies',
+    'know.g0': 'Average across all results',
+    'know.r0': '36 results from 32 studies',
+    'know.v0': '+0.17',
+    'know.hide': 'That average hides two stories: when AI does the thinking for the student, learning does not improve; when it guides them, it does.',
     'fx.k': 'Featured reports',
     'fx.h': 'The latest from the World Bank and the network’s partners.',
     'fx.note': 'They change over time. These and the 1,900+ documents in the base are in the connector.',
@@ -3899,23 +3912,23 @@ const I18N = {
     'know.title': 'AI can help or harm learning. The design decides which.',
     'know.p1': 'In Turkey, high school students given free access to GPT-4 scored 17 percent lower on an exam taken without it; a version with guardrails removed the harm but produced no gain. When guidance is built in, results turn positive: university students in Chile told how to use AI as a tutor gained 0.22 standard deviations (SD) on the final exam, and lower secondary students in Sierra Leone gained 0.26 SD in math with lessons on Gemini’s guided mode.',
     'know.p2': 'On average, our background paper for the WDR 2026 finds that adaptive and AI-enabled tools raise learning by 0.125 SD across 14 randomized trials, and that, so far, the trials do not show generative AI doing better than the adaptive software that came before it.',
-    'know.chart.h': 'Average effect on learning in schools, by design (SD)',
+    'know.chart.h': 'Average effect on learning, by design (SD)',
     'know.g1': 'Free use of a general chatbot',
     'know.g2': 'A chatbot that only withholds the answer',
     'know.g3': 'Structure that teaches: a guided tutor or a usage guide',
-    'know.r1': '2 trials',
+    'know.r1': '9 results',
     'know.r2': 'Universities · 14 trials',
     'know.r3': 'Schools · 1 trial',
     'know.r4': 'Universities · 1 trial',
-    'know.r5': '9 trials',
+    'know.r5': '23 results from 19 studies',
     'know.r6': 'Universities · 12 trials',
-    'know.v1': '−0.29',
+    'know.v1': '−0.04',
     'know.v2': '+0.16',
     'know.v3': '−0.01',
     'know.v4': '−0.07',
-    'know.v5': '+0.14',
+    'know.v5': '+0.27',
     'know.v6': '+0.37',
-    'know.chart.note': 'Without guidance there is harm; with structure, gains. Generative AI trials in schools from the EvidencIA living systematic review, learning tested without AI; random-effects average, one study per line; 30 November 2026. Few trials per group: a pattern, still to be confirmed.',
+    'know.chart.note': 'The same results as the Living review tab: generative AI trials with learning tested without AI, random-effects average; 30 November 2026. Free use has few results and a wide range: a pattern, still to be confirmed.',
     'know.bad': 'Left to itself',
     'know.good': 'Guidance designed in',
     'know.c1.b': '−17%',
@@ -4043,7 +4056,7 @@ const I18N = {
     'join.partner.message': 'Message (optional)',
     'join.partner.submit': 'Start the conversation',
 
-    'foot.about': 'The Latin American network on AI and the science of learning. An alliance convened by the World Bank with Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima and Universidad de San Andrés.',
+    'foot.about': 'The Latin American network on AI and the science of learning. An alliance convened by the World Bank with Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima and Universidad de San Andrés.',
     'foot.explore': 'Explore',
     'foot.l1': 'What we know', 'foot.l2': 'What we build', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partners',
     'foot.join': 'Join',
@@ -4256,10 +4269,11 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
-    'know.g0': 'Média de todos os ensaios em escolas',
-    'know.r0': '14 ensaios',
-    'know.v0': '+0,07',
-    'know.hide': 'Essa média esconde duas histórias opostas: quando a IA pensa pelo estudante, a aprendizagem cai; quando o orienta, sobe.',
+    'part.g.edtech': 'Empresas de EdTech',
+    'know.g0': 'Média de todos os resultados',
+    'know.r0': '36 resultados de 32 estudos',
+    'know.v0': '+0,17',
+    'know.hide': 'Essa média esconde duas histórias: quando a IA pensa pelo estudante, a aprendizagem não melhora; quando o orienta, melhora.',
     'fx.k': 'Relatórios em destaque',
     'fx.h': 'O mais recente do Banco Mundial e dos parceiros da rede.',
     'fx.note': 'Vão mudando com o tempo. Estes e os mais de 1.900 documentos da base estão no conector.',
@@ -4365,23 +4379,23 @@ const I18N = {
     'know.title': 'A IA pode ajudar ou prejudicar a aprendizagem. O desenho decide qual.',
     'know.p1': 'Na Turquia, estudantes do ensino médio com acesso livre ao GPT-4 tiraram notas 17 % menores em uma prova feita sem a ferramenta; uma versão com salvaguardas eliminou o dano, mas não trouxe ganhos. Quando a orientação vem incorporada, os resultados ficam positivos: universitários no Chile orientados a usar a IA como tutor ganharam 0,22 desvio padrão (DP) na prova final, e estudantes dos anos finais do fundamental em Serra Leoa ganharam 0,26 DP em matemática com aulas no modo guiado do Gemini.',
     'know.p2': 'Em média, nosso documento de referência para o Relatório sobre o Desenvolvimento Mundial 2026 conclui que as ferramentas adaptativas e com IA melhoram a aprendizagem em 0,125 DP em 14 ensaios randomizados e que, até agora, os ensaios não mostram a IA generativa superando o software adaptativo que veio antes.',
-    'know.chart.h': 'Efeito médio na aprendizagem nas escolas, segundo o desenho (DP)',
+    'know.chart.h': 'Efeito médio na aprendizagem, segundo o desenho (DP)',
     'know.g1': 'Uso livre de um chatbot geral',
     'know.g2': 'Um chatbot que apenas se recusa a dar a resposta',
     'know.g3': 'Estrutura que ensina: um tutor guiado ou um guia de uso',
-    'know.r1': '2 ensaios',
+    'know.r1': '9 resultados',
     'know.r2': 'Universidades · 14 ensaios',
     'know.r3': 'Escolas · 1 ensaio',
     'know.r4': 'Universidades · 1 ensaio',
-    'know.r5': '9 ensaios',
+    'know.r5': '23 resultados de 19 estudos',
     'know.r6': 'Universidades · 12 ensaios',
-    'know.v1': '−0,29',
+    'know.v1': '−0,04',
     'know.v2': '+0,16',
     'know.v3': '−0,01',
     'know.v4': '−0,07',
-    'know.v5': '+0,14',
+    'know.v5': '+0,27',
     'know.v6': '+0,37',
-    'know.chart.note': 'Sem orientação há dano; com estrutura, ganho. Ensaios de IA generativa em escolas da revisão sistemática viva da EvidencIA, com aprendizagem medida sem IA; média de efeitos aleatórios, um estudo por linha; 30 de novembro de 2026. Poucos ensaios por grupo: um padrão, ainda a confirmar.',
+    'know.chart.note': 'Os mesmos resultados da aba Revisão viva: ensaios de IA generativa com aprendizagem medida sem IA, média de efeitos aleatórios; 30 de novembro de 2026. O uso livre tem poucos resultados e uma faixa ampla: um padrão, ainda a confirmar.',
     'know.bad': 'Sem orientação',
     'know.good': 'Com orientação incorporada',
     'know.c1.b': '−17%',
@@ -4509,7 +4523,7 @@ const I18N = {
     'join.partner.message': 'Mensagem (opcional)',
     'join.partner.submit': 'Iniciar a conversa',
 
-    'foot.about': 'Rede latino-americana de IA e ciência da aprendizagem. Uma aliança convocada pelo Banco Mundial com Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima e Universidad de San Andrés.',
+    'foot.about': 'Rede latino-americana de IA e ciência da aprendizagem. Uma aliança convocada pelo Banco Mundial com Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima e Universidad de San Andrés.',
     'foot.explore': 'Explorar',
     'foot.l1': 'O que sabemos', 'foot.l2': 'O que construímos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Parceiros',
     'foot.join': 'Junte-se',
@@ -4722,10 +4736,11 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
-    'know.g0': 'Moyenne de tous les essais à l’école',
-    'know.r0': '14 essais',
-    'know.v0': '+0,07',
-    'know.hide': 'Cette moyenne cache deux histoires opposées : quand l’IA pense à la place de l’élève, l’apprentissage baisse ; quand elle le guide, il progresse.',
+    'part.g.edtech': 'Entreprises EdTech',
+    'know.g0': 'Moyenne de tous les résultats',
+    'know.r0': '36 résultats de 32 études',
+    'know.v0': '+0,17',
+    'know.hide': 'Cette moyenne cache deux histoires : quand l’IA pense à la place de l’élève, l’apprentissage ne progresse pas ; quand elle le guide, il progresse.',
     'fx.k': 'Rapports à la une',
     'fx.h': 'Le plus récent de la Banque mondiale et des partenaires du réseau.',
     'fx.note': 'Ils changent avec le temps. Ceux-ci et les plus de 1 900 documents de la base sont dans le connecteur.',
@@ -4831,23 +4846,23 @@ const I18N = {
     'know.title': 'L’IA peut aider ou nuire à l’apprentissage. La conception décide.',
     'know.p1': 'En Turquie, des lycéens ayant un accès libre à GPT-4 ont obtenu 17 % de moins à un examen passé sans l’outil ; une version avec garde-fous a supprimé le préjudice, sans produire de gain. Quand l’accompagnement est intégré, les résultats deviennent positifs : des étudiants au Chili à qui l’on a expliqué comment utiliser l’IA comme tuteur ont gagné 0,22 écart type (ET) à l’examen final, et des collégiens en Sierra Leone ont gagné 0,26 ET en mathématiques avec des leçons en mode guidé de Gemini.',
     'know.p2': 'En moyenne, notre document de référence pour le Rapport sur le développement dans le monde 2026 constate que les outils adaptatifs et dotés d’IA améliorent l’apprentissage de 0,125 ET sur 14 essais randomisés et que, pour l’instant, les essais ne montrent pas l’IA générative faisant mieux que les logiciels adaptatifs qui l’ont précédée.',
-    'know.chart.h': 'Effet moyen sur l’apprentissage à l’école, selon la conception (ET)',
+    'know.chart.h': 'Effet moyen sur l’apprentissage, selon la conception (ET)',
     'know.g1': 'Usage libre d’un chatbot généraliste',
     'know.g2': 'Un chatbot qui se contente de refuser la réponse',
     'know.g3': 'Une structure qui enseigne : un tuteur guidé ou un guide d’usage',
-    'know.r1': '2 essais',
+    'know.r1': '9 résultats',
     'know.r2': 'Universités · 14 essais',
     'know.r3': 'Écoles · 1 essai',
     'know.r4': 'Universités · 1 essai',
-    'know.r5': '9 essais',
+    'know.r5': '23 résultats de 19 études',
     'know.r6': 'Universités · 12 essais',
-    'know.v1': '−0,29',
+    'know.v1': '−0,04',
     'know.v2': '+0,16',
     'know.v3': '−0,01',
     'know.v4': '−0,07',
-    'know.v5': '+0,14',
+    'know.v5': '+0,27',
     'know.v6': '+0,37',
-    'know.chart.note': 'Sans accompagnement, un préjudice ; avec une structure, des gains. Essais d’IA générative à l’école issus de la revue systématique vivante d’EvidencIA, apprentissage mesuré sans IA ; moyenne à effets aléatoires, une étude par ligne ; 30 novembre 2026. Peu d’essais par groupe : une tendance, encore à confirmer.',
+    'know.chart.note': 'Les mêmes résultats que l’onglet Revue vivante : essais d’IA générative avec apprentissage mesuré sans IA, moyenne à effets aléatoires ; 30 novembre 2026. L’usage libre compte peu de résultats et une large fourchette : une tendance, encore à confirmer.',
     'know.bad': 'Livrée à elle-même',
     'know.good': 'Avec un accompagnement intégré',
     'know.c1.b': '−17%',
@@ -4975,7 +4990,7 @@ const I18N = {
     'join.partner.message': 'Message (facultatif)',
     'join.partner.submit': 'Engager la conversation',
 
-    'foot.about': 'Réseau latino-américain sur l’IA et la science de l’apprentissage. Une alliance réunie par la Banque mondiale avec Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, le Tec de Monterrey, l’UPC, l’Universidad de Lima et l’Universidad de San Andrés.',
+    'foot.about': 'Réseau latino-américain sur l’IA et la science de l’apprentissage. Une alliance réunie par la Banque mondiale avec Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, le Tec de Monterrey, l’UPC, l’Universidad de Lima et l’Universidad de San Andrés.',
     'foot.explore': 'Explorer',
     'foot.l1': 'Ce que nous savons', 'foot.l2': 'Ce que nous construisons', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partenaires',
     'foot.join': 'Rejoignez-nous',
