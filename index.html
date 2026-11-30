@@ -1796,6 +1796,14 @@
     .map a { flex: 0 0 62%; scroll-snap-align: start; }
     .chart { padding: 16px; }
   }
+
+  /* Hero con foto (30-nov) */
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; align-items: center; }
+  .hero-dark h1 { font-size: clamp(34px, 3.7vw, 54px); line-height: 1.04; max-width: none; }
+  .hero-photo { margin: 0; }
+  .hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 35%; border-radius: 4px; }
+  .hero-photo figcaption { margin-top: 10px; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: rgba(244,244,247,0.55); }
+  @media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 32px; } .hero-photo img { aspect-ratio: 16 / 10; } }
 </style>
 </head>
 <body>
@@ -1834,15 +1842,23 @@
   <!-- HERO -->
   <section class="hero hero-dark" style="border-top: 0;">
     <div class="container">
+      <div class="hero-grid">
+      <div class="hero-copy">
       <div class="eyebrow" data-i18n="hero.eyebrow">Red Latinoamericana de IA y Aprendizaje</div>
       <h1>
         <span data-i18n="hero.h1a">Qué IA ayuda a aprender,</span><br/>
-        <b data-i18n="hero.h1b">y bajo qué condiciones.</b>
+        <b data-i18n="hero.h1b">y cuándo.</b>
       </h1>
-      <p class="lede" data-i18n="hero.lede">EvidencIA es la red latinoamericana que reúne a investigadores, gobiernos, universidades, empresas de tecnología y escuelas para responder esa pregunta con evidencia.</p>
+      <p class="lede" data-i18n="hero.lede">Una red latinoamericana de investigadores, gobiernos, universidades, empresas y escuelas que responde esa pregunta con evidencia.</p>
       <div class="cta-row">
         <a class="btn btn-primary btn-arrow" href="#newsletter" data-i18n="hero.cta1">Suscríbete al newsletter</a>
         <a class="btn btn-secondary" href="#sumarte" data-i18n="hero.cta2">Súmate como socio</a>
+      </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="img/la-ia-en-el-aula-docentes.jpg" alt="Docentes de Lima sostienen la guía La IA en el Aula: tu aliada pedagógica" width="931" height="981" />
+        <figcaption data-i18n="hero.photo">Docentes de Lima en el lanzamiento de La IA en el Aula.</figcaption>
+      </figure>
       </div>
 
       <div class="hero-meta">
@@ -1862,7 +1878,7 @@
 
       <nav class="map" aria-label="Iniciativas">
         <a href="iniciativas/el-director-libre.html"><div class="pic" style="background-image:url(mk/img/cover-director-libre.jpg);background-position:center 20%"></div><div class="txt"><div class="who" data-i18n="map.dl">Directores escolares</div><div class="name">El Director LIBRE</div></div></a>
-        <a href="iniciativas/la-ia-en-el-aula.html"><div class="pic" style="background-image:url(mk/img/cover-ia-en-el-aula.jpg)"></div><div class="txt"><div class="who" data-i18n="map.aula">Docentes</div><div class="name">La IA en el Aula · Teach + IA</div></div></a>
+        <a href="iniciativas/la-ia-en-el-aula.html"><div class="pic" style="background-image:url(mk/img/cover-teach.jpg)"></div><div class="txt"><div class="who" data-i18n="map.aula">Docentes</div><div class="name">La IA en el Aula · Teach + IA</div></div></a>
         <a href="iniciativas/eligiendo-mi-camino.html"><video class="pic" autoplay muted loop playsinline preload="metadata" poster="img/gallito-v2.png" style="width:100%;object-fit:cover;background:#e9e2d2"><source src="img/gallito-v2.mp4" type="video/mp4"></video><div class="txt"><div class="who" data-i18n="map.emc">Estudiantes</div><div class="name">Eligiendo Mi Camino</div></div></a>
         <a href="iniciativas/el-salvador.html"><div class="pic" style="background-image:url(mk/img/cover-el-salvador.jpg)"></div><div class="txt"><div class="who" data-i18n="map.sv">Sistemas educativos</div><div class="name">El Salvador</div></div></a>
         <a href="#evidencia"><div class="pic" style="background-image:url(mk/img/cover-papers.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="map.ev">La evidencia</div><div class="name" data-i18n="map.ev.name">Base de evidencia</div></div></a>
@@ -2627,8 +2643,8 @@ const I18N = {
 
     'hero.eyebrow': 'Red Latinoamericana de IA y Aprendizaje',
     'hero.h1a': 'Qué IA ayuda a aprender,',
-    'hero.h1b': 'y bajo qué condiciones.',
-    'hero.lede': 'EvidencIA es la red latinoamericana que reúne a investigadores, gobiernos, universidades, empresas de tecnología y escuelas para responder esa pregunta con evidencia.',
+    'hero.h1b': 'y cuándo.',
+    'hero.lede': 'Una red latinoamericana de investigadores, gobiernos, universidades, empresas y escuelas que responde esa pregunta con evidencia.',
     'hero.cta1': 'Suscríbete al newsletter',
     'hero.cta2': 'Súmate como socio',
     'hero.stat0': 'documentos sobre IA, educación y ciencia del aprendizaje',
@@ -2809,6 +2825,7 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'hero.photo': 'Docentes de Lima en el lanzamiento de La IA en el Aula.',
     'map.dl': 'Directores escolares',
     'map.aula': 'Docentes',
     'map.emc': 'Estudiantes',
@@ -2994,8 +3011,8 @@ const I18N = {
 
     'hero.eyebrow': 'The Latin American Network on AI and Learning',
     'hero.h1a': 'Which AI helps students learn,',
-    'hero.h1b': 'and under what conditions.',
-    'hero.lede': 'EvidencIA is the Latin American network that brings researchers, governments, universities, technology companies and schools together to answer that question with evidence.',
+    'hero.h1b': 'and when.',
+    'hero.lede': 'A Latin American network of researchers, governments, universities, companies and schools answering that question with evidence.',
     'hero.cta1': 'Subscribe to the newsletter',
     'hero.cta2': 'Become a partner',
     'hero.stat0': 'documents on AI, education and the science of learning',
@@ -3176,6 +3193,7 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'hero.photo': 'Lima teachers at the launch of La IA en el Aula.',
     'map.dl': 'School leaders',
     'map.aula': 'Teachers',
     'map.emc': 'Students',
@@ -3361,8 +3379,8 @@ const I18N = {
 
     'hero.eyebrow': 'A Rede Latino-Americana de IA e Aprendizagem',
     'hero.h1a': 'Que IA ajuda a aprender,',
-    'hero.h1b': 'e em que condições.',
-    'hero.lede': 'A EvidencIA é a rede latino-americana que reúne pesquisadores, governos, universidades, empresas de tecnologia e escolas para responder a essa pergunta com evidência.',
+    'hero.h1b': 'e quando.',
+    'hero.lede': 'Uma rede latino-americana de pesquisadores, governos, universidades, empresas e escolas que responde a essa pergunta com evidência.',
     'hero.cta1': 'Assine a newsletter',
     'hero.cta2': 'Torne-se parceiro',
     'hero.stat0': 'documentos sobre IA, educação e ciência da aprendizagem',
@@ -3543,6 +3561,7 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'hero.photo': 'Professores de Lima no lançamento de La IA en el Aula.',
     'map.dl': 'Diretores escolares',
     'map.aula': 'Professores',
     'map.emc': 'Estudantes',
@@ -3728,8 +3747,8 @@ const I18N = {
 
     'hero.eyebrow': 'Réseau latino-américain sur l’IA et l’apprentissage',
     'hero.h1a': 'Quelle IA aide à apprendre,',
-    'hero.h1b': 'et dans quelles conditions.',
-    'hero.lede': 'EvidencIA est le réseau latino-américain qui réunit chercheurs, gouvernements, universités, entreprises technologiques et écoles pour répondre à cette question avec des données probantes.',
+    'hero.h1b': 'et quand.',
+    'hero.lede': 'Un réseau latino-américain de chercheurs, gouvernements, universités, entreprises et écoles qui répond à cette question avec des données probantes.',
     'hero.cta1': 'Abonnez-vous à la newsletter',
     'hero.cta2': 'Devenez partenaire',
     'hero.stat0': 'documents sur l’IA, l’éducation et les sciences de l’apprentissage',
@@ -3910,6 +3929,7 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'hero.photo': 'Enseignants de Lima au lancement de La IA en el Aula.',
     'map.dl': 'Chefs d’établissement',
     'map.aula': 'Enseignants',
     'map.emc': 'Élèves',
