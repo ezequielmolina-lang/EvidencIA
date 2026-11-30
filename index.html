@@ -2196,6 +2196,16 @@
   .rv-full { margin-top: 14px; }
   #evidencia .base-grid { margin-top: 12px; }
   .cxb-k { font-size: 14px !important; color: var(--ink) !important; margin-bottom: 20px; }
+
+  /* Una base, dos maneras de usarla (30-nov) */
+  .tm-lead { font-family: var(--display); font-size: clamp(22px, 2vw, 30px); line-height: 1.25; color: var(--ink); margin: 0 0 22px; max-width: 40ch; }
+  .tabmap.duo { grid-template-columns: 1fr 1fr !important; }
+  .tabmap.duo .pic { aspect-ratio: 16 / 9 !important; }
+  .tabmap.duo .name { font-size: clamp(24px, 2.2vw, 32px) !important; }
+  .tabmap.trio { grid-template-columns: repeat(3, 1fr) !important; margin-top: clamp(40px, 4vw, 64px) !important; }
+  .bridge { display: inline-block; margin-top: clamp(40px, 4vw, 64px); font-family: var(--display); font-size: clamp(20px, 1.8vw, 26px); color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--acento); padding-bottom: 4px; }
+  .bridge::after { content: " \2192"; color: var(--acento); }
+  @media (max-width: 700px) { .tabmap.duo, .tabmap.trio { grid-template-columns: 1fr !important; } }
 </style>
 </head>
 <body>
@@ -2212,7 +2222,7 @@
     </a>
     <nav class="nav-links">
       <a href="#red" class="tab" data-tab="red" data-i18n="nav.network">La red</a>
-      <a href="#evidencia" class="tab" data-tab="evidencia" data-i18n="nav.research">Evidencia</a>
+      <a href="#evidencia" class="tab" data-tab="evidencia" data-i18n="nav.research">Revisión viva</a>
       <a href="#conector" class="tab" data-tab="conector" data-i18n="nav.connector">Conector</a>
       <a href="#evals" class="tab" data-tab="evals" data-i18n="nav.evals">Evals</a>
       <a href="#iniciativas" class="tab" data-tab="iniciativas" data-i18n="nav.initiatives">Iniciativas</a>
@@ -2248,10 +2258,13 @@
   </section>
   <section data-view="inicio" class="hero-after">
     <div class="container">
-      <nav class="map tabmap" aria-label="Secciones">
-        <a href="#red"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
-        <a href="#evidencia"><div class="pic" style="background-image:url(img/fotos/papers-neutro.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="nav.research">Evidencia</div><div class="name" data-i18n="evh.h">Qué encontraron los ensayos sobre IA y aprendizaje.</div></div></a>
+      <p class="tm-lead" data-i18n="tm.lead">Una base de evidencia, dos maneras de usarla: lee lo que encontraron los ensayos o pregúntale a tu IA.</p>
+      <nav class="map tabmap duo" aria-label="Dos maneras de usar la evidencia">
+        <a href="#evidencia"><div class="pic" style="background-image:url(img/fotos/papers-neutro.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="nav.research">Revisión viva</div><div class="name" data-i18n="evh.h">Qué encontraron los ensayos sobre IA y aprendizaje.</div></div></a>
         <a href="#conector"><div class="pic" style="background-image:url(img/fotos/conector.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="cx.name">Conector de EvidencIA</div><div class="name" data-i18n="tc.cx.t">Pregúntale a tu IA y recibe la evidencia con su fuente</div></div></a>
+      </nav>
+      <nav class="map tabmap trio" aria-label="Más de la red">
+        <a href="#red"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
         <a href="#evals"><div class="pic" style="background-image:url(img/fotos/cover-tutor.jpg);background-position:center 50%"></div><div class="txt"><div class="who">EvidencIA Evals</div><div class="name" data-i18n="tc.evals.t">Probar plataformas antes de que lleguen al aula</div></div></a>
         <a href="#iniciativas"><div class="pic" style="background-image:url(img/fotos/clase.jpg);background-position:center 40%"></div><div class="txt"><div class="who" data-i18n="nav.initiatives">Iniciativas</div><div class="name" data-i18n="band.init.h">Programas que ya están en las aulas.</div></div></a>
       </nav>
@@ -2640,13 +2653,14 @@
         <figcaption data-i18n="red.video.cap">Qué es EvidencIA, en un minuto.</figcaption>
       </figure>
       </div>
+      <a class="bridge" href="#evidencia" data-i18n="br.cx">¿Quieres el panorama de lo que encontraron los ensayos? Mira la revisión sistemática viva</a>
     </div>
   </section>
 
   <!-- BASE DE EVIDENCIA -->
   <section data-view="evidencia" class="ev-live">
     <div class="container">
-      <div class="section-eyebrow" data-i18n="nav.research">Evidencia</div>
+      <div class="section-eyebrow" data-i18n="nav.research">Revisión viva</div>
       <h2 class="section-title ev-live-h" data-i18n="evh.h">Qué encontraron los ensayos sobre IA y aprendizaje.</h2>
       <figure class="swarm" id="swarm">
         <div class="sw-label" id="sw-label" aria-live="off"></div>
@@ -2654,7 +2668,7 @@
         <div class="sw-axis" id="sw-axis"></div>
         <figcaption data-i18n="evh.axis">Efecto en el aprendizaje (DE del grupo de control)</figcaption>
       </figure>
-        <p class="section-lede chart-lede after" data-i18n="evh.p">Cada punto es uno de los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.</p>
+        <p class="section-lede chart-lede after" data-i18n="evh.p">Cada punto es un resultado de aprendizaje de los ensayos de IA generativa de la revisión sistemática viva: 36 resultados de 32 estudios, medidos con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.</p>
         <a class="ev-live-link" href="estudios/" data-i18n="evh.link">Abrir la revisión sistemática viva</a>
       <article class="publication-card review-card" id="revision-viva">
         <div class="pub-kicker" data-i18n="rv.k">Nuevo · Revisión sistemática viva</div>
@@ -2676,6 +2690,7 @@
         <p class="pub-hook" data-i18n="next.brief.p">Un brief corto que sale de la revisión sistemática viva de la red: cuándo la IA mejora el aprendizaje, cuándo lo daña y qué falta saber.</p>
         <div class="pub-cta-row"><a class="pub-cta pub-cta-secondary" href="#newsletter" data-i18n="next.brief.cta">Recíbelo por el newsletter</a></div>
       </article>
+      <a class="bridge" href="#conector" data-i18n="br.rv">¿Tienes una pregunta concreta, para tu contexto? Pregúntale al Conector de EvidencIA</a>
     </div>
   </section>
   <section data-view="conector" id="evidencia">
@@ -3098,7 +3113,7 @@ const I18N = {
     'nav.building': 'Qué construimos',
     'nav.events': 'Conversaciones',
     'nav.newsletter': 'Newsletter',
-    'nav.research': 'Evidencia',
+    'nav.research': 'Revisión viva',
     'nav.initiatives': 'Iniciativas',
     'nav.partners': 'Socios',
     'nav.join': 'Súmate',
@@ -3287,6 +3302,9 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'tm.lead': 'Una base de evidencia, dos maneras de usarla: lee lo que encontraron los ensayos o pregúntale a tu IA.',
+    'br.rv': '¿Tienes una pregunta concreta, para tu contexto? Pregúntale al Conector de EvidencIA',
+    'br.cx': '¿Quieres el panorama de lo que encontraron los ensayos? Mira la revisión sistemática viva',
     'rv.embed': 'Explora la revisión: filtra por tecnología, diseño, materia o nivel, y haz clic en un estudio para ver cómo se calculó su efecto.',
     'rv.full': 'Abrir en pantalla completa',
     'cxb.k': 'La base del conector',
@@ -3311,8 +3329,8 @@ const I18N = {
     'cat4.h': 'Políticas de IA',
     'cat4.p': 'políticas y guías de IA en educación, 157 de ellas de gobiernos.',
     'cat.src': 'Base del conector de EvidencIA, corte del 16 de octubre de 2026.',
-    'evh.end': '{n} de {N} ensayos encontraron un efecto mayor que cero. En promedio, {avg} DE: un estudiante en la mitad de su grupo pasaría al percentil {p}. Pero varía mucho de un ensayo a otro: el diseño decide.',
-    'evh.p': 'Cada punto es uno de los 43 ensayos aleatorios de nivel 1 sobre IA generativa que midieron aprendizaje con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.',
+    'evh.end': '{n} de {N} resultados encontraron un efecto mayor que cero. En promedio, {avg} DE: un estudiante en la mitad de su grupo pasaría al percentil {p}. Pero varía mucho de un estudio a otro: el diseño decide.',
+    'evh.p': 'Cada punto es un resultado de aprendizaje de los ensayos de IA generativa de la revisión sistemática viva: 36 resultados de 32 estudios, medidos con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.',
     'evh.axis': 'Efecto en el aprendizaje (DE del grupo de control)',
     'evh.link': 'Abrir la revisión sistemática viva',
     'tc.red.t': 'Quiénes somos y cómo trabajamos',
@@ -3549,7 +3567,7 @@ const I18N = {
     'nav.building': 'What we build',
     'nav.events': 'Conversations',
     'nav.newsletter': 'Newsletter',
-    'nav.research': 'Evidence',
+    'nav.research': 'Living review',
     'nav.initiatives': 'Initiatives',
     'nav.partners': 'Partners',
     'nav.join': 'Join',
@@ -3738,6 +3756,9 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'tm.lead': 'One evidence base, two ways to use it: read what the trials found, or ask your AI.',
+    'br.rv': 'Have a specific question for your context? Ask the EvidencIA Connector',
+    'br.cx': 'Want the big picture of what the trials found? See the living systematic review',
     'rv.embed': 'Explore the review: filter by technology, design, subject or level, and click a study to see how its effect was computed.',
     'rv.full': 'Open full screen',
     'cxb.k': 'The connector’s base',
@@ -3762,8 +3783,8 @@ const I18N = {
     'cat4.h': 'AI policies',
     'cat4.p': 'AI-in-education policies and guides, 157 of them from governments.',
     'cat.src': 'EvidencIA connector base, cut of 16 October 2026.',
-    'evh.end': '{n} of {N} trials found an effect above zero. On average, {avg} SD: a student in the middle of the group would move to the {p}th percentile. But it varies a lot from trial to trial: design decides.',
-    'evh.p': 'Each dot is one of the 43 level-1 randomized trials of generative AI that measured learning with a test taken without AI. Right of zero, AI improved learning; left of zero, it made it worse.',
+    'evh.end': '{n} of {N} results found an effect above zero. On average, {avg} SD: a student in the middle of the group would move to the {p}th percentile. But it varies a lot from study to study: design decides.',
+    'evh.p': 'Each dot is a learning result from the generative AI trials in the living systematic review: 36 results from 32 studies, measured with a test taken without AI. Right of zero, AI improved learning; left of zero, it made it worse.',
     'evh.axis': 'Effect on learning (SD of the control group)',
     'evh.link': 'Open the living systematic review',
     'tc.red.t': 'Who we are and how we work',
@@ -4000,7 +4021,7 @@ const I18N = {
     'nav.building': 'O que construímos',
     'nav.events': 'Conversas',
     'nav.newsletter': 'Newsletter',
-    'nav.research': 'Evidência',
+    'nav.research': 'Revisão viva',
     'nav.initiatives': 'Iniciativas',
     'nav.partners': 'Parceiros',
     'nav.join': 'Junte-se',
@@ -4189,6 +4210,9 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'tm.lead': 'Uma base de evidência, duas maneiras de usá-la: leia o que os ensaios encontraram ou pergunte à sua IA.',
+    'br.rv': 'Tem uma pergunta concreta, para o seu contexto? Pergunte ao Conector da EvidencIA',
+    'br.cx': 'Quer o panorama do que os ensaios encontraram? Veja a revisão sistemática viva',
     'rv.embed': 'Explore a revisão: filtre por tecnologia, desenho, matéria ou nível, e clique em um estudo para ver como seu efeito foi calculado.',
     'rv.full': 'Abrir em tela cheia',
     'cxb.k': 'A base do conector',
@@ -4213,8 +4237,8 @@ const I18N = {
     'cat4.h': 'Políticas de IA',
     'cat4.p': 'políticas e guias de IA na educação, 157 delas de governos.',
     'cat.src': 'Base do conector da EvidencIA, corte de 16 de outubro de 2026.',
-    'evh.end': '{n} de {N} ensaios encontraram um efeito acima de zero. Em média, {avg} DP: um estudante no meio do grupo passaria ao percentil {p}. Mas varia muito de um ensaio para outro: o desenho decide.',
-    'evh.p': 'Cada ponto é um dos 43 ensaios randomizados de nível 1 sobre IA generativa que mediram aprendizagem com uma prova sem IA. À direita do zero, a IA melhorou a aprendizagem; à esquerda, piorou.',
+    'evh.end': '{n} de {N} resultados encontraram um efeito acima de zero. Em média, {avg} DP: um estudante no meio do grupo passaria ao percentil {p}. Mas varia muito de um estudo para outro: o desenho decide.',
+    'evh.p': 'Cada ponto é um resultado de aprendizagem dos ensaios de IA generativa da revisão sistemática viva: 36 resultados de 32 estudos, medidos com uma prova sem IA. À direita do zero, a IA melhorou a aprendizagem; à esquerda, piorou.',
     'evh.axis': 'Efeito na aprendizagem (DP do grupo de controle)',
     'evh.link': 'Abrir a revisão sistemática viva',
     'tc.red.t': 'Quem somos e como trabalhamos',
@@ -4451,7 +4475,7 @@ const I18N = {
     'nav.building': 'Ce que nous construisons',
     'nav.events': 'Conversations',
     'nav.newsletter': 'Newsletter',
-    'nav.research': 'Données probantes',
+    'nav.research': 'Revue vivante',
     'nav.initiatives': 'Initiatives',
     'nav.partners': 'Partenaires',
     'nav.join': 'Rejoindre',
@@ -4640,6 +4664,9 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'tm.lead': 'Une base de données probantes, deux façons de l’utiliser : lire ce qu’ont trouvé les essais, ou interroger votre IA.',
+    'br.rv': 'Une question précise, pour votre contexte ? Posez-la au Connecteur EvidencIA',
+    'br.cx': 'Vous voulez la vue d’ensemble de ce qu’ont trouvé les essais ? Consultez la revue systématique vivante',
     'rv.embed': 'Explorez la revue : filtrez par technologie, conception, matière ou niveau, et cliquez sur une étude pour voir comment son effet a été calculé.',
     'rv.full': 'Ouvrir en plein écran',
     'cxb.k': 'La base du connecteur',
@@ -4664,8 +4691,8 @@ const I18N = {
     'cat4.h': 'Politiques d’IA',
     'cat4.p': 'politiques et guides sur l’IA en éducation, dont 157 de gouvernements.',
     'cat.src': 'Base du connecteur EvidencIA, arrêtée au 16 octobre 2026.',
-    'evh.end': '{n} essais sur {N} ont trouvé un effet supérieur à zéro. En moyenne, {avg} ET : un élève au milieu du groupe passerait au {p}e centile. Mais cela varie beaucoup d’un essai à l’autre : la conception décide.',
-    'evh.p': 'Chaque point est l’un des 43 essais randomisés de niveau 1 sur l’IA générative qui ont mesuré l’apprentissage avec un test sans IA. À droite de zéro, l’IA a amélioré l’apprentissage ; à gauche, elle l’a dégradé.',
+    'evh.end': '{n} résultats sur {N} ont trouvé un effet supérieur à zéro. En moyenne, {avg} ET : un élève au milieu du groupe passerait au {p}e centile. Mais cela varie beaucoup d’une étude à l’autre : la conception décide.',
+    'evh.p': 'Chaque point est un résultat d’apprentissage des essais d’IA générative de la revue systématique vivante : 36 résultats de 32 études, mesurés avec un test sans IA. À droite de zéro, l’IA a amélioré l’apprentissage ; à gauche, elle l’a dégradé.',
     'evh.axis': 'Effet sur l’apprentissage (ET du groupe témoin)',
     'evh.link': 'Ouvrir la revue systématique vivante',
     'tc.red.t': 'Qui nous sommes et comment nous travaillons',
@@ -4973,7 +5000,7 @@ const I18N = {
 
 
 // Evidencia: gráfico de bosque que se desplaza solo, con los ensayos de nivel 1 de la base.
-const FOREST = [{"c": "Akgun y Toker (2025)", "g": 1.26, "lo": 0.74, "hi": 1.77}, {"c": "Hou et al. (2026)", "g": 1.13, "lo": 0.6, "hi": 1.66}, {"c": "Kumar et al. (2026)", "g": 0.98, "lo": 0.79, "hi": 1.17}, {"c": "Ba et al. (2024)", "g": 0.74, "lo": 0.22, "hi": 1.26}, {"c": "Kestin et al. (2025)", "g": 0.63, "lo": 0.4, "hi": 0.85}, {"c": "Wen et al. (2026)", "g": 0.61, "lo": 0.25, "hi": 0.97}, {"c": "Huang et al. (2025)", "g": 0.6, "lo": 0.31, "hi": 0.9}, {"c": "Yang et al. (2025)", "g": 0.58, "lo": 0.28, "hi": 0.87}, {"c": "Kavadella et al. (2024)", "g": 0.53, "lo": 0.06, "hi": 1.0}, {"c": "Kumar et al. (2026)", "g": 0.52, "lo": null, "hi": null}, {"c": "Heldreth et al. (2026)", "g": 0.49, "lo": -0.01, "hi": 1.0}, {"c": "Gan et al. (2024)", "g": 0.4, "lo": 0.03, "hi": 0.78}, {"c": "Lira et al. (2026)", "g": 0.37, "lo": 0.27, "hi": 0.48}, {"c": "Pardos y Bhandari (2024)", "g": 0.37, "lo": 0.09, "hi": 0.66}, {"c": "Harrison et al. (2026)", "g": 0.33, "lo": 0.18, "hi": 0.48}, {"c": "Autor et al. (2026)", "g": 0.32, "lo": 0.03, "hi": 0.61}, {"c": "Northcutt et al. (2026)", "g": 0.32, "lo": 0.11, "hi": 0.54}, {"c": "LearnLM Team y Fab AI (2026)", "g": 0.3, "lo": 0.04, "hi": 0.56}, {"c": "Contractor y Reyes (2026)", "g": 0.28, "lo": 0.04, "hi": 0.52}, {"c": "De Simone et al. (2025)", "g": 0.24, "lo": 0.1, "hi": 0.37}, {"c": "Fischer et al. (2025)", "g": 0.23, "lo": 0.02, "hi": 0.43}, {"c": "Gallegos (2026)", "g": 0.22, "lo": 0.02, "hi": 0.41}, {"c": "Dai et al. (2025)", "g": 0.21, "lo": -0.09, "hi": 0.51}, {"c": "Barrera-Osorio y Muñoz-Morales (2026)", "g": 0.21, "lo": 0.01, "hi": 0.4}, {"c": "Wang et al. (2025)", "g": 0.1, "lo": 0.03, "hi": 0.17}, {"c": "Lehmann et al. (2025)", "g": 0.09, "lo": -0.24, "hi": 0.42}, {"c": "Oreopoulos et al. (2026)", "g": 0.07, "lo": -0.0, "hi": 0.15}, {"c": "Maier et al. (2026)", "g": 0.06, "lo": -0.17, "hi": 0.29}, {"c": "Oreopoulos y Low (2026)", "g": 0.05, "lo": 0.01, "hi": 0.1}, {"c": "Franco et al. (2026)", "g": 0.04, "lo": -0.16, "hi": 0.24}, {"c": "Bastani et al. (2025)", "g": -0.01, "lo": -0.11, "hi": 0.08}, {"c": "Singh et al. (2026)", "g": -0.02, "lo": -0.67, "hi": 0.64}, {"c": "Sungu et al. (2026)", "g": -0.02, "lo": -0.09, "hi": 0.05}, {"c": "Bassner et al. (2026)", "g": -0.07, "lo": -0.36, "hi": 0.21}, {"c": "Dickey, Mertzanidis y Psomas (2026)", "g": -0.08, "lo": -0.34, "hi": 0.18}, {"c": "Fan et al. (2025)", "g": -0.1, "lo": -0.62, "hi": 0.41}, {"c": "Liu et al. (2026)", "g": -0.19, "lo": -0.35, "hi": -0.03}, {"c": "Bastani et al. (2025)", "g": -0.2, "lo": -0.35, "hi": -0.04}, {"c": "Liu et al. (2026)", "g": -0.28, "lo": -0.59, "hi": 0.03}, {"c": "Kreijkes et al. (2026)", "g": -0.38, "lo": -0.51, "hi": -0.24}, {"c": "Barcaui (2025)", "g": -0.64, "lo": -1.07, "hi": -0.21}, {"c": "Shen y Tamkin (2026)", "g": -0.7, "lo": -1.24, "hi": -0.17}, {"c": "Bergh et al. (2026)", "g": -0.8, "lo": -1.34, "hi": -0.26}];
+const FOREST = [{"c": "Akgun y Toker (2025)", "g": 1.26}, {"c": "Kumar et al. (2026)", "g": 0.98}, {"c": "Kestin et al. (2025)", "g": 0.63}, {"c": "Wen et al. (2026)", "g": 0.61}, {"c": "Yang et al. (2025)", "g": 0.58}, {"c": "Chen et al. (2026)", "g": 0.54}, {"c": "Wong y Qiu (2026)", "g": 0.54}, {"c": "Heldreth et al. (2026)", "g": 0.49}, {"c": "Pardos y Bhandari (2024)", "g": 0.37}, {"c": "Harrison et al. (2026)", "g": 0.33}, {"c": "Autor et al. (2026)", "g": 0.32}, {"c": "Northcutt et al. (2026)", "g": 0.32}, {"c": "LearnLM Team y Fab AI (2026)", "g": 0.3}, {"c": "Northcutt et al. (2026)", "g": 0.29}, {"c": "LearnLM Team y Eedi (2025)", "g": 0.24}, {"c": "De Simone et al. (2025)", "g": 0.24}, {"c": "Gallegos (2026)", "g": 0.22}, {"c": "Barrera-Osorio y Muñoz-Morales (2026)", "g": 0.21}, {"c": "Chung et al. (2026)", "g": 0.15}, {"c": "LearnLM Team y Eedi (2025)", "g": 0.14}, {"c": "Wang et al. (2025)", "g": 0.1}, {"c": "Oreopoulos et al. (2026)", "g": 0.07}, {"c": "Gallegos (2026)", "g": 0.05}, {"c": "Oreopoulos y Low (2026)", "g": 0.05}, {"c": "Wong y Qiu (2026)", "g": 0.04}, {"c": "Bastani et al. (2025)", "g": -0.01}, {"c": "Singh et al. (2026)", "g": -0.02}, {"c": "Sungu et al. (2026)", "g": -0.02}, {"c": "Thomas et al. (2025)", "g": -0.08}, {"c": "Dickey, Mertzanidis y Psomas (2026)", "g": -0.08}, {"c": "Liu et al. (2026)", "g": -0.19}, {"c": "Bastani et al. (2025)", "g": -0.2}, {"c": "Liu et al. (2026)", "g": -0.28}, {"c": "Kreijkes et al. (2026)", "g": -0.38}, {"c": "Shen y Tamkin (2026)", "g": -0.7}, {"c": "Bergh et al. (2026)", "g": -0.8}];
 let SW_TIMER = null, SW_LANG = 'es';
 function renderForest(lang) {
   SW_LANG = lang || 'es';
@@ -4990,7 +5017,7 @@ function renderForest(lang) {
   const stacks = {};
   const pos = FOREST.map(r => { const b = Math.round(Math.max(MIN, Math.min(MAX, r.g)) / BIN); stacks[b] = (stacks[b] || 0) + 1; return { b, k: stacks[b] - 1 }; });
   stage.querySelectorAll('.sw-dot, .sw-avg').forEach(d => d.remove());
-  const POOLED = 0.19, PCT = 57;
+  const POOLED = 0.17, PCT = 57;
   const avg = document.createElement('div'); avg.className = 'sw-avg'; avg.style.left = pct(POOLED) + '%';
   avg.innerHTML = '<span>' + ((I18N[SW_LANG] && I18N[SW_LANG]['evh.avg']) || 'Promedio') + ' ' + f(POOLED) + '</span>'; stage.appendChild(avg);
   const dots = FOREST.map((r, i) => {
