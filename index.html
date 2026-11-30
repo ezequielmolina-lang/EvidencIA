@@ -2141,6 +2141,9 @@
   @media (max-width: 900px) { .cats { grid-template-columns: 1fr 1fr; } }
   /* Ancho (30-nov): usar los costados */
   .container { max-width: 1600px !important; padding: 0 clamp(22px, 3.5vw, 64px) !important; }
+
+  /* Tarjeta de la revisión sistemática viva (30-nov) */
+  .review-card { margin-bottom: clamp(28px, 3vw, 44px); }
 </style>
 </head>
 <body>
@@ -2602,6 +2605,17 @@
         <p class="evl-note" data-i18n="res.lvl.note">Un blog y un ensayo aleatorio pueden responder la misma pregunta, y solo uno debería mover una decisión.</p>
       </div>
 
+      <article class="publication-card review-card" id="revision-viva">
+        <div class="pub-kicker" data-i18n="rv.k">Nuevo · Revisión sistemática viva</div>
+        <h3 class="pub-title" data-i18n="rv.t">Todos los efectos sobre aprendizaje, comparables entre sí.</h3>
+        <p class="pub-hook" data-i18n="rv.hook">Cada estudio de la base que midió aprendizaje, con su efecto recalculado desde los números del paper con la regla de la revisión sistemática de la red. Se puede filtrar por tecnología, diseño, materia y nivel, y ver de dónde sale cada cifra: la página y la frase del paper.</p>
+        <ul class="pub-findings">
+          <li data-i18n="rv.f1"><strong>97 estudios</strong> de la base, cada uno con su nivel de evidencia.</li>
+          <li data-i18n="rv.f2"><strong>Viva:</strong> se actualiza a medida que entran estudios nuevos, y de aquí sale el próximo brief de EvidencIA.</li>
+          <li data-i18n="rv.f3"><strong>Se construye sobre</strong> la revisión sistemática de la red y el AI and Human Skill Atlas de Germán Reyes.</li>
+        </ul>
+        <div class="pub-cta-row"><a class="pub-cta pub-cta-primary" href="estudios/"><span data-i18n="evh.link">Abrir la revisión sistemática viva</span> <span aria-hidden="true">→</span></a></div>
+      </article>
       <div class="conn-grid">
       <article class="publication-card connector-card" id="conector">
         <div class="pub-kicker" data-i18n="res.mcp.kicker">Nuevo · Conector para asistentes de IA</div>
@@ -3260,6 +3274,12 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'rv.k': 'Nuevo · Revisión sistemática viva',
+    'rv.t': 'Todos los efectos sobre aprendizaje, comparables entre sí.',
+    'rv.hook': 'Cada estudio de la base que midió aprendizaje, con su efecto recalculado desde los números del paper con la regla de la revisión sistemática de la red. Se puede filtrar por tecnología, diseño, materia y nivel, y ver de dónde sale cada cifra: la página y la frase del paper.',
+    'rv.f1': '<strong>97 estudios</strong> de la base, cada uno con su nivel de evidencia.',
+    'rv.f2': '<strong>Viva:</strong> se actualiza a medida que entran estudios nuevos, y de aquí sale el próximo brief de EvidencIA.',
+    'rv.f3': '<strong>Se construye sobre</strong> la revisión sistemática de la red y el AI and Human Skill Atlas de Germán Reyes.',
     'cat.k': 'Qué hay en la base',
     'cat1.h': 'IA y aprendizaje',
     'cat1.p': 'estudios que miden un efecto de la IA; 71 son ensayos aleatorios verificados que midieron aprendizaje.',
@@ -3697,6 +3717,12 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'rv.k': 'New · Living systematic review',
+    'rv.t': 'Every learning effect, comparable across studies.',
+    'rv.hook': 'Every study in the base that measured learning, with its effect recomputed from the paper’s own numbers using the rule of the network’s systematic review. You can filter by technology, design, subject and level, and see where each figure comes from: the page and the sentence in the paper.',
+    'rv.f1': '<strong>97 studies</strong> from the base, each with its level of evidence.',
+    'rv.f2': '<strong>Living:</strong> it is updated as new studies come in, and the next EvidencIA brief comes from it.',
+    'rv.f3': '<strong>Built on</strong> the network’s systematic review and Germán Reyes’s AI and Human Skill Atlas.',
     'cat.k': 'What is in the base',
     'cat1.h': 'AI and learning',
     'cat1.p': 'studies that measure an effect of AI; 71 are verified randomized trials that measured learning.',
@@ -4134,6 +4160,12 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'rv.k': 'Novo · Revisão sistemática viva',
+    'rv.t': 'Todos os efeitos sobre aprendizagem, comparáveis entre si.',
+    'rv.hook': 'Cada estudo da base que mediu aprendizagem, com seu efeito recalculado a partir dos números do paper com a regra da revisão sistemática da rede. Dá para filtrar por tecnologia, desenho, matéria e nível, e ver de onde sai cada número: a página e a frase do paper.',
+    'rv.f1': '<strong>97 estudos</strong> da base, cada um com seu nível de evidência.',
+    'rv.f2': '<strong>Viva:</strong> é atualizada à medida que entram estudos novos, e daqui sai o próximo brief da EvidencIA.',
+    'rv.f3': '<strong>Construída sobre</strong> a revisão sistemática da rede e o AI and Human Skill Atlas de Germán Reyes.',
     'cat.k': 'O que há na base',
     'cat1.h': 'IA e aprendizagem',
     'cat1.p': 'estudos que medem um efeito da IA; 71 são ensaios randomizados verificados que mediram aprendizagem.',
@@ -4571,6 +4603,12 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'rv.k': 'Nouveau · Revue systématique vivante',
+    'rv.t': 'Tous les effets sur l’apprentissage, comparables entre eux.',
+    'rv.hook': 'Chaque étude de la base qui a mesuré l’apprentissage, avec son effet recalculé à partir des chiffres de l’article selon la règle de la revue systématique du réseau. On peut filtrer par technologie, conception, matière et niveau, et voir d’où vient chaque chiffre : la page et la phrase de l’article.',
+    'rv.f1': '<strong>97 études</strong> de la base, chacune avec son niveau de preuve.',
+    'rv.f2': '<strong>Vivante :</strong> elle est mise à jour à mesure que de nouvelles études arrivent, et la prochaine note d’EvidencIA en est tirée.',
+    'rv.f3': '<strong>Elle s’appuie sur</strong> la revue systématique du réseau et l’AI and Human Skill Atlas de Germán Reyes.',
     'cat.k': 'Ce que contient la base',
     'cat1.h': 'IA et apprentissage',
     'cat1.p': 'études qui mesurent un effet de l’IA ; 71 sont des essais randomisés vérifiés qui ont mesuré l’apprentissage.',
