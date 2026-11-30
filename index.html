@@ -2258,6 +2258,8 @@
   #problema .grp[data-i18n="know.g1"]::before { background: #E4572E; }
   #problema .grp[data-i18n="know.g3"]::before { background: linear-gradient(90deg, #1D4ED8 50%, #0E9F8E 50%); }
   #problema .grp[data-i18n="know.g0"]::before { background: var(--ink); }
+
+  .lg-unesco { height: 38px; } .lg-codeai { height: 26px; } .lg-isil { height: 28px; }
 </style>
 </head>
 <body>
@@ -2456,6 +2458,12 @@
           </div>
         </div>
         <div class="al-row">
+          <div class="al-label" data-i18n="part.g.intl">Organismos internacionales</div>
+          <div class="al-logos">
+            <img src="img/partners/unesco.png" alt="UNESCO" class="lg-unesco" width="752" height="160" loading="lazy">
+          </div>
+        </div>
+        <div class="al-row">
           <div class="al-label" data-i18n="part.g.labs">Laboratorios de IA y tecnología</div>
           <div class="al-logos">
             <img src="img/partners/anthropic.svg" alt="Anthropic" class="lg-an" width="1024" height="115" loading="lazy">
@@ -2464,10 +2472,11 @@
           </div>
         </div>
         <div class="al-row">
-          <div class="al-label" data-i18n="part.g.edtech">Empresas de EdTech</div>
+          <div class="al-label" data-i18n="part.g.edtech">EdTech</div>
           <div class="al-logos">
             <img src="img/partners/eedi.png" alt="Eedi" class="lg-eedi" loading="lazy">
             <img src="img/partners/udocz.png" alt="uDocz" class="lg-udocz" loading="lazy">
+            <img src="img/partners/codeai.svg" alt="CodeAI" class="lg-codeai" width="591" height="100" loading="lazy">
           </div>
         </div>
         <div class="al-row">
@@ -2478,6 +2487,7 @@
             <img src="img/partners/upc.png" alt="Universidad Peruana de Ciencias Aplicadas (UPC)" class="lg-upc" width="136" height="140" loading="lazy">
             <img src="img/partners/universidad-de-lima.png" alt="Universidad de Lima" class="lg-ulima" width="146" height="140" loading="lazy">
             <img src="img/partners/universidad-de-san-andres.svg" alt="Universidad de San Andrés" class="lg-udesa" width="265" height="60" loading="lazy">
+            <img src="img/partners/isil.png" alt="ISIL, Instituto San Ignacio de Loyola" class="lg-isil" width="428" height="160" loading="lazy">
             <img src="img/partners/metared-tic.png" alt="MetaRed TIC" class="lg-mr" width="543" height="117" loading="lazy">
           </div>
         </div>
@@ -3095,7 +3105,7 @@
           </svg>
           <span>Evidenc<b>IA</b></span>
         </div>
-        <p data-i18n="foot.about">Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima y la Universidad de San Andrés.</p>
+        <p data-i18n="foot.about">Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con la UNESCO, Anthropic, Google, Microsoft, Eedi, uDocz, CodeAI, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima, la Universidad de San Andrés e ISIL.</p>
       </div>
       <div>
         <h4 data-i18n="foot.explore">Explorar</h4>
@@ -3342,7 +3352,8 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
-    'part.g.edtech': 'Empresas de EdTech',
+    'part.g.intl': 'Organismos internacionales',
+    'part.g.edtech': 'EdTech',
     'know.g0': 'Promedio de todos los resultados',
     'know.r0': '36 resultados de 32 estudios',
     'know.v0': '+0,17',
@@ -3596,7 +3607,7 @@ const I18N = {
     'join.partner.message': 'Mensaje (opcional)',
     'join.partner.submit': 'Iniciar conversación',
 
-    'foot.about': 'Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima y la Universidad de San Andrés.',
+    'foot.about': 'Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con la UNESCO, Anthropic, Google, Microsoft, Eedi, uDocz, CodeAI, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima, la Universidad de San Andrés e ISIL.',
     'foot.explore': 'Explorar',
     'foot.l1': 'Lo que sabemos', 'foot.l2': 'Qué construimos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Socios',
     'foot.join': 'Súmate',
@@ -3809,7 +3820,8 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
-    'part.g.edtech': 'EdTech companies',
+    'part.g.intl': 'International organizations',
+    'part.g.edtech': 'EdTech',
     'know.g0': 'Average across all results',
     'know.r0': '36 results from 32 studies',
     'know.v0': '+0.17',
@@ -4063,7 +4075,7 @@ const I18N = {
     'join.partner.message': 'Message (optional)',
     'join.partner.submit': 'Start the conversation',
 
-    'foot.about': 'The Latin American network on AI and the science of learning. An alliance convened by the World Bank with Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima and Universidad de San Andrés.',
+    'foot.about': 'The Latin American network on AI and the science of learning. An alliance convened by the World Bank with UNESCO, Anthropic, Google, Microsoft, Eedi, uDocz, CodeAI, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima, Universidad de San Andrés and ISIL.',
     'foot.explore': 'Explore',
     'foot.l1': 'What we know', 'foot.l2': 'What we build', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partners',
     'foot.join': 'Join',
@@ -4276,7 +4288,8 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
-    'part.g.edtech': 'Empresas de EdTech',
+    'part.g.intl': 'Organismos internacionais',
+    'part.g.edtech': 'EdTech',
     'know.g0': 'Média de todos os resultados',
     'know.r0': '36 resultados de 32 estudos',
     'know.v0': '+0,17',
@@ -4530,7 +4543,7 @@ const I18N = {
     'join.partner.message': 'Mensagem (opcional)',
     'join.partner.submit': 'Iniciar a conversa',
 
-    'foot.about': 'Rede latino-americana de IA e ciência da aprendizagem. Uma aliança convocada pelo Banco Mundial com Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima e Universidad de San Andrés.',
+    'foot.about': 'Rede latino-americana de IA e ciência da aprendizagem. Uma aliança convocada pelo Banco Mundial com a UNESCO, Anthropic, Google, Microsoft, Eedi, uDocz, CodeAI, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima, Universidad de San Andrés e ISIL.',
     'foot.explore': 'Explorar',
     'foot.l1': 'O que sabemos', 'foot.l2': 'O que construímos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Parceiros',
     'foot.join': 'Junte-se',
@@ -4743,7 +4756,8 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
-    'part.g.edtech': 'Entreprises EdTech',
+    'part.g.intl': 'Organisations internationales',
+    'part.g.edtech': 'EdTech',
     'know.g0': 'Moyenne de tous les résultats',
     'know.r0': '36 résultats de 32 études',
     'know.v0': '+0,17',
@@ -4997,7 +5011,7 @@ const I18N = {
     'join.partner.message': 'Message (facultatif)',
     'join.partner.submit': 'Engager la conversation',
 
-    'foot.about': 'Réseau latino-américain sur l’IA et la science de l’apprentissage. Une alliance réunie par la Banque mondiale avec Anthropic, Google, Microsoft, Eedi, uDocz, MetaRed, IA.Edu Brasil, le Tec de Monterrey, l’UPC, l’Universidad de Lima et l’Universidad de San Andrés.',
+    'foot.about': 'Réseau latino-américain sur l’IA et la science de l’apprentissage. Une alliance réunie par la Banque mondiale avec l’UNESCO, Anthropic, Google, Microsoft, Eedi, uDocz, CodeAI, MetaRed, IA.Edu Brasil, le Tec de Monterrey, l’UPC, l’Universidad de Lima, l’Universidad de San Andrés et l’ISIL.',
     'foot.explore': 'Explorer',
     'foot.l1': 'Ce que nous savons', 'foot.l2': 'Ce que nous construisons', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partenaires',
     'foot.join': 'Rejoignez-nous',
