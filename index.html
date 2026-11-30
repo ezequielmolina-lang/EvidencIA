@@ -2260,6 +2260,28 @@
   #problema .grp[data-i18n="know.g0"]::before { background: var(--ink); }
 
   .lg-unesco { height: 38px; } .lg-codeai { height: 26px; } .lg-isil { height: 28px; }
+
+  /* Teléfono (30-nov): idiomas visibles arriba a la derecha, pestañas con borde que avisa que se deslizan,
+     tarjetas apiladas, sin alturas fijas, títulos visibles en las cajas oscuras, toques de al menos 40 px. */
+  .partners-invite h3, .form-card.dark h3, .form-card.dark h2 { color: #FFF !important; }
+  @media (max-width: 900px) {
+    .nav { position: relative; padding-top: 12px !important; }
+    .nav-links .lang { position: absolute; top: 7px; right: var(--pad-x, 22px); height: 32px; align-items: center; }
+    .nav::after { content: ""; position: absolute; right: var(--pad-x, 22px); bottom: 0; width: 44px; height: 46px; pointer-events: none;
+      background: linear-gradient(to right, rgba(255,255,255,0), rgba(255,255,255,.96)); }
+    .nav-links .tab { padding: 10px 0 !important; }
+    .nav-links .nav-cta { padding: 8px 16px !important; margin-right: 44px; }
+    .lang button { min-width: 34px; min-height: 36px; }
+  }
+  @media (max-width: 700px) {
+    .tabmap.duo, .tabmap.trio { display: grid !important; grid-template-columns: 1fr !important; overflow: visible !important;
+      margin-left: 0 !important; margin-right: 0 !important; padding: 0 !important; gap: 32px !important; }
+    .tabmap.duo a, .tabmap.trio a { flex: none !important; }
+    .tabmap.trio .pic { aspect-ratio: 16 / 9 !important; }
+    .product { min-height: 0 !important; }
+    .product .p-tag { margin-top: 18px; }
+    footer.site a { display: inline-block; padding: 6px 0; }
+  }
 </style>
 </head>
 <body>
