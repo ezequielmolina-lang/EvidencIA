@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>EvidencIA — Red Latinoamericana de IA y Aprendizaje</title>
+<title>EvidencIA · Red Latinoamericana de IA y Aprendizaje</title>
 <meta name="description" content="Red latinoamericana de IA y ciencia del aprendizaje. Newsletter semanal, seminarios mensuales y comunidad de práctica para universidades, ministerios e investigadores." />
 <meta property="og:title" content="EvidencIA" />
 <meta property="og:description" content="La red latinoamericana de IA y ciencia del aprendizaje." />
@@ -16,27 +16,29 @@
 <link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="apple-mobile-web-app-title" content="EvidencIA">
-<meta name="theme-color" content="#FAF7F0">
+<meta name="theme-color" content="#111114">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..900;1,8..60,300..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <style>
   :root {
-    --bg: #FAF7F0;
-    --bg-soft: #F2EDE2;
-    --ink: #0F0E0C;
-    --ink-soft: #3A352E;
-    --ink-mute: #6B6359;
-    --rule: #DDD4C0;
-    --gold: #B8842B;
-    --gold-deep: #8E6420;
-    --works: #2D5F3E;
-    --works-bg: #E7EFE5;
-    --fails: #B14629;
-    --fails-bg: #F3E3DC;
+    --bg: #FFFFFF;
+    --bg-soft: #F4F4F6;
+    --ink: #111114;
+    --ink-soft: #383842;
+    --ink-mute: #6A6A76;
+    --rule: #E4E4EA;
+    --gold: #A87613;
+    --gold-deep: #8A600F;
+    --works: #1E7A45;
+    --works-bg: #EEF6F1;
+    --fails: #B8372A;
+    --fails-bg: #FBEFED;
     --cobalt: #1E3A8A;
-    --red: #B14629;
+    --red: #B8372A;
+    --display: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
@@ -49,7 +51,7 @@
     text-rendering: optimizeLegibility;
     font-size: 17px;
   }
-  .serif { font-family: 'Source Serif 4', Georgia, serif; }
+  .serif { font-family: var(--display); }
   .container { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
   .wide { max-width: 1280px; }
   .narrow { max-width: 820px; }
@@ -57,7 +59,7 @@
   /* Header */
   header.site {
     position: sticky; top: 0; z-index: 50;
-    background: rgba(250, 247, 240, 0.86);
+    background: rgba(255, 255, 255, 0.9);
     backdrop-filter: saturate(180%) blur(14px);
     -webkit-backdrop-filter: saturate(180%) blur(14px);
     border-bottom: 1px solid var(--rule);
@@ -68,7 +70,7 @@
     gap: 24px;
   }
   .brand {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 600; font-size: 30px;
     letter-spacing: -0.015em;
     text-decoration: none; color: var(--ink);
@@ -97,13 +99,13 @@
   .nav-links a:hover { color: var(--ink); }
   .lang {
     display: flex; gap: 2px; align-items: center;
-    border: 1px solid var(--rule); border-radius: 999px;
+    border: 1px solid var(--rule); border-radius: 3px;
     padding: 4px; background: var(--bg);
   }
   .lang button {
     background: transparent; border: 0; cursor: pointer;
     font-family: inherit; font-size: 12px; font-weight: 600;
-    color: var(--ink-mute); padding: 5px 10px; border-radius: 999px;
+    color: var(--ink-mute); padding: 5px 10px; border-radius: 3px;
     letter-spacing: 0.04em;
     transition: all 0.18s;
   }
@@ -123,7 +125,7 @@
     content: ""; width: 26px; height: 1px; background: var(--gold);
   }
   .hero h1 {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: clamp(34px, 4.4vw, 56px);
     line-height: 1.06;
@@ -145,7 +147,7 @@
   .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn {
     display: inline-flex; align-items: center; gap: 8px;
-    padding: 14px 22px; border-radius: 999px;
+    padding: 14px 22px; border-radius: 3px;
     font-family: inherit; font-size: 15px; font-weight: 600;
     text-decoration: none; cursor: pointer;
     border: 1px solid transparent;
@@ -169,7 +171,7 @@
     padding-top: 26px; border-top: 1px solid var(--rule);
   }
   .stat .num {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-size: 36px; font-weight: 500;
     letter-spacing: -0.02em; line-height: 1;
     color: var(--ink);
@@ -189,7 +191,7 @@
     margin-bottom: 18px;
   }
   .section-title {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: clamp(34px, 4.8vw, 60px);
     line-height: 1.05;
@@ -209,7 +211,7 @@
     display: grid; grid-template-columns: 1fr 1fr; gap: 32px;
   }
   .split-card {
-    border-radius: 18px;
+    border-radius: 6px;
     padding: 36px;
     position: relative;
   }
@@ -229,7 +231,7 @@
   .split-card.works .tag::before { background: var(--works); }
   .split-card.fails .tag::before { background: var(--fails); }
   .split-card h3 {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500; font-size: 26px;
     letter-spacing: -0.015em;
     line-height: 1.18;
@@ -247,7 +249,7 @@
   }
   .claim-list li:first-child { border-top: 0; padding-top: 4px; }
   .cl-num {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: 28px;
     letter-spacing: -0.02em;
@@ -270,7 +272,7 @@
   .initiative {
     background: var(--bg);
     border: 1px solid var(--rule);
-    border-radius: 18px;
+    border-radius: 6px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -314,7 +316,7 @@
     color: var(--gold-deep);
   }
   .init-name {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: 22px;
     line-height: 1.2;
@@ -363,7 +365,7 @@
   .ev-block[data-cat="works"] .ev-block-eyebrow { color: var(--works); }
   .ev-block[data-cat="fails"] .ev-block-eyebrow { color: var(--fails); }
   .ev-block-title {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: clamp(26px, 3vw, 34px);
     line-height: 1.15;
@@ -396,7 +398,7 @@
     gap: 8px;
     padding: 10px 16px;
     border: 1px solid var(--rule);
-    border-radius: 999px;
+    border-radius: 3px;
     background: var(--bg);
     font-family: 'Inter', system-ui, sans-serif;
     font-size: 12px;
@@ -443,7 +445,7 @@
     min-width: 0;
   }
   .ev-paper-title {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: 17px;
     line-height: 1.3;
@@ -497,7 +499,7 @@
     padding: 9px 16px;
     background: transparent;
     border: 1px solid var(--rule);
-    border-radius: 999px;
+    border-radius: 3px;
     font-family: 'Inter', system-ui, sans-serif;
     font-size: 12px;
     font-weight: 600;
@@ -517,7 +519,7 @@
     color: var(--ink-mute);
     padding: 2px 6px;
     background: var(--bg-soft);
-    border-radius: 999px;
+    border-radius: 3px;
   }
   .paper-chip.active {
     background: var(--ink);
@@ -546,7 +548,7 @@
     display: inline-flex;
     align-items: center;
     padding: 3px 9px;
-    border-radius: 999px;
+    border-radius: 3px;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -565,7 +567,7 @@
   .paper {
     background: var(--bg);
     border: 1px solid var(--rule);
-    border-radius: 14px;
+    border-radius: 6px;
     padding: 28px 28px 24px;
     display: flex;
     flex-direction: column;
@@ -587,7 +589,7 @@
   }
   .paper-meta .paper-source { color: var(--ink-mute); font-weight: 500; }
   .paper-title {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: 20px;
     line-height: 1.22;
@@ -612,7 +614,7 @@
     gap: 5px;
     padding: 6px 12px;
     border: 1px solid var(--rule);
-    border-radius: 999px;
+    border-radius: 3px;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -634,7 +636,7 @@
     margin-top: 32px;
     padding: 24px 28px;
     background: var(--bg-soft);
-    border-radius: 14px;
+    border-radius: 6px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -654,7 +656,7 @@
     padding: 10px 18px;
     background: var(--ink);
     color: var(--bg);
-    border-radius: 999px;
+    border-radius: 3px;
     font-size: 13px;
     font-weight: 600;
     text-decoration: none;
@@ -708,7 +710,7 @@
     min-width: 96px;
   }
   .companion-num {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-size: 44px;
     font-weight: 600;
     line-height: 1;
@@ -725,7 +727,7 @@
   }
   .companion-meta { flex: 1; }
   .companion-title {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 600;
     font-size: 18px;
     color: var(--ink);
@@ -784,7 +786,7 @@
     border-top: 1px solid var(--rule);
   }
   .editions-title {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: clamp(24px, 2.6vw, 30px);
     line-height: 1.2;
@@ -804,7 +806,7 @@
     flex-direction: column;
     background: var(--bg);
     border: 1px solid var(--rule);
-    border-radius: 14px;
+    border-radius: 6px;
     text-decoration: none;
     color: var(--ink);
     overflow: hidden;
@@ -838,7 +840,7 @@
     max-width: calc(100% - 36px);
   }
   .edition-badge .badge-num {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: 36px;
     line-height: 1;
@@ -847,7 +849,7 @@
   }
   .edition-badge .badge-num.pos { color: #7BAE86; }
   .edition-badge .badge-lbl {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-style: italic;
     font-size: 12px;
     line-height: 1.35;
@@ -887,7 +889,7 @@
   }
   .edition-meta .edition-dot { color: var(--ink-mute); }
   .edition-title {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: 21px;
     line-height: 1.22;
@@ -918,11 +920,11 @@
     padding: 56px 48px;
     background: var(--bg);
     border: 1px dashed var(--rule);
-    border-radius: 18px;
+    border-radius: 6px;
     text-align: center;
   }
   .placeholder-card .ph-eyebrow {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 600;
     font-size: 12px;
     text-transform: uppercase;
@@ -931,7 +933,7 @@
     margin-bottom: 16px;
   }
   .placeholder-card h3 {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: clamp(22px, 2.6vw, 28px);
     letter-spacing: -0.015em;
@@ -948,7 +950,7 @@
   }
   .placeholder-card .ph-cta {
     display: inline-flex; align-items: center; gap: 8px;
-    padding: 12px 22px; border-radius: 999px;
+    padding: 12px 22px; border-radius: 3px;
     background: var(--ink); color: var(--bg);
     font-size: 14px; font-weight: 600;
     text-decoration: none;
@@ -976,7 +978,7 @@
   .study-proposal-form .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .study-proposal-form .submit-btn {
     justify-self: start;
-    padding: 12px 24px; border: 0; border-radius: 999px;
+    padding: 12px 24px; border: 0; border-radius: 3px;
     background: var(--ink); color: var(--bg);
     font-family: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.02em;
     cursor: pointer;
@@ -988,7 +990,7 @@
   }
   .split-pull {
     margin-top: 56px; max-width: 56ch;
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-size: 26px; line-height: 1.3;
     letter-spacing: -0.01em;
     color: var(--ink);
@@ -1002,7 +1004,7 @@
   }
   .product {
     background: var(--bg-soft);
-    border-radius: 18px; overflow: hidden;
+    border-radius: 6px; overflow: hidden;
     display: flex; flex-direction: column;
     min-height: 360px;
     transition: transform 0.2s, box-shadow 0.2s;
@@ -1010,7 +1012,7 @@
   .product:hover { transform: translateY(-3px); box-shadow: 0 12px 40px -16px rgba(15,14,12,0.15); }
   .product .p-img {
     aspect-ratio: 16 / 9;
-    background: #FAF7F0;
+    background: #FFFFFF;
     border-bottom: 1px solid var(--rule);
     display: block; overflow: hidden;
   }
@@ -1022,14 +1024,14 @@
     display: flex; flex-direction: column; flex: 1;
   }
   .product .p-num {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-size: 14px; font-weight: 600;
     color: var(--gold-deep);
     letter-spacing: 0.04em;
     margin-bottom: 24px;
   }
   .product h3 {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: 26px;
     letter-spacing: -0.015em;
@@ -1059,19 +1061,19 @@
   }
   .smackdown {
     background: var(--ink); color: var(--bg);
-    padding: 28px 24px; border-radius: 14px;
+    padding: 28px 24px; border-radius: 6px;
     min-height: 180px;
     display: flex; flex-direction: column; justify-content: space-between;
     transition: transform 0.2s, background 0.2s;
   }
   .smackdown:hover { transform: translateY(-3px); background: #1a1814; }
   .smackdown .s-num {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-size: 12px; font-weight: 600;
     color: var(--gold); letter-spacing: 0.08em;
   }
   .smackdown .s-q {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: 22px;
     line-height: 1.2;
@@ -1088,7 +1090,7 @@
     align-items: start; margin-top: 48px;
   }
   .nl-intro h3 {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500; font-size: 28px;
     line-height: 1.2; letter-spacing: -0.015em;
     margin-bottom: 18px;
@@ -1112,7 +1114,7 @@
   .nl-card {
     background: #fff;
     border: 1px solid var(--rule);
-    border-radius: 14px;
+    border-radius: 6px;
     padding: 36px 36px 30px;
     box-shadow: 0 24px 60px -32px rgba(15,14,12,0.18);
     font-size: 14px;
@@ -1123,7 +1125,7 @@
     display: flex; justify-content: space-between; align-items: baseline;
   }
   .nl-card-head .nl-brand {
-    font-family: 'Source Serif 4', Georgia, serif; font-weight: 600;
+    font-family: var(--display); font-weight: 600;
     font-size: 18px;
   }
   .nl-card-head .nl-brand b { color: var(--gold); font-weight: 800; }
@@ -1139,7 +1141,7 @@
     margin-bottom: 8px;
   }
   .nl-section h4 {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500; font-size: 19px;
     letter-spacing: -0.01em;
     margin-bottom: 10px; line-height: 1.25;
@@ -1157,7 +1159,7 @@
     padding: 16px 18px;
     background: var(--bg);
     border-left: 2px solid var(--gold);
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-style: italic;
     font-size: 16px; line-height: 1.4;
   }
@@ -1179,7 +1181,7 @@
   }
   .al-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 22px 40px; }
   .al-logos img { display: block; width: auto; max-width: 100%; }
-  .al-text { margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; line-height: 1.5; max-width: 640px; }
+  .al-text { margin: 0; font-family: var(--display); font-size: 18px; line-height: 1.5; max-width: 640px; }
   .lg-wbg { height: 40px; }
   .wbg-en { display: none !important; }
   html[lang="en"] .wbg-es, html[lang="fr"] .wbg-es { display: none !important; }
@@ -1197,12 +1199,12 @@
     padding: 36px;
     background: var(--ink);
     color: var(--bg);
-    border-radius: 18px;
+    border-radius: 6px;
     display: grid; grid-template-columns: 2fr 1fr;
     gap: 32px; align-items: center;
   }
   .partners-invite h3 {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500; font-size: 28px;
     letter-spacing: -0.01em; line-height: 1.2;
     margin-bottom: 12px;
@@ -1227,12 +1229,12 @@
   .form-card {
     background: var(--bg);
     border: 1px solid var(--rule);
-    border-radius: 18px;
+    border-radius: 6px;
     padding: 36px;
   }
   .form-card.dark { background: var(--ink); color: var(--bg); border-color: var(--ink); }
   .form-card h3 {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500; font-size: 26px;
     letter-spacing: -0.015em;
     margin-bottom: 8px;
@@ -1311,7 +1313,7 @@
   }
   .epigraph blockquote {
     max-width: 22ch;
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 400;
     font-style: italic;
     font-size: clamp(32px, 4.4vw, 52px);
@@ -1345,7 +1347,7 @@
   }
   .essay .section-eyebrow { margin-bottom: 18px; }
   .essay-pullquote {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-weight: 500;
     font-size: clamp(24px, 3vw, 32px);
     line-height: 1.3;
@@ -1388,7 +1390,7 @@
   .footer-grid ul { list-style: none; }
   .footer-grid a { color: var(--ink-soft); text-decoration: none; }
   .footer-grid a:hover { color: var(--ink); }
-  .footer-brand { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 22px; margin-bottom: 10px; display: inline-flex; align-items: center; gap: 10px; }
+  .footer-brand { font-family: var(--display); font-weight: 600; font-size: 22px; margin-bottom: 10px; display: inline-flex; align-items: center; gap: 10px; }
   .footer-brand b { color: var(--gold); font-weight: 800; }
   .footer-brand svg { display: block; width: 42px; height: 20px; flex-shrink: 0; }
   .footer-bottom {
@@ -1482,7 +1484,7 @@
     margin-bottom: 12px;
   }
   .conv-event-title {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-size: clamp(22px, 2.8vw, 30px);
     line-height: 1.2;
     color: var(--ink);
@@ -1584,7 +1586,7 @@
     margin-bottom: 14px;
   }
   .pub-title {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-size: clamp(24px, 3.2vw, 34px);
     line-height: 1.15;
     color: var(--ink);
@@ -1600,7 +1602,7 @@
     font-style: italic;
   }
   .pub-hook {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: var(--display);
     font-size: 18px;
     line-height: 1.55;
     color: var(--ink-soft);
@@ -1679,6 +1681,121 @@
   .evidence-levels li { padding: 8px 0; line-height: 1.55; border-top: 1px solid var(--line, #e5e0d5); }
   .evidence-levels .evl-note { font-style: italic; margin: 0; }
   .evals-card { margin-top: 24px; }
+
+  /* ===== Rediseño 30-nov-2026: sobrio, blanco y casi negro, un acento ===== */
+  body { font-family: 'Inter', system-ui, sans-serif; color: var(--ink); }
+  h1, h2, .section-title, .hero h1, .brand { font-family: var(--display); }
+  .hero h1, .section-title { font-weight: 700; letter-spacing: -0.035em; }
+  .section-title { font-size: clamp(32px, 4.2vw, 54px); line-height: 1.04; max-width: 24ch; }
+  .section-title em, .split-pull em { font-style: normal; color: inherit; }
+  .section-eyebrow, .hero .eyebrow, .pub-kicker, .ph-eyebrow, .conv-event-kicker, .conv-event-meta-lbl, .p-tag, .init-tag {
+    font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--ink-mute);
+  }
+  .hero .eyebrow::before, .p-tag::before { display: none; }
+  .section-lede { color: var(--ink-soft); font-size: 18px; }
+  section { padding: 96px 0; border-top: 1px solid var(--rule); }
+  .btn { border-radius: 3px; font-weight: 600; letter-spacing: 0.01em; }
+  .btn-primary:hover, .btn-secondary:hover { transform: none; }
+  .brand-word b, .brand b { color: var(--gold); }
+  header.site { border-bottom-color: var(--rule); }
+  .initiative:hover, .product:hover, .nl-card:hover { transform: none; box-shadow: none; }
+
+  .know .section-title { font-size: clamp(30px, 3.4vw, 46px); }
+  .product .p-img { display: none; }
+  .product { background: #FFF; border: 1px solid var(--rule); }
+  .p-num { font-family: var(--mono); color: var(--gold); }
+  /* Hero oscuro */
+  .hero-dark { background: var(--ink); color: #F4F4F7; padding: 72px 0 64px; }
+  .hero-dark .eyebrow { color: #F1C34A; }
+  .hero-dark h1 { color: #F4F4F7; font-size: clamp(38px, 5.6vw, 78px); line-height: 1.0; max-width: 18ch; margin: 18px 0 24px; }
+  .hero-dark h1 b { color: #F1C34A; font-weight: 700; }
+  .hero-dark .lede { color: rgba(244,244,247,0.78); font-size: clamp(17px, 1.5vw, 20px); max-width: 62ch; }
+  .hero-dark .btn-primary { background: #F4F4F7; color: var(--ink); }
+  .hero-dark .btn-primary:hover { background: #F1C34A; color: var(--ink); }
+  .hero-dark .btn-secondary { color: #F4F4F7; border-color: rgba(244,244,247,0.5); }
+  .hero-dark .btn-secondary:hover { background: #F4F4F7; color: var(--ink); }
+  .hero-dark .hero-meta { border-top-color: rgba(244,244,247,0.16); }
+  .hero-dark .stat .num { color: #F4F4F7; font-family: var(--display); font-weight: 700; }
+  .hero-dark .stat .lbl { color: rgba(244,244,247,0.6); }
+  .map { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 48px; }
+  .map a { display: flex; flex-direction: column; background: #1C1C22; border: 1px solid #2C2C35; border-radius: 4px; overflow: hidden; text-decoration: none; color: #F4F4F7; transition: border-color .2s; }
+  .map a:hover { border-color: #F1C34A; }
+  .map .pic { aspect-ratio: 4 / 5; background: #26262E center top / cover no-repeat; display: block; }
+  .map .txt { padding: 12px 14px 14px; }
+  .map .who { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #F1C34A; }
+  .map .name { font-weight: 600; font-size: 16px; line-height: 1.25; margin-top: 4px; }
+
+  /* Epígrafe claro */
+  .epigraph { background: var(--bg-soft); color: var(--ink); padding: 88px 0; }
+  .epigraph blockquote { font-family: var(--display); font-style: normal; font-weight: 700; letter-spacing: -0.03em; max-width: 20ch; }
+  .epigraph blockquote::before { content: none; }
+  .epigraph .author { color: var(--ink-mute); font-family: var(--mono); font-size: 12px; letter-spacing: .14em; }
+  .epigraph .gloss { color: var(--ink-soft); }
+  .essay-pullquote { font-family: var(--display); font-weight: 600; letter-spacing: -0.02em; border-left-color: var(--gold); }
+
+  /* Lo que sabemos */
+  .know-intro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 56px; align-items: center; }
+  .know-text p { color: var(--ink-soft); font-size: 17px; line-height: 1.65; margin-bottom: 14px; max-width: 62ch; }
+  .chart { background: #FFF; border: 1px solid var(--rule); border-radius: 4px; padding: 24px 26px; }
+  .chart-h, .side-h { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-mute); margin-bottom: 8px; }
+  .grp { font-weight: 600; font-size: 15px; margin: 16px 0 6px; }
+  .row { display: grid; grid-template-columns: 200px 1fr 60px; align-items: center; gap: 10px; margin: 6px 0; font-size: 14.5px; }
+  .row .lab { color: var(--ink-mute); }
+  .bar { position: relative; height: 18px; background: linear-gradient(to right, transparent calc(33.3% - 1px), var(--ink) calc(33.3% - 1px), var(--ink) 33.3%, transparent 33.3%); }
+  .bar i { position: absolute; top: 3px; height: 12px; border-radius: 1px; }
+  .bar i.pos { left: 33.3%; width: calc(var(--v) / 0.6 * 100%); background: var(--works); }
+  .bar i.neg { right: 66.7%; width: calc(var(--v) * -1 / 0.6 * 100%); background: var(--fails); }
+  .row .val { font-family: var(--mono); font-size: 14px; text-align: right; }
+  .chart-note, .know-note { color: var(--ink-mute); font-size: 14px; line-height: 1.55; margin-top: 14px; }
+  .design { display: grid; grid-template-columns: 2fr 3fr; gap: 16px; margin-top: 48px; }
+  .side { border-radius: 4px; padding: 20px; border: 1px solid var(--rule); }
+  .side.bad { background: var(--fails-bg); }
+  .side.good { background: var(--works-bg); }
+  .cards { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 12px; margin-top: 6px; }
+  .r { background: #FFF; border: 1px solid var(--rule); border-radius: 3px; padding: 16px; }
+  .r b { display: block; font-family: var(--display); font-weight: 700; font-size: clamp(28px, 2.8vw, 40px); letter-spacing: -0.02em; line-height: 1; }
+  .r span { display: block; font-size: 15px; margin-top: 8px; }
+  .r em { display: block; font-style: normal; font-size: 13.5px; color: var(--ink-mute); margin-top: 8px; line-height: 1.4; }
+  .r.neg b { color: var(--fails); } .r.pos b { color: var(--works); } .r.zero b { color: var(--ink-mute); }
+  .know-res { margin-top: 28px; border-top: 1px solid var(--rule); padding-top: 18px; }
+  .know-res ul { list-style: none; padding: 0; margin: 8px 0 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+  .know-res a { color: var(--ink); font-weight: 600; font-size: 15px; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+  .know-res small { display: block; color: var(--ink-mute); font-size: 13.5px; margin-top: 4px; }
+
+  /* Iniciativas: la imagen queda fija mientras se lee */
+  .init-stage { display: none; }
+  @media (min-width: 1000px) {
+    .init-scroll { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; margin-top: 40px; }
+    .init-stage { display: block; position: sticky; top: 104px; height: min(640px, calc(100vh - 150px)); background: var(--bg-soft); border-radius: 4px; overflow: hidden; }
+    .init-stage > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 36px; opacity: 0; transition: opacity .5s ease; }
+    .init-stage > .cover-fit { object-fit: cover; padding: 0; }
+    .init-stage > .on { opacity: 1; }
+    .init-scroll .initiatives { display: block; margin-top: 0; }
+    .init-scroll .initiative { border: 0; border-top: 1px solid var(--rule); border-radius: 0; background: transparent; min-height: 52vh; display: flex; align-items: center; }
+    .init-scroll .initiative:last-child { border-bottom: 1px solid var(--rule); }
+    .init-scroll .init-media { display: none; }
+    .init-scroll .init-body { padding: 48px 0; }
+    .init-scroll .init-name { font-family: var(--display); font-weight: 700; font-size: 34px; letter-spacing: -0.03em; }
+    .init-scroll .init-desc { font-size: 17px; line-height: 1.65; color: var(--ink-soft); }
+  }
+  @media (prefers-reduced-motion: reduce) { .init-stage > * { transition: none; } }
+
+  @media (max-width: 1100px) { .map { grid-template-columns: repeat(3, 1fr); } .know-res ul { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 860px) {
+    .know-intro, .design { grid-template-columns: 1fr; gap: 28px; }
+    .cards { grid-auto-flow: row; }
+    .row { grid-template-columns: 120px 1fr 52px; font-size: 13.5px; }
+    .know-res ul { grid-template-columns: 1fr; }
+    section { padding: 64px 0; }
+  }
+  @media (max-width: 560px) {
+    .hero-dark { padding: 44px 0 40px; }
+    .map { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin: 32px -28px 0; padding: 0 28px 6px; scrollbar-width: none; }
+    .map::-webkit-scrollbar { display: none; }
+    .map a { flex: 0 0 62%; scroll-snap-align: start; }
+    .chart { padding: 16px; }
+  }
 </style>
 </head>
 <body>
@@ -1694,7 +1811,7 @@
       <span class="brand-word">Evidenc<b>IA</b></span>
     </a>
     <nav class="nav-links">
-      <a href="#problema" data-i18n="nav.problem">El problema</a>
+      <a href="#problema" data-i18n="nav.problem">Lo que sabemos</a>
       <a href="#construyendo" data-i18n="nav.building">Qué construimos</a>
       <a href="#conversaciones" data-i18n="nav.events">Conversaciones</a>
       <a href="#newsletter-preview" data-i18n="nav.newsletter">Newsletter</a>
@@ -1715,14 +1832,14 @@
 <main id="top">
 
   <!-- HERO -->
-  <section class="hero" style="border-top: 0;">
-    <div class="container narrow">
+  <section class="hero hero-dark" style="border-top: 0;">
+    <div class="container">
       <div class="eyebrow" data-i18n="hero.eyebrow">Red Latinoamericana de IA y Aprendizaje</div>
       <h1>
-        <span data-i18n="hero.h1a">El conocimiento existe.</span><br/>
-        <em data-i18n="hero.h1b">El espacio donde se encuentra, todavía no.</em>
+        <span data-i18n="hero.h1a">Qué IA ayuda a aprender,</span><br/>
+        <b data-i18n="hero.h1b">y bajo qué condiciones.</b>
       </h1>
-      <p class="lede" data-i18n="hero.lede">EvidencIA es la red que conecta a investigadores, ministerios, universidades y empresas de edtech alrededor de la pregunta que más importa: ¿qué realmente ayuda a aprender, y qué solo hace que las cosas parezcan más fáciles?</p>
+      <p class="lede" data-i18n="hero.lede">EvidencIA es la red latinoamericana que reúne a investigadores, gobiernos, universidades, empresas de tecnología y escuelas para responder esa pregunta con evidencia.</p>
       <div class="cta-row">
         <a class="btn btn-primary btn-arrow" href="#newsletter" data-i18n="hero.cta1">Suscríbete al newsletter</a>
         <a class="btn btn-secondary" href="#sumarte" data-i18n="hero.cta2">Súmate como socio</a>
@@ -1742,6 +1859,14 @@
           <div class="lbl" data-i18n="hero.stat4">idiomas: ES · EN · PT · FR</div>
         </div>
       </div>
+
+      <nav class="map" aria-label="Iniciativas">
+        <a href="iniciativas/el-director-libre.html"><div class="pic" style="background-image:url(mk/img/cover-director-libre.jpg);background-position:center 20%"></div><div class="txt"><div class="who" data-i18n="map.dl">Directores escolares</div><div class="name">El Director LIBRE</div></div></a>
+        <a href="iniciativas/la-ia-en-el-aula.html"><div class="pic" style="background-image:url(mk/img/cover-ia-en-el-aula.jpg)"></div><div class="txt"><div class="who" data-i18n="map.aula">Docentes</div><div class="name">La IA en el Aula · Teach + IA</div></div></a>
+        <a href="iniciativas/eligiendo-mi-camino.html"><video class="pic" autoplay muted loop playsinline preload="metadata" poster="img/gallito-v2.png" style="width:100%;object-fit:cover;background:#e9e2d2"><source src="img/gallito-v2.mp4" type="video/mp4"></video><div class="txt"><div class="who" data-i18n="map.emc">Estudiantes</div><div class="name">Eligiendo Mi Camino</div></div></a>
+        <a href="iniciativas/el-salvador.html"><div class="pic" style="background-image:url(mk/img/cover-el-salvador.jpg)"></div><div class="txt"><div class="who" data-i18n="map.sv">Sistemas educativos</div><div class="name">El Salvador</div></div></a>
+        <a href="#evidencia"><div class="pic" style="background-image:url(mk/img/cover-papers.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="map.ev">La evidencia</div><div class="name" data-i18n="map.ev.name">Base de evidencia</div></div></a>
+      </nav>
     </div>
   </section>
 
@@ -1758,7 +1883,7 @@
     </div>
   </section>
 
-  <!-- WHY EVIDENCIA — mission essay -->
+  <!-- WHY EVIDENCIA, mission essay -->
   <section class="essay" id="por-que">
     <div class="container">
       <div class="section-eyebrow" data-i18n="essay.eyebrow">Por qué EvidencIA</div>
@@ -1783,35 +1908,50 @@
     </div>
   </section>
 
-  <section id="problema">
+  <section id="problema" class="know">
     <div class="container">
-      <div class="section-eyebrow" data-i18n="prob.eyebrow">El problema</div>
-      <h2 class="section-title" data-i18n="prob.title">La misma tecnología, resultados opuestos.</h2>
-      <p class="section-lede" data-i18n="prob.lede">La evidencia reciente apunta en dos direcciones opuestas: la misma IA puede duplicar el aprendizaje o destruirlo. La diferencia no está en la tecnología. Está en el diseño, en la implementación, y en si el sistema preserva el esfuerzo cognitivo que produce aprendizaje real.</p>
-
-      <div class="split">
-        <div class="split-card works">
-          <div class="tag" data-i18n="prob.works.tag">Cuando funciona</div>
-          <h3 data-i18n="prob.works.h">IA bien diseñada, docentes preparados, ciencia del aprendizaje en el centro.</h3>
-          <ol class="claim-list">
-            <li><span class="cl-num">01</span><span class="cl-text" data-i18n="prob.works.c1">Cuando el sistema exige el trabajo cognitivo del estudiante y la IA aporta andamiaje, no atajos.</span></li>
-            <li><span class="cl-num">02</span><span class="cl-text" data-i18n="prob.works.c2">Cuando los docentes están preparados para integrar la IA como una herramienta más, sin que reemplace la enseñanza.</span></li>
-            <li><span class="cl-num">03</span><span class="cl-text" data-i18n="prob.works.c3">Cuando la métrica de éxito es el aprendizaje duradero, no la sensación del momento.</span></li>
-          </ol>
+      <div class="know-intro">
+        <div class="know-text">
+          <div class="section-eyebrow" data-i18n="know.eyebrow">Lo que sabemos hasta ahora</div>
+          <h2 class="section-title" data-i18n="know.title">La IA puede ayudar o dañar el aprendizaje. El diseño decide cuál.</h2>
+          <p data-i18n="know.p1">En Turquía, estudiantes de secundaria con acceso libre a GPT-4 sacaron 17 % menos en un examen hecho sin la herramienta; una versión con salvaguardas eliminó el daño, pero no produjo ganancias. Cuando la guía viene incorporada, los resultados se vuelven positivos: universitarios de Chile a quienes se les explicó cómo usar la IA como tutor ganaron 0,22 desviaciones estándar (DE) en el examen final, y estudiantes de secundaria baja en Sierra Leona ganaron 0,26 DE en matemática con lecciones en el modo guiado de Gemini.</p>
+          <p data-i18n="know.p2">En promedio, nuestro documento de referencia para el Informe sobre el Desarrollo Mundial 2026 encuentra que las herramientas adaptativas y con IA mejoran el aprendizaje en 0,125 DE en 14 ensayos aleatorios, y que, por ahora, los ensayos no muestran que la IA generativa supere al software adaptativo que vino antes.</p>
         </div>
-
-        <div class="split-card fails">
-          <div class="tag" data-i18n="prob.fails.tag">Cuando falla</div>
-          <h3 data-i18n="prob.fails.h">IA que reemplaza el pensamiento, en vez de amplificarlo.</h3>
-          <ol class="claim-list">
-            <li><span class="cl-num">01</span><span class="cl-text" data-i18n="prob.fails.c1">Cuando la IA responde por el estudiante, no queda residuo cognitivo. La sensación de aprender no es lo mismo que aprender.</span></li>
-            <li><span class="cl-num">02</span><span class="cl-text" data-i18n="prob.fails.c2">Cuando los estudiantes prefieren la herramienta que menos esfuerzo exige, terminan eligiendo justo la que socava el aprendizaje.</span></li>
-            <li><span class="cl-num">03</span><span class="cl-text" data-i18n="prob.fails.c3">Cuando la fluidez del momento se confunde con dominio, el aprendizaje se desvanece apenas se quita el acceso.</span></li>
-          </ol>
+        <div class="chart" role="img" aria-label="Efecto promedio en el aprendizaje, según el diseño (DE)">
+          <div class="chart-h" data-i18n="know.chart.h">Efecto promedio en el aprendizaje, según el diseño (DE)</div>
+          <div class="grp" data-i18n="know.g1">Uso libre de un chatbot general</div>
+          <div class="row"><span class="lab" data-i18n="know.r1">Escuelas · 3 ensayos</span><span class="bar"><i class="neg" style="--v:-0.19"></i></span><span class="val" data-i18n="know.v1">−0,19</span></div>
+          <div class="row"><span class="lab" data-i18n="know.r2">Universidades · 14 ensayos</span><span class="bar"><i class="pos" style="--v:0.16"></i></span><span class="val" data-i18n="know.v2">+0,16</span></div>
+          <div class="grp" data-i18n="know.g2">Un chatbot que solo se niega a dar la respuesta</div>
+          <div class="row"><span class="lab" data-i18n="know.r3">Escuelas · 1 ensayo</span><span class="bar"><i class="neg" style="--v:-0.01"></i></span><span class="val" data-i18n="know.v3">−0,01</span></div>
+          <div class="row"><span class="lab" data-i18n="know.r4">Universidades · 1 ensayo</span><span class="bar"><i class="neg" style="--v:-0.07"></i></span><span class="val" data-i18n="know.v4">−0,07</span></div>
+          <div class="grp" data-i18n="know.g3">Estructura que enseña: un tutor, tareas del curso o una guía de uso</div>
+          <div class="row"><span class="lab" data-i18n="know.r5">Escuelas · 10 ensayos</span><span class="bar"><i class="pos" style="--v:0.22"></i></span><span class="val" data-i18n="know.v5">+0,22</span></div>
+          <div class="row"><span class="lab" data-i18n="know.r6">Universidades · 12 ensayos</span><span class="bar"><i class="pos" style="--v:0.37"></i></span><span class="val" data-i18n="know.v6">+0,37</span></div>
+          <p class="chart-note" data-i18n="know.chart.note">Las salvaguardas frenan el daño; la estructura trae las ganancias. Ensayos aleatorios de IA generativa de la base de EvidencIA, con aprendizaje medido sin IA, promedios de efectos aleatorios por grupo, 16 de octubre de 2026. Un patrón con pocos ensayos por celda, todavía por confirmar.</p>
         </div>
       </div>
-
-      <p class="split-pull serif" data-i18n="prob.pull">La pregunta no es <em>si</em> la IA cambiará la educación. Es si los líderes que toman decisiones tendrán la evidencia que necesitan para que ese cambio sirva al aprendizaje, no solo al desempeño.</p>
+      <div class="design">
+        <div class="side bad">
+          <div class="side-h" data-i18n="know.bad">Librada a sí misma</div>
+          <div class="cards"><div class="r neg"><b data-i18n="know.c1.b">−17%</b><span data-i18n="know.c1.s">en un examen sin IA</span><em data-i18n="know.c1.e">Turquía · acceso libre a GPT-4 en matemática de secundaria</em></div><div class="r neg"><b data-i18n="know.c2.b">−20%</b><span data-i18n="know.c2.s">en exámenes mensuales a seis meses</span><em data-i18n="know.c2.e">China · 26.811 estudiantes con apps generales de IA, sin aleatorización</em></div></div>
+        </div>
+        <div class="side good">
+          <div class="side-h" data-i18n="know.good">Con la guía incorporada</div>
+          <div class="cards"><div class="r zero"><b data-i18n="know.c3.b">0</b><span data-i18n="know.c3.s">el daño desaparece, pero sin ganancia</span><em data-i18n="know.c3.e">Turquía · el mismo ensayo, un tutor con salvaguardas</em></div><div class="r pos"><b data-i18n="know.c4.b">+0,22 DE</b><span data-i18n="know.c4.s">en el examen final</span><em data-i18n="know.c4.e">Chile · 384 estudiantes a quienes se les explicó cómo usarla como tutor</em></div><div class="r pos"><b data-i18n="know.c5.b">+0,26 DE</b><span data-i18n="know.c5.s">en matemática</span><em data-i18n="know.c5.e">Sierra Leona · ocho semanas de lecciones en un modo guiado</em></div></div>
+        </div>
+      </div>
+      <p class="know-note" data-i18n="know.note">La misma tecnología en los cinco resultados. Cada uno tiene su propia medida: las direcciones se comparan, los tamaños no. Bastani et al. (2025); Strömberg, Lei y Wu (2026); Gallegos (2026); LearnLM Team y Fab AI (2026).</p>
+      <div class="know-res">
+        <div class="side-h" data-i18n="know.res">Investigación</div>
+        <ul>
+          <li><a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf" target="_blank" rel="noopener">Can EdTech Close Learning Gaps?</a><small>Burneo Terán et al. 2026 · WDR 2026</small></li>
+          <li><a href="https://doi.org/10.1073/pnas.2422633122" target="_blank" rel="noopener">Generative AI without guardrails can harm learning</a><small>Bastani et al. 2025 · PNAS</small></li>
+          <li><a href="https://www.iza.org/publications/dp/18513" target="_blank" rel="noopener">Gallegos 2026</a><small>IZA DP 18513</small></li>
+          <li><a href="https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf" target="_blank" rel="noopener">Teaching with Gemini</a><small>LearnLM Team · Fab AI 2026</small></li>
+          <li><a href="https://blogs.worldbank.org/en/education/is-ai-making-us-smarter-or-just-making-us-look-smart-" target="_blank" rel="noopener">Is AI making us smarter or just making us look smart?</a><small>Saavedra &amp; Molina · World Bank Blogs</small></li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -1819,8 +1959,8 @@
   <!-- SOCIOS -->
   <section id="socios">
     <div class="container">
-      <div class="section-eyebrow" data-i18n="part.eyebrow">Quiénes están construyendo esto</div>
-      <h2 class="section-title" data-i18n="part.title">Una alianza.</h2>
+      <div class="section-eyebrow" data-i18n="part.eyebrow">Socios</div>
+      <h2 class="section-title" data-i18n="part.title">Quiénes forman la red.</h2>
       <p class="section-lede" data-i18n="part.lede">EvidencIA es una red de socios que aportan evidencia, alcance regional y conexión con quienes toman decisiones.</p>
 
       <div class="alliance">
@@ -1869,7 +2009,7 @@
   <section id="construyendo">
     <div class="container">
       <div class="section-eyebrow" data-i18n="build.eyebrow">Qué construimos</div>
-      <h2 class="section-title" data-i18n="build.title">Tres formatos. Una sola pregunta de fondo.</h2>
+      <h2 class="section-title" data-i18n="build.title">Newsletter, seminarios y comunidad.</h2>
       <p class="section-lede" data-i18n="build.lede">Todo lo que producimos pasa por el mismo filtro: ¿esto ayuda a los estudiantes a construir aprendizaje real, o solo hace que las cosas parezcan más fáciles?</p>
 
       <div class="products">
@@ -1896,7 +2036,7 @@
           <div class="p-body">
             <div class="p-num">03</div>
             <h3 data-i18n="build.p3.h">Comunidad EvidencIA</h3>
-            <p data-i18n="build.p3.p">Un grupo de WhatsApp donde investigadores, ministerios y profesionales del sector intercambian evidencia sobre IA y aprendizaje en vivo — sin filtros. <a href="https://wa.me/51944571205?text=Hola%20Gabriela%2C%20quiero%20sumarme%20al%20grupo%20de%20WhatsApp%20de%20EvidencIA" target="_blank" rel="noopener">Escríbele a Gabriela para sumarte al grupo →</a></p>
+            <p data-i18n="build.p3.p">Un grupo de WhatsApp donde investigadores, ministerios y profesionales del sector intercambian evidencia sobre IA y aprendizaje en vivo, sin filtros. <a href="https://wa.me/51944571205?text=Hola%20Gabriela%2C%20quiero%20sumarme%20al%20grupo%20de%20WhatsApp%20de%20EvidencIA" target="_blank" rel="noopener">Escríbele a Gabriela para sumarte al grupo →</a></p>
             <div class="p-tag" data-i18n="build.p3.tag">WhatsApp</div>
           </div>
         </div>
@@ -1908,7 +2048,7 @@
   <section id="conversaciones">
     <div class="container">
       <div class="section-eyebrow" data-i18n="conv.eyebrow">Conversaciones</div>
-      <h2 class="section-title" data-i18n="conv.title">Donde la evidencia entra en debate.</h2>
+      <h2 class="section-title" data-i18n="conv.title">Encuentros públicos de la red.</h2>
       <p class="section-lede" data-i18n="conv.lede">Investigadores, ministerios y profesionales del sector en diálogo público.</p>
 
       <article class="conv-event no-media">
@@ -1980,7 +2120,7 @@
   <section id="newsletter-preview">
     <div class="container">
       <div class="section-eyebrow" data-i18n="nlp.eyebrow">Cómo se ve el newsletter</div>
-      <h2 class="section-title" data-i18n="nlp.title">Evidencia, no ruido.</h2>
+      <h2 class="section-title" data-i18n="nlp.title">Cinco secciones, dos minutos de lectura.</h2>
 
       <div class="newsletter-block">
         <div class="nl-intro">
@@ -2006,7 +2146,7 @@
           <div class="nl-section">
             <div class="nl-tag" data-i18n="nlp.s1tag">La Evidencia</div>
             <h4 data-i18n="nlp.s1h">Siete estudios convergen en un solo mecanismo</h4>
-            <p data-i18n="nlp.s1p1">Turquía, Nigeria, Harvard, Chile, Taipéi, Reino Unido, Sierra Leona. Distinta geografía, distinta población, distintos modelos — el mismo hallazgo: no es <em>el acceso</em> a la IA lo que decide entre aprendizaje duradero y desempeño hueco. Es el <em>diseño instruccional</em> y las barandillas.</p>
+            <p data-i18n="nlp.s1p1">Turquía, Nigeria, Harvard, Chile, Taipéi, Reino Unido, Sierra Leona. Distinta geografía, distinta población, distintos modelos, el mismo hallazgo: no es <em>el acceso</em> a la IA lo que decide entre aprendizaje duradero y desempeño hueco. Es el <em>diseño instruccional</em> y las barandillas.</p>
             <p data-i18n="nlp.s1p2">Taipéi es la prueba más nítida: cinco meses, diez escuelas, todos con el mismo tutor "aprobado". La única variable manipulada fue la secuencia adaptativa, invisible en cualquier checklist de compliance. Ganancia: <b>+0,15 SD</b> en el examen final <em>sin IA</em>. Sierra Leona (RCT preregistrado, 1.763 estudiantes, 48 aulas) apunta en la misma dirección: clases estructuradas con un tutor diseñado para coachear en vez de responder, <b>+0,258 SD</b> en matemática ajustando por la línea de base. Es un informe del propio desarrollador, sin revisión por pares.</p>
             <p class="nl-cite" data-i18n="nlp.s1cite">Bastani et al. · De Simone et al. · Kestin et al. · Gallegos · Chung, Zhang, Kung, Bastani &amp; Bastani · LearnLM Team &amp; Eedi · DeepMind &amp; Fab AI (2025 a 2026)</p>
           </div>
@@ -2033,7 +2173,7 @@
       <div class="editions-grid">
         <a class="edition-card" href="ediciones/egresados-universitarios.html">
           <div class="edition-photo">
-            <img src="img/edicion-egresados.png" alt="Ilustración editorial — camino de logro que se desvanece" loading="lazy" />
+            <img src="img/edicion-egresados.png" alt="Ilustración editorial, camino de logro que se desvanece" loading="lazy" />
             <div class="edition-badge">
               <span class="badge-num">−16%</span>
               <span class="badge-lbl" data-i18n="nlp.ed1.stat.lbl">Empleabilidad 22–25 · sectores expuestos</span>
@@ -2046,13 +2186,13 @@
               <span data-i18n="nlp.ed1.tag">Mercado laboral</span>
             </div>
             <h4 class="edition-title" data-i18n="nlp.ed1.title">Egresados universitarios: alerta temprana de la crisis del empleo</h4>
-            <p class="edition-dek" data-i18n="nlp.ed1.dek">Los recién graduados son el paciente cero de la transformación laboral por IA. Un cambio de guardia estructural — no una mala racha.</p>
+            <p class="edition-dek" data-i18n="nlp.ed1.dek">Los recién graduados son el paciente cero de la transformación laboral por IA. Un cambio de guardia estructural, no una mala racha.</p>
             <span class="edition-cta" data-i18n="nlp.ed.read">Leer la edición</span>
           </div>
         </a>
         <a class="edition-card" href="ediciones/profesiones-encrucijada.html">
           <div class="edition-photo">
-            <img src="img/edicion-profesiones.png" alt="Ilustración editorial — bifurcación de un camino al amanecer" loading="lazy" />
+            <img src="img/edicion-profesiones.png" alt="Ilustración editorial, bifurcación de un camino al amanecer" loading="lazy" />
             <div class="edition-badge split">
               <div class="badge-side">
                 <span class="badge-num">−17%</span>
@@ -2072,7 +2212,7 @@
               <span data-i18n="nlp.ed2.tag">Profesiones</span>
             </div>
             <h4 class="edition-title" data-i18n="nlp.ed2.title">Profesiones en la encrucijada algorítmica</h4>
-            <p class="edition-dek" data-i18n="nlp.ed2.dek">La IA apunta al trabajo mental. Dos mercados que se abren en direcciones opuestas — desplazamiento vs. aumentación.</p>
+            <p class="edition-dek" data-i18n="nlp.ed2.dek">La IA apunta al trabajo mental. Dos mercados que se abren en direcciones opuestas, desplazamiento vs. aumentación.</p>
             <span class="edition-cta" data-i18n="nlp.ed.read">Leer la edición</span>
           </div>
         </a>
@@ -2085,26 +2225,28 @@
     <div class="container">
       <div class="section-eyebrow" data-i18n="init.eyebrow">Iniciativas</div>
       <h2 class="section-title" data-i18n="init.title">Programas en marcha en la región.</h2>
-      <p class="section-lede" data-i18n="init.lede">Casos que los socios de la red ya están construyendo — para aprender, adaptar y compartir.</p>
+      <p class="section-lede" data-i18n="init.lede">Casos que los socios de la red ya están construyendo, para aprender, adaptar y compartir.</p>
 
+      <div class="init-scroll">
+      <div class="init-stage" aria-hidden="true"></div>
       <div class="initiatives">
         <article class="initiative">
           <div class="init-media">
-            <video autoplay muted loop playsinline preload="metadata" poster="img/gallito-v2.png" aria-label="Gallito de las Rocas — mascota de Eligiendo Mi Camino">
+            <video autoplay muted loop playsinline preload="metadata" poster="img/gallito-v2.png" aria-label="Gallito de las Rocas, mascota de Eligiendo Mi Camino">
               <source src="img/gallito-v2.mp4" type="video/mp4" />
-              <img src="img/gallito-v2.png" alt="Gallito de las Rocas — mascota de Eligiendo Mi Camino" />
+              <img src="img/gallito-v2.png" alt="Gallito de las Rocas, mascota de Eligiendo Mi Camino" />
             </video>
           </div>
           <div class="init-body">
             <div class="init-tag" data-i18n="init.emc.tag">Perú · Educación secundaria</div>
             <h3 class="init-name">Eligiendo Mi Camino</h3>
-            <p class="init-desc" data-i18n="init.emc.desc">Orientación vocacional y tutoría de matemática con IA para 5to año en Lima. Dos herramientas en un piloto con evaluación en 110 escuelas públicas — con DRELM, uDocz, UPC y el Banco Mundial. Lanzamiento: 16 de marzo de 2026.</p>
+            <p class="init-desc" data-i18n="init.emc.desc">Orientación vocacional y tutoría de matemática con IA para 5to año en Lima. Dos herramientas en un piloto con evaluación en 110 escuelas públicas, con DRELM, uDocz, UPC y el Banco Mundial. Lanzamiento: 16 de marzo de 2026.</p>
             <a class="init-link" href="iniciativas/eligiendo-mi-camino.html" data-i18n="init.emc.link">Conoce la iniciativa</a>
           </div>
         </article>
 
         <article class="initiative">
-          <div class="init-media"><img src="img/el-director-libre.png" alt="El Director LIBRE — portada" loading="lazy" /></div>
+          <div class="init-media"><img src="img/el-director-libre.png" alt="El Director LIBRE, portada" loading="lazy" /></div>
           <div class="init-body">
             <div class="init-tag" data-i18n="init.dl.tag">LAC · Directores escolares</div>
             <h3 class="init-name">El Director LIBRE</h3>
@@ -2114,7 +2256,7 @@
         </article>
 
         <article class="initiative">
-          <div class="init-media"><img src="img/la-ia-en-el-aula.png" alt="La IA en el Aula — portada" loading="lazy" /></div>
+          <div class="init-media"><img src="img/la-ia-en-el-aula.png" alt="La IA en el Aula, portada" loading="lazy" /></div>
           <div class="init-body">
             <div class="init-tag" data-i18n="init.aula.tag">Perú · Docentes de primaria</div>
             <h3 class="init-name">La IA en el Aula</h3>
@@ -2124,7 +2266,7 @@
         </article>
 
         <article class="initiative">
-          <div class="init-media"><img src="img/teach-primary.png" alt="Teach Primary — manual del observador" loading="lazy" /></div>
+          <div class="init-media"><img src="img/teach-primary.png" alt="Teach Primary, manual del observador" loading="lazy" /></div>
           <div class="init-body">
             <div class="init-tag" data-i18n="init.teach.tag">Global · Observación de aula</div>
             <h3 class="init-name">Teach + IA</h3>
@@ -2144,7 +2286,7 @@
         </article>
 
         <article class="initiative">
-          <div class="init-media"><img src="img/ape-paper-sample.png" alt="APEP Autonomous Research — paper generado por APE (enero 2026)" loading="lazy" /></div>
+          <div class="init-media"><img src="img/ape-paper-sample.png" alt="APEP Autonomous Research, paper generado por APE (enero 2026)" loading="lazy" /></div>
           <div class="init-body">
             <div class="init-tag" data-i18n="init.ape.tag">Iniciativa externa · Global · Investigación económica</div>
             <h3 class="init-name">APE</h3>
@@ -2152,6 +2294,7 @@
             <a class="init-link" href="iniciativas/ape.html" data-i18n="init.ape.link">Conoce la iniciativa</a>
           </div>
         </article>
+      </div>
       </div>
     </div>
   </section>
@@ -2161,7 +2304,7 @@
     <div class="container">
       <div class="section-eyebrow" data-i18n="pub.eyebrow">Publicaciones de la red</div>
       <h2 class="section-title" data-i18n="pub.title">Investigación propia con estándares de rigor.</h2>
-      <p class="section-lede" data-i18n="pub.lede">Papers, síntesis y meta-análisis producidos por los socios de la red. Aporte propio a la conversación regional — distinto en categoría de la curaduría de terceros que vive en la <a href="#evidencia">Base de evidencia</a>.</p>
+      <p class="section-lede" data-i18n="pub.lede">Papers, síntesis y meta-análisis producidos por los socios de la red. Aporte propio a la conversación regional, distinto en categoría de la curaduría de terceros que vive en la <a href="#evidencia">Base de evidencia</a>.</p>
 
       <article class="publication-card">
         <div class="pub-kicker" data-i18n="pub.p2.kicker">Policy Research Working Paper 11476 · Banco Mundial, octubre de 2026</div>
@@ -2190,7 +2333,7 @@
         <p class="pub-hook" data-i18n="pub.p1.hook">Meta-análisis de <strong>191 tamaños de efecto de 14 estudios en diez economías</strong> que sobreviven a un filtro estricto: grupo de control puro, atrición &lt;30 %, instrumentos validados. De 4.117 registros revisados, solo esos 14 cumplen el estándar, <strong>ninguno en un país de bajos ingresos</strong>.</p>
 
         <ul class="pub-findings">
-          <li data-i18n="pub.p1.f1"><strong>+0,125 SD</strong> — el efecto pooled de herramientas adaptativas y de IA, por encima de la mediana de 0,10 SD para intervenciones educativas evaluadas con RCT.</li>
+          <li data-i18n="pub.p1.f1"><strong>+0,125 SD</strong>, el efecto pooled de herramientas adaptativas y de IA, por encima de la mediana de 0,10 SD para intervenciones educativas evaluadas con RCT.</li>
           <li data-i18n="pub.p1.f2"><strong>La IA generativa no supera</strong> al software adaptativo que reemplaza: +0,022 SD (SE 0,075). Solo 3 estudios evalúan herramientas generativas.</li>
           <li data-i18n="pub.p1.f3"><strong>0 de 14 estudios en países de bajos ingresos</strong>; solo 2 reportan costos comparables: la promesa de "personalización a fracción del costo de la tutoría" casi nunca se ha medido junto al efecto que busca justificar.</li>
         </ul>
@@ -2200,7 +2343,7 @@
           <a class="pub-cta pub-cta-secondary" href="https://lnkd.in/g2kNYgDF" target="_blank" rel="noopener" data-i18n="pub.p1.cta.nb">Interrogar la evidencia con NotebookLM</a>
         </div>
 
-        <p class="pub-fineprint" data-i18n="pub.p1.fine">La búsqueda cerró en mayo de 2026; trabajos posteriores no están incluidos. Contexto: el paper fue preparado como documento de referencia para el <em>Informe sobre el Desarrollo Mundial 2026 — La promesa de la inteligencia artificial</em>.</p>
+        <p class="pub-fineprint" data-i18n="pub.p1.fine">La búsqueda cerró en mayo de 2026; trabajos posteriores no están incluidos. Contexto: el paper fue preparado como documento de referencia para el <em>Informe sobre el Desarrollo Mundial 2026, La promesa de la inteligencia artificial</em>.</p>
       </article>
     </div>
   </section>
@@ -2424,7 +2567,7 @@
       <div>
         <h4 data-i18n="foot.explore">Explorar</h4>
         <ul>
-          <li><a href="#problema" data-i18n="foot.l1">El problema</a></li>
+          <li><a href="#problema" data-i18n="foot.l1">Lo que sabemos</a></li>
           <li><a href="#construyendo" data-i18n="foot.l2">Qué construimos</a></li>
           <li><a href="#socios" data-i18n="foot.l4">Socios</a></li>
         </ul>
@@ -2448,7 +2591,7 @@
     </div>
     <div class="footer-bottom">
       <div data-i18n="foot.copy">© 2026 EvidencIA. Una red en construcción.</div>
-      <div data-i18n="foot.tagline">Evidencia, no ruido.</div>
+      <div data-i18n="foot.tagline">Convocada por el Banco Mundial.</div>
     </div>
   </div>
 </footer>
@@ -2473,7 +2616,7 @@ const DATA_ENDPOINT  = 'https://script.google.com/macros/s/AKfycbxv_us7aRY8bJSPC
 // ============================================================
 const I18N = {
   es: {
-    'nav.problem': 'El problema',
+    'nav.problem': 'Lo que sabemos',
     'nav.building': 'Qué construimos',
     'nav.events': 'Conversaciones',
     'nav.newsletter': 'Newsletter',
@@ -2483,9 +2626,9 @@ const I18N = {
     'nav.join': 'Súmate',
 
     'hero.eyebrow': 'Red Latinoamericana de IA y Aprendizaje',
-    'hero.h1a': 'El conocimiento existe.',
-    'hero.h1b': 'El espacio donde se encuentra, todavía no.',
-    'hero.lede': 'EvidencIA es la red que conecta a investigadores, ministerios, universidades y empresas de edtech alrededor de la pregunta que más importa: ¿qué realmente ayuda a aprender, y qué solo hace que las cosas parezcan más fáciles?',
+    'hero.h1a': 'Qué IA ayuda a aprender,',
+    'hero.h1b': 'y bajo qué condiciones.',
+    'hero.lede': 'EvidencIA es la red latinoamericana que reúne a investigadores, gobiernos, universidades, empresas de tecnología y escuelas para responder esa pregunta con evidencia.',
     'hero.cta1': 'Suscríbete al newsletter',
     'hero.cta2': 'Súmate como socio',
     'hero.stat0': 'documentos sobre IA, educación y ciencia del aprendizaje',
@@ -2509,7 +2652,7 @@ const I18N = {
     'prob.pull': 'La pregunta no es <em>si</em> la IA cambiará la educación. Es si los líderes que toman decisiones tendrán la evidencia que necesitan para que ese cambio sirva al aprendizaje, no solo al desempeño.',
 
     'build.eyebrow': 'Qué construimos',
-    'build.title': 'Tres formatos. Una sola pregunta de fondo.',
+    'build.title': 'Newsletter, seminarios y comunidad.',
     'build.lede': 'Todo lo que producimos pasa por el mismo filtro: ¿esto ayuda a los estudiantes a construir aprendizaje real, o solo hace que las cosas parezcan más fáciles?',
     'build.p1.h': 'Newsletter',
     'build.p1.p': 'Qué funciona: evidencia de experimentos rigurosos. Qué sabemos: ciencia del aprendizaje aplicada. Qué están haciendo los países: políticas reales en marcha. Curado por los socios de la red.',
@@ -2518,7 +2661,7 @@ const I18N = {
     'build.p2.p': 'Conversaciones que valen la pena. Investigadores de Harvard, Stanford, UCLA. Equipos detrás de los RCTs en Ecuador, Nigeria, Ghana. Ministerios de Chile, Brasil, El Salvador, Uruguay.',
     'build.p2.tag': 'En vivo',
     'build.p3.h': 'Comunidad EvidencIA',
-    'build.p3.p': 'Un grupo de WhatsApp donde investigadores, ministerios y profesionales del sector intercambian evidencia sobre IA y aprendizaje en vivo — sin filtros. <a href="https://wa.me/51944571205?text=Hola%20Gabriela%2C%20quiero%20sumarme%20al%20grupo%20de%20WhatsApp%20de%20EvidencIA" target="_blank" rel="noopener">Escríbele a Gabriela para sumarte al grupo →</a>',
+    'build.p3.p': 'Un grupo de WhatsApp donde investigadores, ministerios y profesionales del sector intercambian evidencia sobre IA y aprendizaje en vivo, sin filtros. <a href="https://wa.me/51944571205?text=Hola%20Gabriela%2C%20quiero%20sumarme%20al%20grupo%20de%20WhatsApp%20de%20EvidencIA" target="_blank" rel="noopener">Escríbele a Gabriela para sumarte al grupo →</a>',
     'build.p3.tag': 'WhatsApp',
 
     'sd.eyebrow': 'EvidencIA Smackdowns',
@@ -2532,9 +2675,9 @@ const I18N = {
 
     'init.eyebrow': 'Iniciativas',
     'init.title': 'Programas en marcha en la región.',
-    'init.lede': 'Casos que los socios de la red ya están construyendo — para aprender, adaptar y compartir.',
+    'init.lede': 'Casos que los socios de la red ya están construyendo, para aprender, adaptar y compartir.',
     'init.emc.tag': 'Perú · Educación secundaria',
-    'init.emc.desc': 'Orientación vocacional y tutoría de matemática con IA para 5to año en Lima. Dos herramientas en un piloto con evaluación en 110 escuelas públicas — con DRELM, uDocz, UPC y el Banco Mundial. Lanzamiento: 16 de marzo de 2026.',
+    'init.emc.desc': 'Orientación vocacional y tutoría de matemática con IA para 5to año en Lima. Dos herramientas en un piloto con evaluación en 110 escuelas públicas, con DRELM, uDocz, UPC y el Banco Mundial. Lanzamiento: 16 de marzo de 2026.',
     'init.emc.link': 'Conoce la iniciativa',
     'init.dl.tag': 'LAC · Directores escolares',
     'init.dl.desc': 'El método de IA que libera a los directores escolares de horas de papeleo y las devuelve al liderazgo pedagógico.',
@@ -2553,7 +2696,7 @@ const I18N = {
     'init.sv.link': 'Conoce la iniciativa',
 
     'conv.eyebrow': 'Conversaciones',
-    'conv.title': 'Donde la evidencia entra en debate.',
+    'conv.title': 'Encuentros públicos de la red.',
     'conv.lede': 'Investigadores, ministerios y profesionales del sector en diálogo público.',
     'conv.ph.eyebrow': 'Próximamente',
     'conv.ph.h': 'Estamos cerrando la agenda de la primera conversación.',
@@ -2574,13 +2717,13 @@ const I18N = {
     'nlp.ed1.num': 'Edición 01',
     'nlp.ed1.tag': 'Mercado laboral',
     'nlp.ed1.title': 'Egresados universitarios: alerta temprana de la crisis del empleo',
-    'nlp.ed1.dek': 'Los recién graduados son el paciente cero de la transformación laboral por IA. Un cambio de guardia estructural — no una mala racha.',
+    'nlp.ed1.dek': 'Los recién graduados son el paciente cero de la transformación laboral por IA. Un cambio de guardia estructural, no una mala racha.',
     'nlp.ed1.stat.eyebrow': 'La cifra',
     'nlp.ed1.stat.lbl': 'Empleabilidad de jóvenes 22–25 en sectores expuestos',
     'nlp.ed2.num': 'Edición 02',
     'nlp.ed2.tag': 'Profesiones',
     'nlp.ed2.title': 'Profesiones en la encrucijada algorítmica',
-    'nlp.ed2.dek': 'La IA apunta al trabajo mental. Dos mercados que se abren en direcciones opuestas — desplazamiento vs. aumentación.',
+    'nlp.ed2.dek': 'La IA apunta al trabajo mental. Dos mercados que se abren en direcciones opuestas, desplazamiento vs. aumentación.',
     'nlp.ed2.stat.a': 'Desplazamiento',
     'nlp.ed2.stat.b': 'Aumentación',
     'nlp.ed.read': 'Leer la edición',
@@ -2588,17 +2731,17 @@ const I18N = {
     'nav.publications': 'Publicaciones',
     'pub.eyebrow': 'Publicaciones de la red',
     'pub.title': 'Investigación propia con estándares de rigor.',
-    'pub.lede': 'Papers, síntesis y meta-análisis producidos por los socios de la red. Aporte propio a la conversación regional — distinto en categoría de la curaduría de terceros que vive en la <a href="#evidencia">Base de evidencia</a>.',
+    'pub.lede': 'Papers, síntesis y meta-análisis producidos por los socios de la red. Aporte propio a la conversación regional, distinto en categoría de la curaduría de terceros que vive en la <a href="#evidencia">Base de evidencia</a>.',
     'pub.p1.kicker': 'Documento de referencia · Informe sobre el Desarrollo Mundial 2026',
     'pub.p1.title': '¿Puede la EdTech cerrar las brechas de aprendizaje?',
     'pub.p1.byline': 'Alegría Burneo Terán · Lelys Dinarte-Diaz · Carolina Lopez · Ezequiel Molina',
     'pub.p1.hook': 'Meta-análisis de <strong>191 tamaños de efecto de 14 estudios en diez economías</strong> que sobreviven a un filtro estricto: grupo de control puro, atrición &lt;30 %, instrumentos validados. De 4.117 registros revisados, solo esos 14 cumplen el estándar, <strong>ninguno en un país de bajos ingresos</strong>.',
-    'pub.p1.f1': '<strong>+0,125 SD</strong> — el efecto pooled de herramientas adaptativas y de IA, por encima de la mediana de 0,10 SD para intervenciones educativas evaluadas con RCT.',
+    'pub.p1.f1': '<strong>+0,125 SD</strong>, el efecto pooled de herramientas adaptativas y de IA, por encima de la mediana de 0,10 SD para intervenciones educativas evaluadas con RCT.',
     'pub.p1.f2': '<strong>La IA generativa no supera</strong> al software adaptativo que reemplaza: +0,022 SD (SE 0,075). Solo 3 estudios evalúan herramientas generativas.',
     'pub.p1.f3': '<strong>0 de 14 estudios en países de bajos ingresos</strong>; solo 2 reportan costos comparables: la promesa de "personalización a fracción del costo de la tutoría" casi nunca se ha medido junto al efecto que busca justificar.',
     'pub.p1.cta.paper': 'Leer el paper',
     'pub.p1.cta.nb': 'Interrogar la evidencia con NotebookLM',
-    'pub.p1.fine': 'La búsqueda cerró en mayo de 2026; trabajos posteriores no están incluidos. Contexto: el paper fue preparado como documento de referencia para el <em>Informe sobre el Desarrollo Mundial 2026 — La promesa de la inteligencia artificial</em>.',
+    'pub.p1.fine': 'La búsqueda cerró en mayo de 2026; trabajos posteriores no están incluidos. Contexto: el paper fue preparado como documento de referencia para el <em>Informe sobre el Desarrollo Mundial 2026, La promesa de la inteligencia artificial</em>.',
     'pub.p2.kicker': 'Policy Research Working Paper 11476 · Banco Mundial, octubre de 2026',
     'pub.p2.hook': 'Ensayo aleatorizado con <strong>1.269 docentes de 6to grado en 390 escuelas públicas de Lima</strong>. Un día de capacitación, una licencia de Copilot y ocho meses de seguimiento por WhatsApp elevan con fuerza el uso de la IA, pero <strong>no ahorran tiempo en ninguna de siete tareas centrales</strong>.',
     'pub.p2.f1': '<strong>Mejores prompts:</strong> +0,29 puntos en una rúbrica de 5 basada en la capacitación y +0,38 en otra diseñada de forma independiente, ambas evaluadas a ciegas. La habilidad va más allá de lo enseñado.',
@@ -2646,12 +2789,12 @@ const I18N = {
     'res.blogs.hide': 'Ocultar los blogs',
     'res.cat.all': 'Todo',
     'res.cat.guides': 'El terreno',
-    'res.cat.works': 'Tutoría IA — RCTs',
+    'res.cat.works': 'Tutoría IA, RCTs',
     'res.cat.fails': 'IA en libertad',
     'res.cat.digital': 'Habilidades digitales',
     'res.cat.blogs': 'Blogs y ensayos',
     'res.ev.landscape.title': 'Marcos, guías y publicaciones de referencia.',
-    'res.ev.landscape.lead': 'Marcos, guías y evidencia programática que <em>orientan las decisiones de ministerios, universidades y sistemas</em>. La serie AI Revolution del Banco Mundial — leída en 213 países en español, inglés, portugués y búlgaro — es el punto de partida. También se suman los estudios de habilidades digitales, porque el debate sobre IA en la educación no se puede leer sin el mapa del capital humano digital.',
+    'res.ev.landscape.lead': 'Marcos, guías y evidencia programática que <em>orientan las decisiones de ministerios, universidades y sistemas</em>. La serie AI Revolution del Banco Mundial, leída en 213 países en español, inglés, portugués y búlgaro, es el punto de partida. También se suman los estudios de habilidades digitales, porque el debate sobre IA en la educación no se puede leer sin el mapa del capital humano digital.',
     'res.ev.tutoring.title': 'Cuando el diseño instruccional guía la conversación, el aprendizaje se sostiene.',
     'res.ev.tutoring.lead': 'Siete ensayos aleatorizados en cuatro continentes apuntan al mismo mecanismo. <em>Nigeria +0,238 SD</em> en inglés en seis semanas. <em>Sierra Leona +0,258 SD</em> en matemática ajustando por la línea de base, en un informe escrito por el propio desarrollador. <em>Harvard</em>: en un diseño cruzado aleatorio, los estudiantes aprendieron más con el tutor IA, y en menos tiempo, que con la clase activa: 0,63 SD en la prueba inmediata. <em>Taipéi</em> aísla la variable más profunda: mismo tutor guardrailed, sola diferencia el ordenamiento adaptativo de problemas, +0,15 SD en el examen final sin IA. <em>Reino Unido (LearnLM + Eedi)</em>: los tutores expertos aprobaron el 76% de los mensajes del modelo con cero o mínima edición. <em>Chile (Gallegos)</em>: orientar el uso hacia el aprendizaje subió el examen final 0,22 SD; solo animar a adoptar la IA no mejoró las notas. Y en <em>Turquía</em>, el brazo guardrailed del propio Bastani elimina el negative transfer del brazo libre, aunque tampoco mejora el examen: mismo estudio, mismo tipo de estudiantes; el diseño cambió el resultado.',
     'res.ev.wild.title': 'Cuando la IA entra sin barandas, el rendimiento sube y el aprendizaje cae.',
@@ -2666,6 +2809,52 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'map.dl': 'Directores escolares',
+    'map.aula': 'Docentes',
+    'map.emc': 'Estudiantes',
+    'map.sv': 'Sistemas educativos',
+    'map.ev': 'La evidencia',
+    'map.ev.name': 'Base de evidencia',
+    'know.eyebrow': 'Lo que sabemos hasta ahora',
+    'know.title': 'La IA puede ayudar o dañar el aprendizaje. El diseño decide cuál.',
+    'know.p1': 'En Turquía, estudiantes de secundaria con acceso libre a GPT-4 sacaron 17 % menos en un examen hecho sin la herramienta; una versión con salvaguardas eliminó el daño, pero no produjo ganancias. Cuando la guía viene incorporada, los resultados se vuelven positivos: universitarios de Chile a quienes se les explicó cómo usar la IA como tutor ganaron 0,22 desviaciones estándar (DE) en el examen final, y estudiantes de secundaria baja en Sierra Leona ganaron 0,26 DE en matemática con lecciones en el modo guiado de Gemini.',
+    'know.p2': 'En promedio, nuestro documento de referencia para el Informe sobre el Desarrollo Mundial 2026 encuentra que las herramientas adaptativas y con IA mejoran el aprendizaje en 0,125 DE en 14 ensayos aleatorios, y que, por ahora, los ensayos no muestran que la IA generativa supere al software adaptativo que vino antes.',
+    'know.chart.h': 'Efecto promedio en el aprendizaje, según el diseño (DE)',
+    'know.g1': 'Uso libre de un chatbot general',
+    'know.g2': 'Un chatbot que solo se niega a dar la respuesta',
+    'know.g3': 'Estructura que enseña: un tutor, tareas del curso o una guía de uso',
+    'know.r1': 'Escuelas · 3 ensayos',
+    'know.r2': 'Universidades · 14 ensayos',
+    'know.r3': 'Escuelas · 1 ensayo',
+    'know.r4': 'Universidades · 1 ensayo',
+    'know.r5': 'Escuelas · 10 ensayos',
+    'know.r6': 'Universidades · 12 ensayos',
+    'know.v1': '−0,19',
+    'know.v2': '+0,16',
+    'know.v3': '−0,01',
+    'know.v4': '−0,07',
+    'know.v5': '+0,22',
+    'know.v6': '+0,37',
+    'know.chart.note': 'Las salvaguardas frenan el daño; la estructura trae las ganancias. Ensayos aleatorios de IA generativa de la base de EvidencIA, con aprendizaje medido sin IA, promedios de efectos aleatorios por grupo, 16 de octubre de 2026. Un patrón con pocos ensayos por celda, todavía por confirmar.',
+    'know.bad': 'Librada a sí misma',
+    'know.good': 'Con la guía incorporada',
+    'know.c1.b': '−17%',
+    'know.c1.s': 'en un examen sin IA',
+    'know.c1.e': 'Turquía · acceso libre a GPT-4 en matemática de secundaria',
+    'know.c2.b': '−20%',
+    'know.c2.s': 'en exámenes mensuales a seis meses',
+    'know.c2.e': 'China · 26.811 estudiantes con apps generales de IA, sin aleatorización',
+    'know.c3.b': '0',
+    'know.c3.s': 'el daño desaparece, pero sin ganancia',
+    'know.c3.e': 'Turquía · el mismo ensayo, un tutor con salvaguardas',
+    'know.c4.b': '+0,22 DE',
+    'know.c4.s': 'en el examen final',
+    'know.c4.e': 'Chile · 384 estudiantes a quienes se les explicó cómo usarla como tutor',
+    'know.c5.b': '+0,26 DE',
+    'know.c5.s': 'en matemática',
+    'know.c5.e': 'Sierra Leona · ocho semanas de lecciones en un modo guiado',
+    'know.note': 'La misma tecnología en los cinco resultados. Cada uno tiene su propia medida: las direcciones se comparan, los tamaños no. Bastani et al. (2025); Strömberg, Lei y Wu (2026); Gallegos (2026); LearnLM Team y Fab AI (2026).',
+    'know.res': 'Investigación',
     'essay.net.h': 'Qué pasa en la red',
     'essay.net.1': '<strong>Curamos la evidencia.</strong> Más de 1.900 documentos, clasificados según cuánto pueden sostener: ensayos rigurosos, estudios descriptivos y documentos de política.',
     'essay.net.2': '<strong>Generamos evidencia juntos.</strong> Los socios hacen ensayos con escuelas y ministerios. En Lima, Eligiendo Mi Camino llega a más de 100 escuelas públicas y 6.000 estudiantes; unos 4.700 tienen un tutor de matemática con IA, evaluado con un ensayo aleatorio.',
@@ -2696,7 +2885,7 @@ const I18N = {
     'essay.p4': 'La pregunta no es si la IA funciona. La misma tecnología puede duplicar el aprendizaje o vaciarlo, y la diferencia está en el diseño, en los docentes y en las instituciones. Ningún actor puede responderla solo.',
 
     'nlp.eyebrow': 'Cómo se ve el newsletter',
-    'nlp.title': 'Evidencia, no ruido.',
+    'nlp.title': 'Cinco secciones, dos minutos de lectura.',
     'nlp.h': 'El filtro: ciencia del aprendizaje',
     'nlp.p1': 'No es un catálogo de herramientas. No recomendamos productos. Evaluamos principios de diseño.',
     'nlp.p2': 'No es hype ni miedo. Es evidencia, con sus matices y limitaciones.',
@@ -2709,7 +2898,7 @@ const I18N = {
     'nlp.issue': 'Edición #1 · muestra',
     'nlp.s1tag': 'La Evidencia',
     'nlp.s1h': 'Siete estudios convergen en un solo mecanismo',
-    'nlp.s1p1': 'Turquía, Nigeria, Harvard, Chile, Taipéi, Reino Unido, Sierra Leona. Distinta geografía, distinta población, distintos modelos — el mismo hallazgo: no es <em>el acceso</em> a la IA lo que decide entre aprendizaje duradero y desempeño hueco. Es el <em>diseño instruccional</em> y las barandillas.',
+    'nlp.s1p1': 'Turquía, Nigeria, Harvard, Chile, Taipéi, Reino Unido, Sierra Leona. Distinta geografía, distinta población, distintos modelos, el mismo hallazgo: no es <em>el acceso</em> a la IA lo que decide entre aprendizaje duradero y desempeño hueco. Es el <em>diseño instruccional</em> y las barandillas.',
     'nlp.s1p2': 'Taipéi es la prueba más nítida: cinco meses, diez escuelas, todos con el mismo tutor "aprobado". La única variable manipulada fue la secuencia adaptativa, invisible en cualquier checklist de compliance. Ganancia: <b>+0,15 SD</b> en el examen final <em>sin IA</em>. Sierra Leona (RCT preregistrado, 1.763 estudiantes, 48 aulas) apunta en la misma dirección: clases estructuradas con un tutor diseñado para coachear en vez de responder, <b>+0,258 SD</b> en matemática ajustando por la línea de base. Es un informe del propio desarrollador, sin revisión por pares.',
     'nlp.s1cite': 'Bastani et al. · De Simone et al. · Kestin et al. · Gallegos · Chung, Zhang, Kung, Bastani &amp; Bastani · LearnLM Team &amp; Eedi · DeepMind &amp; Fab AI (2025 a 2026)',
     'nlp.s2tag': 'Principio de Aprendizaje',
@@ -2717,8 +2906,8 @@ const I18N = {
     'nlp.s2p': 'La práctica de recuperación es más difícil que releer. El espaciado, más difícil que estudiar todo junto. Y producen mejor aprendizaje. Al evaluar una herramienta de IA, la pregunta es: ¿hace que <em>aprender se sienta más fácil</em>, o hace que <em>el aprendizaje ocurra</em>?',
     'nlp.quote': 'La memoria es el residuo del pensamiento.',
 
-    'part.eyebrow': 'Quiénes están construyendo esto',
-    'part.title': 'Una alianza.',
+    'part.eyebrow': 'Socios',
+    'part.title': 'Quiénes forman la red.',
     'part.lede': 'EvidencIA es una red de socios que aportan evidencia, alcance regional y conexión con quienes toman decisiones.',
     'part.g.wb': 'Convoca',
     'part.g.labs': 'Laboratorios de IA y tecnología',
@@ -2776,13 +2965,13 @@ const I18N = {
 
     'foot.about': 'Red latinoamericana de IA y ciencia del aprendizaje. Una alianza convocada por el Banco Mundial con Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, el Tec de Monterrey, la UPC, la Universidad de Lima y la Universidad de San Andrés.',
     'foot.explore': 'Explorar',
-    'foot.l1': 'El problema', 'foot.l2': 'Qué construimos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Socios',
+    'foot.l1': 'Lo que sabemos', 'foot.l2': 'Qué construimos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Socios',
     'foot.join': 'Súmate',
     'foot.j1': 'Newsletter', 'foot.j2': 'Ser socio', 'foot.j3': 'Proponer un seminario',
     'foot.contact': 'Contacto',
     'foot.lang': 'Idiomas: ES · EN · PT · FR',
     'foot.copy': '© 2026 EvidencIA. Una red en construcción.',
-    'foot.tagline': 'Evidencia, no ruido.',
+    'foot.tagline': 'Convocada por el Banco Mundial.',
 
     'status.nl.success': '¡Listo! Te suscribimos. Revisa tu correo para confirmar.',
     'status.nl.error': 'No pudimos enviar el formulario. Prueba de nuevo o escríbenos a ' + CONTACT_EMAIL,
@@ -2794,7 +2983,7 @@ const I18N = {
   },
 
   en: {
-    'nav.problem': 'The problem',
+    'nav.problem': 'What we know',
     'nav.building': 'What we build',
     'nav.events': 'Conversations',
     'nav.newsletter': 'Newsletter',
@@ -2804,9 +2993,9 @@ const I18N = {
     'nav.join': 'Join',
 
     'hero.eyebrow': 'The Latin American Network on AI and Learning',
-    'hero.h1a': 'The knowledge exists.',
-    'hero.h1b': 'The space where it meets, still does not.',
-    'hero.lede': 'EvidencIA is the network connecting researchers, ministries, universities and edtech companies around the question that matters most: what actually helps people learn, and what merely makes things look easier?',
+    'hero.h1a': 'Which AI helps students learn,',
+    'hero.h1b': 'and under what conditions.',
+    'hero.lede': 'EvidencIA is the Latin American network that brings researchers, governments, universities, technology companies and schools together to answer that question with evidence.',
     'hero.cta1': 'Subscribe to the newsletter',
     'hero.cta2': 'Become a partner',
     'hero.stat0': 'documents on AI, education and the science of learning',
@@ -2827,10 +3016,10 @@ const I18N = {
     'prob.fails.c1': 'When the AI answers for the student, no cognitive residue remains. Feeling like you\'re learning is not the same as learning.',
     'prob.fails.c2': 'When students prefer the tool that demands the least effort, they end up choosing exactly the one that undermines learning.',
     'prob.fails.c3': 'When the fluency of the moment is mistaken for mastery, learning fades as soon as access is removed.',
-    'prob.pull': 'The question is not <em>whether</em> AI will change education. It is whether the leaders making decisions will have the evidence they need to make that change serve learning — not just performance.',
+    'prob.pull': 'The question is not <em>whether</em> AI will change education. It is whether the leaders making decisions will have the evidence they need to make that change serve learning, not just performance.',
 
     'build.eyebrow': 'What we build',
-    'build.title': 'Three formats. One underlying question.',
+    'build.title': 'Newsletter, seminars and community.',
     'build.lede': 'Everything we produce passes through the same filter: does this help students build real learning, or does it just make things seem easier?',
     'build.p1.h': 'Newsletter',
     'build.p1.p': 'What works: evidence from rigorous experiments. What we know: applied learning science. What countries are doing: real policies in motion. Curated by the network partners.',
@@ -2839,7 +3028,7 @@ const I18N = {
     'build.p2.p': 'Conversations worth having. Researchers from Harvard, Stanford, UCLA. Teams behind the RCTs in Ecuador, Nigeria, Ghana. Ministries from Chile, Brazil, El Salvador, Uruguay.',
     'build.p2.tag': 'Live',
     'build.p3.h': 'EvidencIA community',
-    'build.p3.p': 'A WhatsApp group where researchers, ministries, and practitioners from across the region trade evidence on AI and learning in real time — no filters. <a href="https://wa.me/51944571205?text=Hi%20Gabriela%2C%20I%27d%20like%20to%20join%20the%20EvidencIA%20WhatsApp%20group" target="_blank" rel="noopener">Message Gabriela to join the group →</a>',
+    'build.p3.p': 'A WhatsApp group where researchers, ministries, and practitioners from across the region trade evidence on AI and learning in real time, no filters. <a href="https://wa.me/51944571205?text=Hi%20Gabriela%2C%20I%27d%20like%20to%20join%20the%20EvidencIA%20WhatsApp%20group" target="_blank" rel="noopener">Message Gabriela to join the group →</a>',
     'build.p3.tag': 'WhatsApp',
 
     'sd.eyebrow': 'EvidencIA Smackdowns',
@@ -2853,9 +3042,9 @@ const I18N = {
 
     'init.eyebrow': 'Initiatives',
     'init.title': 'Programs in motion across the region.',
-    'init.lede': 'Cases network partners are already building — to learn from, adapt, and share.',
+    'init.lede': 'Cases network partners are already building, to learn from, adapt, and share.',
     'init.emc.tag': 'Peru · Secondary education',
-    'init.emc.desc': 'AI-powered career guidance and math tutoring for 5th-year students in Lima. Two tools in a pilot with a built-in evaluation across 110 public schools — with DRELM, uDocz, UPC and the World Bank. Launch: March 16, 2026.',
+    'init.emc.desc': 'AI-powered career guidance and math tutoring for 5th-year students in Lima. Two tools in a pilot with a built-in evaluation across 110 public schools, with DRELM, uDocz, UPC and the World Bank. Launch: March 16, 2026.',
     'init.emc.link': 'Learn about the initiative',
     'init.dl.tag': 'LAC · School principals',
     'init.dl.desc': 'An AI method that frees school principals from paperwork hours and returns them to pedagogical leadership.',
@@ -2874,7 +3063,7 @@ const I18N = {
     'init.sv.link': 'Explore the initiative',
 
     'conv.eyebrow': 'Conversations',
-    'conv.title': 'Where evidence enters the debate.',
+    'conv.title': 'The network’s public conversations.',
     'conv.lede': 'Researchers, ministries and practitioners in public dialogue.',
     'conv.ph.eyebrow': 'Coming soon',
     'conv.ph.h': 'We\'re finalizing the agenda for the first conversation.',
@@ -2882,7 +3071,7 @@ const I18N = {
     'conv.ph.cta': 'Subscribe to the newsletter',
     'conv.ev1.kicker': 'Pre-launch · Lima',
     'conv.ev1.title': 'The future of education in the age of AI',
-    'conv.ev1.desc': 'The first EvidencIA conversation in Lima, ahead of the network\'s formal launch. A panel of six voices from Peru\'s ecosystem — research, private sector and public policy at the same table.',
+    'conv.ev1.desc': 'The first EvidencIA conversation in Lima, ahead of the network\'s formal launch. A panel of six voices from Peru\'s ecosystem, research, private sector and public policy at the same table.',
     'conv.ev1.when.lbl': 'When',
     'conv.ev1.when.val': 'Monday, 31 August 2026 · 5:00 pm',
     'conv.ev1.where.lbl': 'Where',
@@ -2895,13 +3084,13 @@ const I18N = {
     'nlp.ed1.num': 'Issue 01',
     'nlp.ed1.tag': 'Labor market',
     'nlp.ed1.title': 'University graduates: an early warning of the employment crisis',
-    'nlp.ed1.dek': 'Recent graduates are the AI labor-shift\'s patient zero. A structural changing of the guard — not a rough patch.',
+    'nlp.ed1.dek': 'Recent graduates are the AI labor-shift\'s patient zero. A structural changing of the guard, not a rough patch.',
     'nlp.ed1.stat.eyebrow': 'The figure',
     'nlp.ed1.stat.lbl': 'Employability of 22–25-year-olds in exposed sectors',
     'nlp.ed2.num': 'Issue 02',
     'nlp.ed2.tag': 'Professions',
     'nlp.ed2.title': 'Professions at the algorithmic crossroads',
-    'nlp.ed2.dek': 'AI targets mental work. Two labor markets opening in opposite directions — displacement vs. augmentation.',
+    'nlp.ed2.dek': 'AI targets mental work. Two labor markets opening in opposite directions, displacement vs. augmentation.',
     'nlp.ed2.stat.a': 'Displacement',
     'nlp.ed2.stat.b': 'Augmentation',
     'nlp.ed.read': 'Read the issue',
@@ -2909,17 +3098,17 @@ const I18N = {
     'nav.publications': 'Publications',
     'pub.eyebrow': 'Network publications',
     'pub.title': 'Original research at a strict bar.',
-    'pub.lede': 'Papers, syntheses and meta-analyses produced by the network\'s partners. Original contributions to the regional conversation — different in kind from the third-party curation that lives in the <a href="#evidencia">evidence base</a>.',
+    'pub.lede': 'Papers, syntheses and meta-analyses produced by the network\'s partners. Original contributions to the regional conversation, different in kind from the third-party curation that lives in the <a href="#evidencia">evidence base</a>.',
     'pub.p1.kicker': 'Background paper · World Development Report 2026',
     'pub.p1.title': 'Can EdTech Close Learning Gaps?',
     'pub.p1.byline': 'Alegría Burneo Terán · Lelys Dinarte-Diaz · Carolina Lopez · Ezequiel Molina',
     'pub.p1.hook': 'Meta-analysis of <strong>191 effect sizes from 14 studies in ten economies</strong> that survive a strict filter: pure control group, attrition below 30%, validated instruments. Of 4,117 records screened, only those 14 clear the bar, <strong>none in a low-income country</strong>.',
-    'pub.p1.f1': '<strong>+0.125 SD</strong> — pooled effect for adaptive and AI-enabled tools, above the 0.10 SD median for RCT-evaluated education interventions.',
+    'pub.p1.f1': '<strong>+0.125 SD</strong>, pooled effect for adaptive and AI-enabled tools, above the 0.10 SD median for RCT-evaluated education interventions.',
     'pub.p1.f2': '<strong>Generative AI has not outperformed</strong> the adaptive software it replaces: +0.022 SD (SE 0.075). Only 3 studies evaluate generative tools.',
     'pub.p1.f3': '<strong>0 of 14 studies in low-income countries</strong>; only 2 report comparable costs: the "personalisation at a fraction of the cost of tutoring" claim has almost never been measured alongside the effect it means to justify.',
     'pub.p1.cta.paper': 'Read the paper',
     'pub.p1.cta.nb': 'Interrogate the evidence with NotebookLM',
-    'pub.p1.fine': 'The search closed in May 2026; later work is not included. Context: the paper was prepared as a background paper for the <em>World Development Report 2026 — The Promise of Artificial Intelligence</em>.',
+    'pub.p1.fine': 'The search closed in May 2026; later work is not included. Context: the paper was prepared as a background paper for the <em>World Development Report 2026, The Promise of Artificial Intelligence</em>.',
     'pub.p2.kicker': 'Policy Research Working Paper 11476 · World Bank, October 2026',
     'pub.p2.hook': 'Randomized trial with <strong>1,269 sixth-grade teachers in 390 public schools in Lima</strong>. A one-day training, a Copilot license, and eight months of WhatsApp follow-up sharply raise AI adoption, but <strong>save no time on any of seven core tasks</strong>.',
     'pub.p2.f1': '<strong>Better prompts:</strong> +0.29 points on a 5-point rubric built from the training and +0.38 on an independently designed one, both blind-graded. The skill goes beyond what was taught.',
@@ -2967,12 +3156,12 @@ const I18N = {
     'res.blogs.hide': 'Hide the blogs',
     'res.cat.all': 'All',
     'res.cat.guides': 'The landscape',
-    'res.cat.works': 'AI tutoring — RCTs',
+    'res.cat.works': 'AI tutoring, RCTs',
     'res.cat.fails': 'AI in the wild',
     'res.cat.digital': 'Digital skills',
     'res.cat.blogs': 'Blogs and essays',
     'res.ev.landscape.title': 'Frameworks, guides and reference publications.',
-    'res.ev.landscape.lead': 'Frameworks, guides, and programmatic evidence that <em>orient decisions across ministries, universities, and systems</em>. The World Bank AI Revolution series — read in 213 countries in Spanish, English, Portuguese, and Bulgarian — is the point of departure. Digital-skills studies are folded in because the AI-in-education debate can\'t be read without the human-capital map.',
+    'res.ev.landscape.lead': 'Frameworks, guides, and programmatic evidence that <em>orient decisions across ministries, universities, and systems</em>. The World Bank AI Revolution series, read in 213 countries in Spanish, English, Portuguese, and Bulgarian, is the point of departure. Digital-skills studies are folded in because the AI-in-education debate can\'t be read without the human-capital map.',
     'res.ev.tutoring.title': 'When instructional design guides the conversation, learning sticks.',
     'res.ev.tutoring.lead': 'Seven randomized trials across four continents point to the same mechanism. <em>Nigeria +0.238 SD</em> in English in six weeks. <em>Sierra Leone +0.258 SD</em> in math after adjusting for baseline, in a report written by the developer itself. <em>Harvard</em>: in a randomized crossover, students learned more with the AI tutor, in less time, than with in-class active learning: 0.63 SD on the immediate post-test. <em>Taipei</em> isolates the sharpest variable: same guardrailed tutor, only adaptive problem sequencing differs, +0.15 SD on the no-AI final exam. <em>UK (LearnLM + Eedi)</em>: expert tutors approved 76% of the model\'s messages with zero or minimal edits. <em>Chile (Gallegos)</em>: guidance on learning-oriented use raised final-exam scores by 0.22 SD; encouraging adoption alone did nothing. And in <em>Turkey</em>, the guardrailed arm of Bastani\'s own study erases the negative transfer of the free-access arm, though it does not raise exam scores either: same study, same students; design changed the outcome.',
     'res.ev.wild.title': 'When AI enters without guardrails, performance goes up and learning goes down.',
@@ -2982,11 +3171,57 @@ const I18N = {
 
     'epi.quote': 'Memory is the residue of thought.',
     'epi.role': 'cognitive scientist',
-    'epi.gloss': 'If a tool does the thinking for the student, no residue remains. No learning remains. EvidencIA exists to defend that distinction — at regional scale, with evidence.',
+    'epi.gloss': 'If a tool does the thinking for the student, no residue remains. No learning remains. EvidencIA exists to defend that distinction, at regional scale, with evidence.',
     'epi.recent': '→ His most recent reflection on AI in classrooms (August 2026)',
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'map.dl': 'School leaders',
+    'map.aula': 'Teachers',
+    'map.emc': 'Students',
+    'map.sv': 'Whole systems',
+    'map.ev': 'The evidence',
+    'map.ev.name': 'Evidence base',
+    'know.eyebrow': 'What we know so far',
+    'know.title': 'AI can help or harm learning. The design decides which.',
+    'know.p1': 'In Turkey, high school students given free access to GPT-4 scored 17 percent lower on an exam taken without it; a version with guardrails removed the harm but produced no gain. When guidance is built in, results turn positive: university students in Chile told how to use AI as a tutor gained 0.22 standard deviations (SD) on the final exam, and lower secondary students in Sierra Leone gained 0.26 SD in math with lessons on Gemini’s guided mode.',
+    'know.p2': 'On average, our background paper for the WDR 2026 finds that adaptive and AI-enabled tools raise learning by 0.125 SD across 14 randomized trials, and that, so far, the trials do not show generative AI doing better than the adaptive software that came before it.',
+    'know.chart.h': 'Average effect on learning, by design (SD)',
+    'know.g1': 'Free use of a general chatbot',
+    'know.g2': 'A chatbot that only withholds the answer',
+    'know.g3': 'Structure that teaches: a tutor, course tasks or a usage guide',
+    'know.r1': 'Schools · 3 trials',
+    'know.r2': 'Universities · 14 trials',
+    'know.r3': 'Schools · 1 trial',
+    'know.r4': 'Universities · 1 trial',
+    'know.r5': 'Schools · 10 trials',
+    'know.r6': 'Universities · 12 trials',
+    'know.v1': '−0.19',
+    'know.v2': '+0.16',
+    'know.v3': '−0.01',
+    'know.v4': '−0.07',
+    'know.v5': '+0.22',
+    'know.v6': '+0.37',
+    'know.chart.note': 'Guardrails stop the harm; structure brings the gains. Randomized trials of generative AI in the EvidencIA library, learning tested without AI, random-effects averages by arm, 16 October 2026. A pattern from few trials per cell, still to be confirmed.',
+    'know.bad': 'Left to itself',
+    'know.good': 'Guidance designed in',
+    'know.c1.b': '−17%',
+    'know.c1.s': 'exam score without AI',
+    'know.c1.e': 'Turkey · free access to GPT-4 in high school math',
+    'know.c2.b': '−20%',
+    'know.c2.s': 'monthly exams over six months',
+    'know.c2.e': 'China · 26,811 students using general AI apps, not randomized',
+    'know.c3.b': '0',
+    'know.c3.s': 'the harm is gone, but no gain',
+    'know.c3.e': 'Turkey · the same trial, a tutor with guardrails',
+    'know.c4.b': '+0.22 SD',
+    'know.c4.s': 'on the final exam',
+    'know.c4.e': 'Chile · 384 students told how to use it as a tutor',
+    'know.c5.b': '+0.26 SD',
+    'know.c5.s': 'in math',
+    'know.c5.e': 'Sierra Leone · eight weeks of lessons on a guided mode',
+    'know.note': 'Same technology in all five results. Each carries its own outcome measure: the directions compare, the sizes do not. Bastani et al. (2025); Strömberg, Lei and Wu (2026); Gallegos (2026); LearnLM Team and Fab AI (2026).',
+    'know.res': 'Research',
     'essay.net.h': 'What happens in the network',
     'essay.net.1': '<strong>We curate the evidence.</strong> More than 1,900 resources, classified by how much they can carry: rigorous studies, descriptive work and policy documents.',
     'essay.net.2': '<strong>We generate evidence together.</strong> Members run trials with schools and ministries. In Lima, Eligiendo Mi Camino reaches more than 100 public schools and 6,000 students; about 4,700 of them have an AI math tutor, evaluated with a randomized trial.',
@@ -3017,10 +3252,10 @@ const I18N = {
     'essay.p4': 'The question isn’t whether AI works. The same technology can double learning or hollow it out, and the difference is in the design, the teachers and the institutions. No single actor can answer that alone.',
 
     'nlp.eyebrow': 'What the newsletter looks like',
-    'nlp.title': 'Evidence, not noise.',
+    'nlp.title': 'Five sections, two minutes to read.',
     'nlp.h': 'The filter: learning science',
     'nlp.p1': 'It is not a catalog of tools. We don\'t recommend products. We evaluate design principles.',
-    'nlp.p2': 'It is not hype, and it is not fear. It is evidence — with its nuances and limits.',
+    'nlp.p2': 'It is not hype, and it is not fear. It is evidence, with its nuances and limits.',
     'nlp.p3': 'Designed so any educator, dean or decision-maker can read it in two minutes and walk away with something actionable.',
     'nlp.l1': '<b>The Evidence.</b> A rigorous study with clear implications.',
     'nlp.l2': '<b>Learning Principle.</b> A concept from cognitive science and how AI supports or violates it.',
@@ -3030,7 +3265,7 @@ const I18N = {
     'nlp.issue': 'Issue #1 · sample',
     'nlp.s1tag': 'The Evidence',
     'nlp.s1h': 'Seven studies converge on one mechanism',
-    'nlp.s1p1': 'Turkey, Nigeria, Harvard, Chile, Taipei, the UK, Sierra Leone. Different geographies, different populations, different models — same finding: it isn\'t <em>access</em> to AI that decides between durable learning and hollow performance. It\'s the <em>instructional design</em> and the guardrails.',
+    'nlp.s1p1': 'Turkey, Nigeria, Harvard, Chile, Taipei, the UK, Sierra Leone. Different geographies, different populations, different models, same finding: it isn\'t <em>access</em> to AI that decides between durable learning and hollow performance. It\'s the <em>instructional design</em> and the guardrails.',
     'nlp.s1p2': 'Taipei is the cleanest test: five months, ten schools, every student on the same "approved" tutor. The only manipulated variable was adaptive problem sequencing, invisible on any compliance checklist. Result: <b>+0.15 SD</b> on the final exam <em>without AI</em>. Sierra Leone (pre-registered RCT, 1,763 students, 48 classrooms) points the same way: structured lessons with a tutor built to coach rather than answer, <b>+0.258 SD</b> in math after adjusting for baseline. It is a report written by the developer, not peer reviewed.',
     'nlp.s1cite': 'Bastani et al. · De Simone et al. · Kestin et al. · Gallegos · Chung, Zhang, Kung, Bastani &amp; Bastani · LearnLM Team &amp; Eedi · DeepMind &amp; Fab AI (2025 to 2026)',
     'nlp.s2tag': 'Learning Principle',
@@ -3038,8 +3273,8 @@ const I18N = {
     'nlp.s2p': 'Retrieval practice is harder than re-reading. Spacing is harder than cramming. And both produce better learning. When evaluating an AI tool, the question is: does it make <em>learning feel easier</em>, or does it make <em>learning happen</em>?',
     'nlp.quote': 'Memory is the residue of thought.',
 
-    'part.eyebrow': 'Who is building this',
-    'part.title': 'An alliance.',
+    'part.eyebrow': 'Partners',
+    'part.title': 'Who is in the network.',
     'part.lede': 'EvidencIA is a network of partners contributing evidence, regional reach, and a direct line to decision-makers.',
     'part.g.wb': 'Convener',
     'part.g.labs': 'AI labs and technology',
@@ -3097,13 +3332,13 @@ const I18N = {
 
     'foot.about': 'The Latin American network on AI and the science of learning. An alliance convened by the World Bank with Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima and Universidad de San Andrés.',
     'foot.explore': 'Explore',
-    'foot.l1': 'The problem', 'foot.l2': 'What we build', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partners',
+    'foot.l1': 'What we know', 'foot.l2': 'What we build', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partners',
     'foot.join': 'Join',
     'foot.j1': 'Newsletter', 'foot.j2': 'Become a partner', 'foot.j3': 'Propose a seminar',
     'foot.contact': 'Contact',
     'foot.lang': 'Languages: ES · EN · PT · FR',
     'foot.copy': '© 2026 EvidencIA. A network in the making.',
-    'foot.tagline': 'Evidence, not noise.',
+    'foot.tagline': 'Convened by the World Bank.',
 
     'status.nl.success': 'You\'re in. Check your inbox to confirm.',
     'status.nl.error': 'Couldn\'t submit. Try again, or email ' + CONTACT_EMAIL,
@@ -3115,7 +3350,7 @@ const I18N = {
   },
 
   pt: {
-    'nav.problem': 'O problema',
+    'nav.problem': 'O que sabemos',
     'nav.building': 'O que construímos',
     'nav.events': 'Conversas',
     'nav.newsletter': 'Newsletter',
@@ -3125,9 +3360,9 @@ const I18N = {
     'nav.join': 'Junte-se',
 
     'hero.eyebrow': 'A Rede Latino-Americana de IA e Aprendizagem',
-    'hero.h1a': 'O conhecimento existe.',
-    'hero.h1b': 'O espaço onde ele se encontra, ainda não.',
-    'hero.lede': 'A EvidencIA é a rede que conecta pesquisadores, ministérios, universidades e empresas de edtech em torno da pergunta que mais importa: o que de fato ajuda a aprender, e o que apenas faz com que as coisas pareçam mais fáceis?',
+    'hero.h1a': 'Que IA ajuda a aprender,',
+    'hero.h1b': 'e em que condições.',
+    'hero.lede': 'A EvidencIA é a rede latino-americana que reúne pesquisadores, governos, universidades, empresas de tecnologia e escolas para responder a essa pergunta com evidência.',
     'hero.cta1': 'Assine a newsletter',
     'hero.cta2': 'Torne-se parceiro',
     'hero.stat0': 'documentos sobre IA, educação e ciência da aprendizagem',
@@ -3148,10 +3383,10 @@ const I18N = {
     'prob.fails.c1': 'Quando a IA responde pelo estudante, não fica resíduo cognitivo. Sentir que se está aprendendo não é o mesmo que aprender.',
     'prob.fails.c2': 'Quando os estudantes preferem a ferramenta que exige menos esforço, acabam escolhendo justamente a que mina a aprendizagem.',
     'prob.fails.c3': 'Quando a fluência do momento é confundida com domínio, a aprendizagem desaparece assim que o acesso é retirado.',
-    'prob.pull': 'A pergunta não é <em>se</em> a IA mudará a educação. É se os líderes que tomam decisões terão a evidência necessária para que essa mudança sirva à aprendizagem — e não apenas ao desempenho.',
+    'prob.pull': 'A pergunta não é <em>se</em> a IA mudará a educação. É se os líderes que tomam decisões terão a evidência necessária para que essa mudança sirva à aprendizagem, e não apenas ao desempenho.',
 
     'build.eyebrow': 'O que construímos',
-    'build.title': 'Três formatos. Uma única pergunta de fundo.',
+    'build.title': 'Newsletter, seminários e comunidade.',
     'build.lede': 'Tudo o que produzimos passa pelo mesmo filtro: isto ajuda os estudantes a construir aprendizagem real, ou apenas faz com que as coisas pareçam mais fáceis?',
     'build.p1.h': 'Newsletter',
     'build.p1.p': 'O que funciona: evidência de experimentos rigorosos. O que sabemos: ciência da aprendizagem aplicada. O que os países estão fazendo: políticas reais em curso. Curada pelos parceiros da rede.',
@@ -3160,7 +3395,7 @@ const I18N = {
     'build.p2.p': 'Conversas que valem a pena. Pesquisadores de Harvard, Stanford, UCLA. As equipes por trás dos RCTs no Equador, Nigéria, Gana. Ministérios do Chile, Brasil, El Salvador, Uruguai.',
     'build.p2.tag': 'Ao vivo',
     'build.p3.h': 'Comunidade EvidencIA',
-    'build.p3.p': 'Um grupo de WhatsApp onde pesquisadores, ministérios e praticantes da região trocam evidência sobre IA e aprendizagem em tempo real — sem filtros. <a href="https://wa.me/51944571205?text=Ol%C3%A1%20Gabriela%2C%20quero%20entrar%20no%20grupo%20de%20WhatsApp%20da%20EvidencIA" target="_blank" rel="noopener">Escreva à Gabriela para entrar no grupo →</a>',
+    'build.p3.p': 'Um grupo de WhatsApp onde pesquisadores, ministérios e praticantes da região trocam evidência sobre IA e aprendizagem em tempo real, sem filtros. <a href="https://wa.me/51944571205?text=Ol%C3%A1%20Gabriela%2C%20quero%20entrar%20no%20grupo%20de%20WhatsApp%20da%20EvidencIA" target="_blank" rel="noopener">Escreva à Gabriela para entrar no grupo →</a>',
     'build.p3.tag': 'WhatsApp',
 
     'sd.eyebrow': 'EvidencIA Smackdowns',
@@ -3174,9 +3409,9 @@ const I18N = {
 
     'init.eyebrow': 'Iniciativas',
     'init.title': 'Programas em curso na região.',
-    'init.lede': 'Casos que os parceiros da rede já estão construindo — para aprender, adaptar e compartilhar.',
+    'init.lede': 'Casos que os parceiros da rede já estão construindo, para aprender, adaptar e compartilhar.',
     'init.emc.tag': 'Peru · Ensino médio',
-    'init.emc.desc': 'Orientação vocacional e tutoria de matemática com IA para o 5º ano em Lima. Duas ferramentas em um piloto com avaliação integrada em 110 escolas públicas — com DRELM, uDocz, UPC e o Banco Mundial. Lançamento: 16 de março de 2026.',
+    'init.emc.desc': 'Orientação vocacional e tutoria de matemática com IA para o 5º ano em Lima. Duas ferramentas em um piloto com avaliação integrada em 110 escolas públicas, com DRELM, uDocz, UPC e o Banco Mundial. Lançamento: 16 de março de 2026.',
     'init.emc.link': 'Conheça a iniciativa',
     'init.dl.tag': 'LAC · Diretores escolares',
     'init.dl.desc': 'O método de IA que libera os diretores escolares de horas de papelada e as devolve à liderança pedagógica.',
@@ -3195,7 +3430,7 @@ const I18N = {
     'init.sv.link': 'Conheça a iniciativa',
 
     'conv.eyebrow': 'Conversas',
-    'conv.title': 'Onde a evidência entra em debate.',
+    'conv.title': 'Encontros públicos da rede.',
     'conv.lede': 'Pesquisadores, ministérios e praticantes em diálogo público.',
     'conv.ph.eyebrow': 'Em breve',
     'conv.ph.h': 'Estamos fechando a agenda da primeira conversa.',
@@ -3203,7 +3438,7 @@ const I18N = {
     'conv.ph.cta': 'Assine a newsletter',
     'conv.ev1.kicker': 'Pré-lançamento · Lima',
     'conv.ev1.title': 'O futuro da educação na era da IA',
-    'conv.ev1.desc': 'Primeira conversa da EvidencIA em Lima, antes do lançamento formal da rede. Um painel de seis vozes do ecossistema peruano — pesquisa, setor privado e política pública na mesma mesa.',
+    'conv.ev1.desc': 'Primeira conversa da EvidencIA em Lima, antes do lançamento formal da rede. Um painel de seis vozes do ecossistema peruano, pesquisa, setor privado e política pública na mesma mesa.',
     'conv.ev1.when.lbl': 'Quando',
     'conv.ev1.when.val': 'Segunda, 31 de agosto de 2026 · 17h00',
     'conv.ev1.where.lbl': 'Onde',
@@ -3216,13 +3451,13 @@ const I18N = {
     'nlp.ed1.num': 'Edição 01',
     'nlp.ed1.tag': 'Mercado de trabalho',
     'nlp.ed1.title': 'Recém-formados universitários: alerta antecipado da crise do emprego',
-    'nlp.ed1.dek': 'Os recém-formados são o paciente zero da transformação do trabalho pela IA. Uma troca de guarda estrutural — não uma má fase.',
+    'nlp.ed1.dek': 'Os recém-formados são o paciente zero da transformação do trabalho pela IA. Uma troca de guarda estrutural, não uma má fase.',
     'nlp.ed1.stat.eyebrow': 'O número',
     'nlp.ed1.stat.lbl': 'Empregabilidade de jovens 22–25 em setores expostos',
     'nlp.ed2.num': 'Edição 02',
     'nlp.ed2.tag': 'Profissões',
     'nlp.ed2.title': 'Profissões na encruzilhada algorítmica',
-    'nlp.ed2.dek': 'A IA aponta ao trabalho mental. Dois mercados abrindo em direções opostas — deslocamento vs. aumentação.',
+    'nlp.ed2.dek': 'A IA aponta ao trabalho mental. Dois mercados abrindo em direções opostas, deslocamento vs. aumentação.',
     'nlp.ed2.stat.a': 'Deslocamento',
     'nlp.ed2.stat.b': 'Aumentação',
     'nlp.ed.read': 'Ler a edição',
@@ -3230,17 +3465,17 @@ const I18N = {
     'nav.publications': 'Publicações',
     'pub.eyebrow': 'Publicações da rede',
     'pub.title': 'Pesquisa própria com padrão de rigor.',
-    'pub.lede': 'Artigos, sínteses e meta-análises produzidos pelos parceiros da rede. Contribuição própria à conversa regional — distinta em categoria da curadoria de terceiros que vive na <a href="#evidencia">Base de evidência</a>.',
+    'pub.lede': 'Artigos, sínteses e meta-análises produzidos pelos parceiros da rede. Contribuição própria à conversa regional, distinta em categoria da curadoria de terceiros que vive na <a href="#evidencia">Base de evidência</a>.',
     'pub.p1.kicker': 'Documento de referência · Relatório sobre o Desenvolvimento Mundial 2026',
     'pub.p1.title': 'A EdTech pode fechar as brechas de aprendizagem?',
     'pub.p1.byline': 'Alegría Burneo Terán · Lelys Dinarte-Diaz · Carolina Lopez · Ezequiel Molina',
     'pub.p1.hook': 'Meta-análise de <strong>191 tamanhos de efeito de 14 estudos em dez economias</strong> que sobrevivem a um filtro rigoroso: grupo de controle puro, atrição abaixo de 30%, instrumentos validados. Dos 4.117 registros revisados, apenas esses 14 passam, <strong>nenhum em país de baixa renda</strong>.',
-    'pub.p1.f1': '<strong>+0,125 SD</strong> — efeito pooled de ferramentas adaptativas e de IA, acima da mediana de 0,10 SD para intervenções educacionais avaliadas por RCT.',
+    'pub.p1.f1': '<strong>+0,125 SD</strong>, efeito pooled de ferramentas adaptativas e de IA, acima da mediana de 0,10 SD para intervenções educacionais avaliadas por RCT.',
     'pub.p1.f2': '<strong>A IA generativa não superou</strong> o software adaptativo que substitui: +0,022 SD (SE 0,075). Apenas 3 estudos avaliam ferramentas generativas.',
     'pub.p1.f3': '<strong>0 de 14 estudos em países de baixa renda</strong>; só 2 reportam custos comparáveis: a promessa de "personalização a uma fração do custo da tutoria" quase nunca foi medida junto ao efeito que pretende justificar.',
     'pub.p1.cta.paper': 'Ler o artigo',
     'pub.p1.cta.nb': 'Interrogar a evidência com NotebookLM',
-    'pub.p1.fine': 'A busca encerrou em maio de 2026; trabalhos posteriores não estão incluídos. Contexto: o artigo foi preparado como documento de referência para o <em>Relatório sobre o Desenvolvimento Mundial 2026 — A promessa da inteligência artificial</em>.',
+    'pub.p1.fine': 'A busca encerrou em maio de 2026; trabalhos posteriores não estão incluídos. Contexto: o artigo foi preparado como documento de referência para o <em>Relatório sobre o Desenvolvimento Mundial 2026, A promessa da inteligência artificial</em>.',
     'pub.p2.kicker': 'Policy Research Working Paper 11476 · Banco Mundial, outubro de 2026',
     'pub.p2.hook': 'Ensaio randomizado com <strong>1.269 professores do 6º ano em 390 escolas públicas de Lima</strong>. Um dia de capacitação, uma licença do Copilot e oito meses de acompanhamento por WhatsApp elevam fortemente o uso da IA, mas <strong>não economizam tempo em nenhuma de sete tarefas centrais</strong>.',
     'pub.p2.f1': '<strong>Prompts melhores:</strong> +0,29 ponto numa rubrica de 5 pontos baseada na capacitação e +0,38 em outra desenhada de forma independente, ambas avaliadas às cegas. A habilidade vai além do que foi ensinado.',
@@ -3288,12 +3523,12 @@ const I18N = {
     'res.blogs.hide': 'Ocultar os blogs',
     'res.cat.all': 'Tudo',
     'res.cat.guides': 'O cenário',
-    'res.cat.works': 'Tutoria com IA — RCTs',
+    'res.cat.works': 'Tutoria com IA, RCTs',
     'res.cat.fails': 'IA à solta',
     'res.cat.digital': 'Habilidades digitais',
     'res.cat.blogs': 'Blogs e ensaios',
     'res.ev.landscape.title': 'Marcos, guias e publicações de referência.',
-    'res.ev.landscape.lead': 'Marcos, guias e evidência programática que <em>orientam decisões de ministérios, universidades e sistemas</em>. A série AI Revolution do Banco Mundial — lida em 213 países em espanhol, inglês, português e búlgaro — é o ponto de partida. Também entram os estudos de habilidades digitais, porque o debate sobre IA na educação não se lê sem o mapa do capital humano digital.',
+    'res.ev.landscape.lead': 'Marcos, guias e evidência programática que <em>orientam decisões de ministérios, universidades e sistemas</em>. A série AI Revolution do Banco Mundial, lida em 213 países em espanhol, inglês, português e búlgaro, é o ponto de partida. Também entram os estudos de habilidades digitais, porque o debate sobre IA na educação não se lê sem o mapa do capital humano digital.',
     'res.ev.tutoring.title': 'Quando o desenho instrucional guia a conversa, a aprendizagem se sustenta.',
     'res.ev.tutoring.lead': 'Sete ensaios aleatorizados em quatro continentes apontam ao mesmo mecanismo. <em>Nigéria +0,238 DP</em> em inglês em seis semanas. <em>Serra Leoa +0,258 DP</em> em matemática ajustando pela linha de base, em um relatório escrito pelo próprio desenvolvedor. <em>Harvard</em>: em um desenho cruzado aleatorizado, os estudantes aprenderam mais com o tutor de IA, em menos tempo, do que com a aula ativa: 0,63 DP na prova imediata. <em>Taipé</em> isola a variável mais fina: mesmo tutor guardrailed, só difere o sequenciamento adaptativo de problemas, +0,15 DP no exame sem IA. <em>Reino Unido (LearnLM + Eedi)</em>: os tutores especialistas aprovaram 76% das mensagens do modelo com zero ou mínima edição. <em>Chile (Gallegos)</em>: a orientação sobre uso voltado à aprendizagem elevou o exame final em 0,22 DP; incentivar a adoção sozinha não fez nada. E na <em>Turquia</em>, o braço guardrailed do próprio Bastani apaga o negative transfer do braço livre, embora também não melhore o exame: mesmo estudo, mesmos alunos; o desenho mudou o resultado.',
     'res.ev.wild.title': 'Quando a IA entra sem grades, o desempenho sobe e a aprendizagem cai.',
@@ -3303,11 +3538,57 @@ const I18N = {
 
     'epi.quote': 'A memória é o resíduo do pensamento.',
     'epi.role': 'cientista cognitivo',
-    'epi.gloss': 'Se uma ferramenta pensa pelo estudante, não resta resíduo. Não resta aprendizagem. A EvidencIA existe para defender essa distinção — em escala regional, com evidências.',
+    'epi.gloss': 'Se uma ferramenta pensa pelo estudante, não resta resíduo. Não resta aprendizagem. A EvidencIA existe para defender essa distinção, em escala regional, com evidências.',
     'epi.recent': '→ Sua reflexão mais recente sobre IA em salas de aula (agosto 2026)',
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'map.dl': 'Diretores escolares',
+    'map.aula': 'Professores',
+    'map.emc': 'Estudantes',
+    'map.sv': 'Sistemas educacionais',
+    'map.ev': 'A evidência',
+    'map.ev.name': 'Base de evidência',
+    'know.eyebrow': 'O que sabemos até agora',
+    'know.title': 'A IA pode ajudar ou prejudicar a aprendizagem. O desenho decide qual.',
+    'know.p1': 'Na Turquia, estudantes do ensino médio com acesso livre ao GPT-4 tiraram notas 17 % menores em uma prova feita sem a ferramenta; uma versão com salvaguardas eliminou o dano, mas não trouxe ganhos. Quando a orientação vem incorporada, os resultados ficam positivos: universitários no Chile orientados a usar a IA como tutor ganharam 0,22 desvio padrão (DP) na prova final, e estudantes dos anos finais do fundamental em Serra Leoa ganharam 0,26 DP em matemática com aulas no modo guiado do Gemini.',
+    'know.p2': 'Em média, nosso documento de referência para o Relatório sobre o Desenvolvimento Mundial 2026 conclui que as ferramentas adaptativas e com IA melhoram a aprendizagem em 0,125 DP em 14 ensaios randomizados e que, até agora, os ensaios não mostram a IA generativa superando o software adaptativo que veio antes.',
+    'know.chart.h': 'Efeito médio na aprendizagem, segundo o desenho (DP)',
+    'know.g1': 'Uso livre de um chatbot geral',
+    'know.g2': 'Um chatbot que apenas se recusa a dar a resposta',
+    'know.g3': 'Estrutura que ensina: um tutor, tarefas do curso ou um guia de uso',
+    'know.r1': 'Escolas · 3 ensaios',
+    'know.r2': 'Universidades · 14 ensaios',
+    'know.r3': 'Escolas · 1 ensaio',
+    'know.r4': 'Universidades · 1 ensaio',
+    'know.r5': 'Escolas · 10 ensaios',
+    'know.r6': 'Universidades · 12 ensaios',
+    'know.v1': '−0,19',
+    'know.v2': '+0,16',
+    'know.v3': '−0,01',
+    'know.v4': '−0,07',
+    'know.v5': '+0,22',
+    'know.v6': '+0,37',
+    'know.chart.note': 'As salvaguardas freiam o dano; a estrutura traz os ganhos. Ensaios randomizados de IA generativa da base da EvidencIA, com aprendizagem medida sem IA, médias de efeitos aleatórios por grupo, 16 de outubro de 2026. Um padrão com poucos ensaios por célula, ainda a confirmar.',
+    'know.bad': 'Sem orientação',
+    'know.good': 'Com orientação incorporada',
+    'know.c1.b': '−17%',
+    'know.c1.s': 'em uma prova sem IA',
+    'know.c1.e': 'Turquia · acesso livre ao GPT-4 em matemática do ensino médio',
+    'know.c2.b': '−20%',
+    'know.c2.s': 'nas provas mensais em seis meses',
+    'know.c2.e': 'China · 26.811 estudantes usando apps gerais de IA, sem randomização',
+    'know.c3.b': '0',
+    'know.c3.s': 'o dano some, mas sem ganho',
+    'know.c3.e': 'Turquia · o mesmo ensaio, um tutor com salvaguardas',
+    'know.c4.b': '+0,22 DP',
+    'know.c4.s': 'na prova final',
+    'know.c4.e': 'Chile · 384 estudantes orientados a usá-la como tutor',
+    'know.c5.b': '+0,26 DP',
+    'know.c5.s': 'em matemática',
+    'know.c5.e': 'Serra Leoa · oito semanas de aulas em um modo guiado',
+    'know.note': 'A mesma tecnologia nos cinco resultados. Cada um tem sua própria medida: as direções se comparam, os tamanhos não. Bastani et al. (2025); Strömberg, Lei e Wu (2026); Gallegos (2026); LearnLM Team e Fab AI (2026).',
+    'know.res': 'Pesquisa',
     'essay.net.h': 'O que acontece na rede',
     'essay.net.1': '<strong>Fazemos a curadoria da evidência.</strong> Mais de 1.900 documentos, classificados pelo peso que podem sustentar: estudos rigorosos, trabalhos descritivos e documentos de política.',
     'essay.net.2': '<strong>Geramos evidência juntos.</strong> Os membros fazem ensaios com escolas e ministérios. Em Lima, o Eligiendo Mi Camino chega a mais de 100 escolas públicas e 6.000 estudantes; cerca de 4.700 deles têm um tutor de matemática com IA, avaliado com um ensaio randomizado.',
@@ -3338,10 +3619,10 @@ const I18N = {
     'essay.p4': 'A pergunta não é se a IA funciona. A mesma tecnologia pode dobrar a aprendizagem ou esvaziá-la, e a diferença está no desenho, nos professores e nas instituições. Nenhum ator consegue responder sozinho.',
 
     'nlp.eyebrow': 'Como é a newsletter',
-    'nlp.title': 'Evidência, não ruído.',
+    'nlp.title': 'Cinco seções, dois minutos de leitura.',
     'nlp.h': 'O filtro: ciência da aprendizagem',
     'nlp.p1': 'Não é um catálogo de ferramentas. Não recomendamos produtos. Avaliamos princípios de design.',
-    'nlp.p2': 'Não é hype nem medo. É evidência — com suas nuances e limites.',
+    'nlp.p2': 'Não é hype nem medo. É evidência, com suas nuances e limites.',
     'nlp.p3': 'Desenhada para que qualquer educador, decano ou tomador de decisão possa lê-la em dois minutos e sair com algo acionável.',
     'nlp.l1': '<b>A Evidência.</b> Um estudo rigoroso com implicações claras.',
     'nlp.l2': '<b>Princípio de Aprendizagem.</b> Um conceito da ciência cognitiva e como a IA o apoia ou o viola.',
@@ -3351,7 +3632,7 @@ const I18N = {
     'nlp.issue': 'Edição #1 · amostra',
     'nlp.s1tag': 'A Evidência',
     'nlp.s1h': 'Sete estudos convergem em um só mecanismo',
-    'nlp.s1p1': 'Turquia, Nigéria, Harvard, Chile, Taipé, Reino Unido, Serra Leoa. Geografias diferentes, populações diferentes, modelos diferentes — o mesmo achado: não é <em>o acesso</em> à IA que decide entre aprendizagem duradoura e desempenho oco. É o <em>desenho instrucional</em> e os guardrails.',
+    'nlp.s1p1': 'Turquia, Nigéria, Harvard, Chile, Taipé, Reino Unido, Serra Leoa. Geografias diferentes, populações diferentes, modelos diferentes, o mesmo achado: não é <em>o acesso</em> à IA que decide entre aprendizagem duradoura e desempenho oco. É o <em>desenho instrucional</em> e os guardrails.',
     'nlp.s1p2': 'Taipé é o teste mais nítido: cinco meses, dez escolas, todos com o mesmo tutor "aprovado". A única variável manipulada foi o sequenciamento adaptativo, invisível em qualquer checklist de compliance. Resultado: <b>+0,15 SD</b> na prova final <em>sem IA</em>. Serra Leoa (RCT pré-registrado, 1.763 estudantes, 48 salas) aponta na mesma direção: aulas estruturadas com um tutor desenhado para orientar em vez de responder, <b>+0,258 SD</b> em matemática ajustando pela linha de base. É um relatório do próprio desenvolvedor, sem revisão por pares.',
     'nlp.s1cite': 'Bastani et al. · De Simone et al. · Kestin et al. · Gallegos · Chung, Zhang, Kung, Bastani &amp; Bastani · LearnLM Team &amp; Eedi · DeepMind &amp; Fab AI (2025 a 2026)',
     'nlp.s2tag': 'Princípio de Aprendizagem',
@@ -3359,8 +3640,8 @@ const I18N = {
     'nlp.s2p': 'A prática de recuperação é mais difícil que reler. O espaçamento, mais difícil que estudar tudo de uma vez. E produzem melhor aprendizagem. Ao avaliar uma ferramenta de IA, a pergunta é: ela faz com que <em>aprender pareça mais fácil</em>, ou faz com que <em>a aprendizagem aconteça</em>?',
     'nlp.quote': 'A memória é o resíduo do pensamento.',
 
-    'part.eyebrow': 'Quem está construindo isto',
-    'part.title': 'Uma aliança.',
+    'part.eyebrow': 'Parceiros',
+    'part.title': 'Quem faz parte da rede.',
     'part.lede': 'A EvidencIA é uma rede de parceiros que contribuem com evidência, alcance regional e conexão com quem toma decisões.',
     'part.g.wb': 'Convoca',
     'part.g.labs': 'Laboratórios de IA e tecnologia',
@@ -3418,13 +3699,13 @@ const I18N = {
 
     'foot.about': 'Rede latino-americana de IA e ciência da aprendizagem. Uma aliança convocada pelo Banco Mundial com Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, Tec de Monterrey, UPC, Universidad de Lima e Universidad de San Andrés.',
     'foot.explore': 'Explorar',
-    'foot.l1': 'O problema', 'foot.l2': 'O que construímos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Parceiros',
+    'foot.l1': 'O que sabemos', 'foot.l2': 'O que construímos', 'foot.l3': 'Smackdowns', 'foot.l4': 'Parceiros',
     'foot.join': 'Junte-se',
     'foot.j1': 'Newsletter', 'foot.j2': 'Ser parceiro', 'foot.j3': 'Propor um seminário',
     'foot.contact': 'Contato',
     'foot.lang': 'Idiomas: ES · EN · PT · FR',
     'foot.copy': '© 2026 EvidencIA. Uma rede em construção.',
-    'foot.tagline': 'Evidência, não ruído.',
+    'foot.tagline': 'Convocada pelo Banco Mundial.',
 
     'status.nl.success': 'Pronto! Você está inscrito. Verifique seu email para confirmar.',
     'status.nl.error': 'Não foi possível enviar. Tente novamente ou escreva para ' + CONTACT_EMAIL,
@@ -3436,7 +3717,7 @@ const I18N = {
   },
 
   fr: {
-    'nav.problem': 'Le problème',
+    'nav.problem': 'Ce que nous savons',
     'nav.building': 'Ce que nous construisons',
     'nav.events': 'Conversations',
     'nav.newsletter': 'Newsletter',
@@ -3446,9 +3727,9 @@ const I18N = {
     'nav.join': 'Rejoindre',
 
     'hero.eyebrow': 'Réseau latino-américain sur l’IA et l’apprentissage',
-    'hero.h1a': 'Le savoir existe.',
-    'hero.h1b': 'L’espace où il se rencontre, pas encore.',
-    'hero.lede': 'EvidencIA est le réseau qui relie chercheurs, ministères, universités et entreprises edtech autour de la question qui compte le plus : qu’est-ce qui aide vraiment à apprendre, et qu’est-ce qui donne seulement l’impression que tout est plus facile ?',
+    'hero.h1a': 'Quelle IA aide à apprendre,',
+    'hero.h1b': 'et dans quelles conditions.',
+    'hero.lede': 'EvidencIA est le réseau latino-américain qui réunit chercheurs, gouvernements, universités, entreprises technologiques et écoles pour répondre à cette question avec des données probantes.',
     'hero.cta1': 'Abonnez-vous à la newsletter',
     'hero.cta2': 'Devenez partenaire',
     'hero.stat0': 'documents sur l’IA, l’éducation et les sciences de l’apprentissage',
@@ -3472,7 +3753,7 @@ const I18N = {
     'prob.pull': 'La question n’est pas de savoir <em>si</em> l’IA changera l’éducation. Elle est de savoir si les responsables qui prennent les décisions disposeront des données probantes nécessaires pour que ce changement serve l’apprentissage, et pas seulement la performance.',
 
     'build.eyebrow': 'Ce que nous construisons',
-    'build.title': 'Trois formats. Une seule question de fond.',
+    'build.title': 'Newsletter, séminaires et communauté.',
     'build.lede': 'Tout ce que nous produisons passe par le même filtre : cela aide-t-il les élèves à construire un véritable apprentissage, ou cela donne-t-il seulement l’impression que les choses sont plus faciles ?',
     'build.p1.h': 'Newsletter',
     'build.p1.p': 'Ce qui fonctionne : des données issues d’expérimentations rigoureuses. Ce que nous savons : la science de l’apprentissage appliquée. Ce que font les pays : des politiques réelles en cours. Sélection assurée par les partenaires du réseau.',
@@ -3516,7 +3797,7 @@ const I18N = {
     'init.sv.link': 'Découvrir l’initiative',
 
     'conv.eyebrow': 'Conversations',
-    'conv.title': 'Là où les données probantes entrent dans le débat.',
+    'conv.title': 'Les rencontres publiques du réseau.',
     'conv.lede': 'Chercheurs, ministères et professionnels du secteur en dialogue public.',
     'conv.ph.eyebrow': 'Bientôt',
     'conv.ph.h': 'Nous finalisons le programme de la première conversation.',
@@ -3629,6 +3910,52 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'map.dl': 'Chefs d’établissement',
+    'map.aula': 'Enseignants',
+    'map.emc': 'Élèves',
+    'map.sv': 'Systèmes éducatifs',
+    'map.ev': 'Les données probantes',
+    'map.ev.name': 'Base de données probantes',
+    'know.eyebrow': 'Ce que nous savons à ce jour',
+    'know.title': 'L’IA peut aider ou nuire à l’apprentissage. La conception décide.',
+    'know.p1': 'En Turquie, des lycéens ayant un accès libre à GPT-4 ont obtenu 17 % de moins à un examen passé sans l’outil ; une version avec garde-fous a supprimé le préjudice, sans produire de gain. Quand l’accompagnement est intégré, les résultats deviennent positifs : des étudiants au Chili à qui l’on a expliqué comment utiliser l’IA comme tuteur ont gagné 0,22 écart type (ET) à l’examen final, et des collégiens en Sierra Leone ont gagné 0,26 ET en mathématiques avec des leçons en mode guidé de Gemini.',
+    'know.p2': 'En moyenne, notre document de référence pour le Rapport sur le développement dans le monde 2026 constate que les outils adaptatifs et dotés d’IA améliorent l’apprentissage de 0,125 ET sur 14 essais randomisés et que, pour l’instant, les essais ne montrent pas l’IA générative faisant mieux que les logiciels adaptatifs qui l’ont précédée.',
+    'know.chart.h': 'Effet moyen sur l’apprentissage, selon la conception (ET)',
+    'know.g1': 'Usage libre d’un chatbot généraliste',
+    'know.g2': 'Un chatbot qui se contente de refuser la réponse',
+    'know.g3': 'Une structure qui enseigne : un tuteur, des tâches du cours ou un guide d’usage',
+    'know.r1': 'Écoles · 3 essais',
+    'know.r2': 'Universités · 14 essais',
+    'know.r3': 'Écoles · 1 essai',
+    'know.r4': 'Universités · 1 essai',
+    'know.r5': 'Écoles · 10 essais',
+    'know.r6': 'Universités · 12 essais',
+    'know.v1': '−0,19',
+    'know.v2': '+0,16',
+    'know.v3': '−0,01',
+    'know.v4': '−0,07',
+    'know.v5': '+0,22',
+    'know.v6': '+0,37',
+    'know.chart.note': 'Les garde-fous arrêtent le préjudice ; la structure apporte les gains. Essais randomisés d’IA générative de la base EvidencIA, apprentissage mesuré sans IA, moyennes à effets aléatoires par bras, 16 octobre 2026. Un schéma fondé sur peu d’essais par case, encore à confirmer.',
+    'know.bad': 'Livrée à elle-même',
+    'know.good': 'Avec un accompagnement intégré',
+    'know.c1.b': '−17%',
+    'know.c1.s': 'à un examen sans IA',
+    'know.c1.e': 'Turquie · accès libre à GPT-4 en mathématiques au lycée',
+    'know.c2.b': '−20%',
+    'know.c2.s': 'aux examens mensuels en six mois',
+    'know.c2.e': 'Chine · 26 811 élèves utilisant des applications d’IA généralistes, non randomisé',
+    'know.c3.b': '0',
+    'know.c3.s': 'le préjudice disparaît, sans gain',
+    'know.c3.e': 'Turquie · le même essai, un tuteur avec garde-fous',
+    'know.c4.b': '+0,22 ET',
+    'know.c4.s': 'à l’examen final',
+    'know.c4.e': 'Chili · 384 étudiants à qui l’on a expliqué comment l’utiliser comme tuteur',
+    'know.c5.b': '+0,26 ET',
+    'know.c5.s': 'en mathématiques',
+    'know.c5.e': 'Sierra Leone · huit semaines de leçons en mode guidé',
+    'know.note': 'La même technologie dans les cinq résultats. Chacun a sa propre mesure : les directions se comparent, les tailles non. Bastani et al. (2025) ; Strömberg, Lei et Wu (2026) ; Gallegos (2026) ; LearnLM Team et Fab AI (2026).',
+    'know.res': 'Recherche',
     'essay.net.h': 'Ce qui se passe dans le réseau',
     'essay.net.1': '<strong>Nous sélectionnons les données probantes.</strong> Plus de 1 900 documents, classés selon le poids qu’ils peuvent porter : études rigoureuses, travaux descriptifs et documents de politique.',
     'essay.net.2': '<strong>Nous produisons des données probantes ensemble.</strong> Les membres mènent des essais avec des écoles et des ministères. À Lima, Eligiendo Mi Camino touche plus de 100 écoles publiques et 6 000 élèves ; environ 4 700 d’entre eux ont un tuteur de mathématiques avec IA, évalué par un essai randomisé.',
@@ -3659,7 +3986,7 @@ const I18N = {
     'essay.p4': 'La question n’est pas de savoir si l’IA fonctionne. La même technologie peut doubler l’apprentissage ou le vider de sa substance, et la différence tient à la conception, aux enseignants et aux institutions. Aucun acteur ne peut y répondre seul.',
 
     'nlp.eyebrow': 'À quoi ressemble la newsletter',
-    'nlp.title': 'Des données probantes, pas du bruit.',
+    'nlp.title': 'Cinq rubriques, deux minutes de lecture.',
     'nlp.h': 'Le filtre : la science de l’apprentissage',
     'nlp.p1': 'Ce n’est pas un catalogue d’outils. Nous ne recommandons pas de produits. Nous évaluons des principes de conception.',
     'nlp.p2': 'Ni effet de mode ni peur. Des données probantes, avec leurs nuances et leurs limites.',
@@ -3680,8 +4007,8 @@ const I18N = {
     'nlp.s2p': 'La pratique de récupération est plus difficile que la relecture. L’espacement, plus difficile que de tout étudier d’un coup. Et ce sont elles qui produisent un meilleur apprentissage. Pour évaluer un outil d’IA, la question est : rend-il <em>l’apprentissage plus facile en apparence</em>, ou fait-il <em>réellement apprendre</em> ?',
     'nlp.quote': 'La mémoire est le résidu de la pensée.',
 
-    'part.eyebrow': 'Qui construit ce projet',
-    'part.title': 'Une alliance.',
+    'part.eyebrow': 'Partenaires',
+    'part.title': 'Qui fait partie du réseau.',
     'part.lede': 'EvidencIA est un réseau de partenaires qui apportent des données probantes, une portée régionale et un lien direct avec les décideurs.',
     'part.g.wb': 'Convoque',
     'part.g.labs': 'Laboratoires d’IA et technologie',
@@ -3739,13 +4066,13 @@ const I18N = {
 
     'foot.about': 'Réseau latino-américain sur l’IA et la science de l’apprentissage. Une alliance réunie par la Banque mondiale avec Anthropic, Google, Microsoft, MetaRed, IA.Edu Brasil, le Tec de Monterrey, l’UPC, l’Universidad de Lima et l’Universidad de San Andrés.',
     'foot.explore': 'Explorer',
-    'foot.l1': 'Le problème', 'foot.l2': 'Ce que nous construisons', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partenaires',
+    'foot.l1': 'Ce que nous savons', 'foot.l2': 'Ce que nous construisons', 'foot.l3': 'Smackdowns', 'foot.l4': 'Partenaires',
     'foot.join': 'Rejoignez-nous',
     'foot.j1': 'Newsletter', 'foot.j2': 'Devenir partenaire', 'foot.j3': 'Proposer un séminaire',
     'foot.contact': 'Contact',
     'foot.lang': 'Langues : ES · EN · PT · FR',
     'foot.copy': '© 2026 EvidencIA. Un réseau en construction.',
-    'foot.tagline': 'Des données probantes, pas du bruit.',
+    'foot.tagline': 'Réunie par la Banque mondiale.',
 
     'status.nl.success': 'C’est fait ! Vous êtes abonné. Consultez votre boîte de réception pour confirmer.',
     'status.nl.error': 'Nous n’avons pas pu envoyer le formulaire. Réessayez ou écrivez-nous à ' + CONTACT_EMAIL,
@@ -3759,12 +4086,42 @@ const I18N = {
 
 
 // ============================================================
-// PAPERS — Evidence base
+// PAPERS, Evidence base
 // Categories: wb-guides | works | fails | digital-skills
 // WB pubs sourced from WB_downloads_data.json (refreshed by
 // the wb-downloads-dashboard pipeline every 2 months).
 // Academic papers from the Convergence edition + related.
 // ============================================================
+
+// Iniciativas: la imagen de la iniciativa que se está leyendo queda fija a la izquierda.
+;(function () {
+  const stage = document.querySelector('.init-stage');
+  if (!stage) return;
+  const arts = [...document.querySelectorAll('.init-scroll .initiative')];
+  const layers = arts.map(a => {
+    const src = a.querySelector('.init-media img, .init-media video');
+    if (!src) return null;
+    const c = src.cloneNode(true);
+    c.removeAttribute('style'); c.removeAttribute('loading');
+    if ((src.getAttribute('style') || '').includes('cover')) c.classList.add('cover-fit');
+    if (c.tagName === 'VIDEO') { c.muted = true; c.autoplay = true; c.loop = true; c.playsInline = true; }
+    stage.appendChild(c);
+    return c;
+  });
+  const show = i => layers.forEach((l, j) => l && l.classList.toggle('on', j === i));
+  show(0);
+  let cur = 0;
+  const pick = () => {
+    const mid = window.innerHeight / 2;
+    let best = 0, bestD = Infinity;
+    arts.forEach((a, i) => { const r = a.getBoundingClientRect(); const d = Math.abs(r.top + r.height / 2 - mid); if (d < bestD) { bestD = d; best = i; } });
+    if (best !== cur) { cur = best; show(cur); }
+  };
+  window.addEventListener('scroll', pick, { passive: true });
+  window.addEventListener('resize', pick);
+  pick();
+})();
+
 const PAPERS = [
   // ============ WB GUIDES ============
   {
@@ -3898,9 +4255,9 @@ const PAPERS = [
       pt: 'Tempo de Tela na Educação Infantil: Equilibrando a Balança Digital',
     },
     summary: {
-      es: 'Qué dice la evidencia sobre pantallas en la primera infancia — y cómo distinguir el uso productivo del costo cognitivo.',
-      en: 'What the evidence says about screen time in early childhood — and how to tell productive use from cognitive cost.',
-      pt: 'O que a evidência diz sobre telas na primeira infância — e como distinguir uso produtivo de custo cognitivo.',
+      es: 'Qué dice la evidencia sobre pantallas en la primera infancia, y cómo distinguir el uso productivo del costo cognitivo.',
+      en: 'What the evidence says about screen time in early childhood, and how to tell productive use from cognitive cost.',
+      pt: 'O que a evidência diz sobre telas na primeira infância, e como distinguir uso produtivo de custo cognitivo.',
     },
     langs: [
       { code: 'ES', url: 'https://documentos.bancomundial.org/es/publication/documents-reports/documentdetail/099936107302595687' },
@@ -3971,9 +4328,9 @@ const PAPERS = [
       pt: '100 vozes estudantis sobre a IA e a educação',
     },
     summary: {
-      es: 'Cien estudiantes de Asia, África y América Latina opinan sobre cómo debería usarse la IA — y dónde la rechazan.',
-      en: 'A hundred students from Asia, Africa and Latin America weigh in on how AI should be used — and where they reject it.',
-      pt: 'Cem estudantes da Ásia, África e América Latina opinam sobre como a IA deveria ser usada — e onde a rejeitam.',
+      es: 'Cien estudiantes de Asia, África y América Latina opinan sobre cómo debería usarse la IA, y dónde la rechazan.',
+      en: 'A hundred students from Asia, Africa and Latin America weigh in on how AI should be used, and where they reject it.',
+      pt: 'Cem estudantes da Ásia, África e América Latina opinam sobre como a IA deveria ser usada, e onde a rejeitam.',
     },
     langs: [
       { code: 'EN', url: 'https://documentos.bancomundial.org/en/publication/documents-reports/documentdetail/099115410312428266' },
@@ -4129,13 +4486,13 @@ const PAPERS = [
     ],
   },
 
-  // ============ AI TUTORING — RCT EVIDENCE ============
+  // ============ AI TUTORING, RCT EVIDENCE ============
   {
     year: 2026, category: 'works',
     title: {
-      es: 'One Click Away: Tutoría con IA (Khanmigo) — RCT de 2 años en Tennessee',
+      es: 'One Click Away: Tutoría con IA (Khanmigo), RCT de 2 años en Tennessee',
       en: 'One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment',
-      pt: 'One Click Away: Tutoria com IA (Khanmigo) — RCT de 2 anos no Tennessee',
+      pt: 'One Click Away: Tutoria com IA (Khanmigo), RCT de 2 anos no Tennessee',
     },
     source: 'Oreopoulos & Low · NBER Working Paper 35620',
     summary: {
@@ -4167,7 +4524,7 @@ const PAPERS = [
   },
   {
     year: 2025, category: 'works',
-    title: { en: 'Generative AI Without Guardrails Can Harm Learning — Guardrailed Arm (Turkey)' },
+    title: { en: 'Generative AI Without Guardrails Can Harm Learning, Guardrailed Arm (Turkey)' },
     source: 'Bastani et al. · Wharton (Turkey)',
     summary: { en: 'Same paper, guardrailed condition: a GPT-4 tutor prompted with teacher-written solutions that gave hints instead of answers. Practice performance rose sharply (+127%), but there was no gain on the unassisted exam at the end of the same session (-0.004, not significant). The guardrails removed the harm the unguided arm produced without improving learning. Design choice, not access to AI, decided whether learning was preserved.' },
     langs: [
@@ -4177,7 +4534,7 @@ const PAPERS = [
   },
   {
     year: 2025, category: 'works',
-    title: { en: 'From Chalkboards to Chatbots — Impact of Generative AI on Learning in Nigeria' },
+    title: { en: 'From Chalkboards to Chatbots, Impact of Generative AI on Learning in Nigeria' },
     source: 'De Simone, Tiberti, Barron Rodríguez, Manolio, Mosuro & Dikoru · World Bank',
     summary: { en: 'Six-week after-school RCT in nine public secondary schools in Edo State, Nigeria. Copilot (GPT-4) tutoring raised English scores by +0.238 SD. The +0.31 SD total score also counts AI-knowledge and digital-skills items that only the treatment group practiced. Positive, low-resource mirror image of Bastani.' },
     langs: [
@@ -4187,7 +4544,7 @@ const PAPERS = [
   },
   {
     year: 2025, category: 'works',
-    title: { en: 'AI Tutoring Outperforms In-Class Active Learning — RCT in Harvard Physics' },
+    title: { en: 'AI Tutoring Outperforms In-Class Active Learning, RCT in Harvard Physics' },
     source: 'Kestin, Miller, Klales, Milbourne & Ponti · Harvard',
     summary: { en: 'Randomized crossover with 194 undergraduates in Physical Sciences 2: each student had one lesson with a design-aligned AI tutor at home and one with instructor-led active learning in class. On the immediate post-test the AI tutor came out ahead, in less time: 0.63 SD in the regression with controls, with median gains more than twice as large. 83% rated AI explanations at least as good as human instructors.' },
     langs: [
@@ -4196,7 +4553,7 @@ const PAPERS = [
   },
   {
     year: 2026, category: 'works',
-    title: { en: 'Guidance Over Adoption — Experimental Evidence on AI-Assisted Learning (Chile)' },
+    title: { en: 'Guidance Over Adoption, Experimental Evidence on AI-Assisted Learning (Chile)' },
     source: 'Sebastian Gallegos · UAI Business School / J-PAL / IZA (Chile)',
     summary: { en: 'Two randomized interventions across 7 econometrics sections at a Chilean university. Every student, control group included, had the same course AI assistant. Encouraging adoption raised awareness and use but did not improve midterm scores. Guidance on learning-oriented use shifted interactions to tutor-style engagement, improved final-exam performance by 0.22 SD and raised the probability of passing by 12.8 pp. Design, not access, decides the effect.' },
     langs: [
@@ -4215,7 +4572,7 @@ const PAPERS = [
   },
   {
     year: 2025, category: 'works',
-    title: { en: 'AI Tutoring Can Safely and Effectively Support Students — Exploratory RCT in UK Classrooms' },
+    title: { en: 'AI Tutoring Can Safely and Effectively Support Students, Exploratory RCT in UK Classrooms' },
     source: 'LearnLM Team & Eedi · Google DeepMind (UK)',
     summary: { en: '165 students across 5 UK secondary schools on the Eedi maths platform. The AI never worked alone: an expert tutor approved, edited or rewrote every LearnLM message before students saw it, and approved 76.4% with zero or minimal edits. Students in supervised LearnLM sessions were 5.5 pp more likely than those with human tutors alone to answer the first question on a new topic correctly, but the 95% credible interval (-1.4 to +12.4 pp) includes zero.' },
     langs: [
@@ -4243,10 +4600,10 @@ const PAPERS = [
     ],
   },
 
-  // ============ AI IN THE WILD — WHEN DESIGN IS ABSENT ============
+  // ============ AI IN THE WILD, WHEN DESIGN IS ABSENT ============
   {
     year: 2025, category: 'fails',
-    title: { en: 'Generative AI Without Guardrails Can Harm Learning — Evidence from High School Mathematics' },
+    title: { en: 'Generative AI Without Guardrails Can Harm Learning, Evidence from High School Mathematics' },
     source: 'Bastani, Bastani, Sungu, Ge, Kabakcı & Mariman · Wharton (Turkey)',
     summary: { en: 'RCT with ~1,000 Turkish high-school math students. Access to unguided ChatGPT boosted practice performance while it was on, then hurt scores on an unassisted exam at the end of the same session, once the tool was removed. The negative transfer disappears only in the guardrailed GPT-Tutor arm. The canonical evidence that unguided AI use can erode learning.' },
     langs: [
@@ -4256,7 +4613,7 @@ const PAPERS = [
   },
   {
     year: 2026, category: 'fails',
-    title: { en: 'The Generative AI Learning Penalty — Evidence from Chinese Secondary Education' },
+    title: { en: 'The Generative AI Learning Penalty, Evidence from Chinese Secondary Education' },
     source: 'Strömberg, Lei & Wu · CEPR DP21577 (China, 26,811 students, 30-month panel)',
     summary: { en: 'Diff-in-diff on panel data from 26,811 Chinese secondary students. AI adoption lifts homework scores 18%, but monthly exam scores fall 20% within six months, and high-stakes entrance-exam scores fall 18 to 24% at two years. All figures are percentages of the pre-adoption mean, not SD. Losses concentrate among the ~80% of users whose pattern is consistent with homework outsourcing.' },
     langs: [
@@ -4266,7 +4623,7 @@ const PAPERS = [
   },
   {
     year: 2026, category: 'fails',
-    title: { en: 'Faster Completion, Less Learning — Generative AI Reduced Study Time on Math Problems and the Knowledge They Build' },
+    title: { en: 'Faster Completion, Less Learning, Generative AI Reduced Study Time on Math Problems and the Knowledge They Build' },
     source: 'Rismanchian, Uzun, Matayoshi, Cosyn & Kurd-Misto · ALEKS panel',
     summary: { en: 'Ten-year panel of 3.2M ALEKS learning interactions plus PPL placement-assessment data. After ChatGPT, time spent on AI-susceptible word problems fell relative to AI-resistant graph problems: 26.9% in college algebra and 31.3% in high school. That is relative time between problem types, not total study time, and the authors treat it as supporting evidence only. On proctored placement assessments, the odds of a correct response on retention items fell 25% cumulatively over eleven quarters.' },
     langs: [
@@ -4277,7 +4634,7 @@ const PAPERS = [
   // ============ DIGITAL SKILLS (folded into 'the landscape') ============
   {
     year: 2025, category: 'wb-guides',
-    title: { en: 'Digital Skills Development — Frameworks, Assessment Tools and Pedagogical Approaches' },
+    title: { en: 'Digital Skills Development, Frameworks, Assessment Tools and Pedagogical Approaches' },
     source: 'World Bank Education Working Paper',
     summary: { en: 'How education systems can define, teach and measure digital skills across primary, secondary and TVET. Compares the main competence frameworks (DigComp and others) and pairs each with the classroom approaches that build them. A practical taxonomy for ministries designing curricula and assessments.' },
     langs: [
@@ -4288,7 +4645,7 @@ const PAPERS = [
     year: 2025, category: 'wb-guides',
     title: { en: 'Digital Skills, Innovation and Economic Transformation in Sub-Saharan Africa' },
     source: 'World Bank Education Working Paper',
-    summary: { en: 'What the labour market actually rewards when digital skills reach a workforce, using Sub-Saharan Africa as the case. Argues that TVET, foundational-digital-skills programs and advanced tracks need to be sequenced together, not treated as parallel bets. Companion to the frameworks paper — the demand side.' },
+    summary: { en: 'What the labour market actually rewards when digital skills reach a workforce, using Sub-Saharan Africa as the case. Argues that TVET, foundational-digital-skills programs and advanced tracks need to be sequenced together, not treated as parallel bets. Companion to the frameworks paper, the demand side.' },
     langs: [
       { code: 'Paper (PDF)', url: 'https://thedocs.worldbank.org/en/doc/a607bb6e3b76d2be0f3db8db34dcf73e-0140022025/related/5EDU-WP-15-Digital-skills-innovation-and-economic-transformation.pdf' },
     ],
@@ -4435,7 +4792,7 @@ document.querySelectorAll('.lang button').forEach(b => {
 })();
 
 // ============================================================
-// FORM HANDLING — POST JSON to the Apps Script Web App
+// FORM HANDLING, POST JSON to the Apps Script Web App
 // Falls back to mailto: if DATA_ENDPOINT is unset, so a form
 // submission is never silently lost while the sheet is being set up.
 // ============================================================
@@ -4495,7 +4852,7 @@ nlForm.addEventListener('submit', async (e) => {
       setStatus(nlStatus, 'success', t['status.nl.success']);
       nlForm.reset();
     } else {
-      window.location.href = buildMailto('EvidencIA — Newsletter signup', payload);
+      window.location.href = buildMailto('EvidencIA, Newsletter signup', payload);
       setStatus(nlStatus, 'success', t['status.nl.success']);
     }
   } catch (err) {
@@ -4530,7 +4887,7 @@ pfForm.addEventListener('submit', async (e) => {
       setStatus(pfStatus, 'success', t['status.pf.success']);
       pfForm.reset();
     } else {
-      window.location.href = buildMailto('EvidencIA — Partnership inquiry', payload);
+      window.location.href = buildMailto('EvidencIA, Partnership inquiry', payload);
       setStatus(pfStatus, 'success', t['status.pf.success']);
     }
   } catch (err) {
@@ -4564,7 +4921,7 @@ if (spForm) {
         setStatus(spStatus, 'success', t['status.sp.success']);
         spForm.reset();
       } else {
-        window.location.href = buildMailto('EvidencIA — Study proposal', payload);
+        window.location.href = buildMailto('EvidencIA, Study proposal', payload);
         setStatus(spStatus, 'success', t['status.sp.success']);
       }
     } catch (err) {
@@ -4574,11 +4931,11 @@ if (spForm) {
 }
 
 // ============================================================
-// AUTOPLAY VIDEOS — nudge muted-loop videos that some browsers
+// AUTOPLAY VIDEOS, nudge muted-loop videos that some browsers
 // (Safari, Electron previews) won't autoplay from HTML attrs alone.
 // ============================================================
 document.querySelectorAll('.init-media video').forEach(v => {
-  v.play().catch(() => {}); // silently ignore autoplay blocks — the poster shows
+  v.play().catch(() => {}); // silently ignore autoplay blocks, the poster shows
 });
 
 // ============================================================
@@ -4592,7 +4949,7 @@ const fadeEls = document.querySelectorAll('section, .split-card, .product, .smac
 fadeEls.forEach(el => {
   el.classList.add('fade-in');
   // Sections (the big blocks that structure the page) never get the reveal
-  // animation — on mobile, tall ones like Evidencia sometimes 'enclose' the
+  // animation, on mobile, tall ones like Evidencia sometimes 'enclose' the
   // viewport and IntersectionObserver never fires, leaving them stuck at
   // opacity: 0. Cards inside sections keep the reveal.
   if (el.tagName === 'SECTION') {
