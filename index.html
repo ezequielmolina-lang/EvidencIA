@@ -16,10 +16,10 @@
 <link rel="apple-touch-icon" href="/img/icon/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="apple-mobile-web-app-title" content="EvidencIA">
-<meta name="theme-color" content="#111114">
+<meta name="theme-color" content="#FAF7F0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Inter:wght@400..700&display=swap" rel="stylesheet">
 
 <style>
   :root {
@@ -1856,7 +1856,7 @@
   .hero-photo-full { position: relative; min-height: min(86vh, 820px); display: flex; align-items: flex-end; padding: 0 0 72px; color: #FFF; overflow: hidden; background: #111; }
   .hero-photo-full .hero-bg, .photo-band .band-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
   .hero-photo-full::before, .photo-band::before { content: ""; position: absolute; inset: 0; z-index: 1;
-    background: linear-gradient(90deg, rgba(10,10,14,.78) 0%, rgba(10,10,14,.45) 45%, rgba(10,10,14,.05) 75%), linear-gradient(0deg, rgba(10,10,14,.55) 0%, rgba(10,10,14,0) 45%); }
+    background: linear-gradient(90deg, rgba(10,10,14,.58) 0%, rgba(10,10,14,.26) 42%, rgba(10,10,14,0) 68%), linear-gradient(0deg, rgba(10,10,14,.38) 0%, rgba(10,10,14,0) 40%); }
   .hero-inner, .band-inner { position: relative; z-index: 2; }
   .hero-photo-full .eyebrow { color: #F1C34A; font-family: var(--mono); font-size: 12px; letter-spacing: .14em; }
   .hero-photo-full h1 { color: #FFF; font-family: var(--display); font-weight: 700; letter-spacing: -0.035em; font-size: clamp(38px, 4.6vw, 66px); line-height: 1.02; max-width: 20ch; margin: 16px 0 20px; }
@@ -1882,13 +1882,154 @@
   @media (max-width: 700px) {
     .hero-photo-full { min-height: 88vh; padding-bottom: 48px; }
     .hero-photo-full .hero-bg { object-position: 62% 30%; }
-    .hero-photo-full::before, .photo-band::before { background: linear-gradient(0deg, rgba(10,10,14,.88) 0%, rgba(10,10,14,.5) 55%, rgba(10,10,14,.15) 100%); }
+    .hero-photo-full::before, .photo-band::before { background: linear-gradient(0deg, rgba(10,10,14,.75) 0%, rgba(10,10,14,.32) 55%, rgba(10,10,14,0) 100%); }
     .hero-credit { display: none; }
     .photo-band { min-height: 46vh; padding-bottom: 36px; }
   }
   .band-right .band-inner { display: flex; flex-direction: column; align-items: flex-end; text-align: right; }
-  .band-right::before { background: linear-gradient(270deg, rgba(10,10,14,.8) 0%, rgba(10,10,14,.45) 45%, rgba(10,10,14,.05) 75%), linear-gradient(0deg, rgba(10,10,14,.5) 0%, rgba(10,10,14,0) 45%) !important; }
+  .band-right::before { background: linear-gradient(270deg, rgba(10,10,14,.58) 0%, rgba(10,10,14,.26) 42%, rgba(10,10,14,0) 68%), linear-gradient(0deg, rgba(10,10,14,.38) 0%, rgba(10,10,14,0) 40%) !important; }
   @media (max-width: 700px) { .band-right .band-inner { align-items: flex-start; text-align: left; } }
+  .hero-inner, .band-inner { text-shadow: 0 1px 18px rgba(0,0,0,.35); }
+  .hero-inner .btn { text-shadow: none; }
+  .hero-bg, .band-bg { filter: brightness(1.04) saturate(1.05); }
+
+  /* ===== Sistema de eligiendomicamino.org/pagina (30-nov-2026, a pedido de Ezequiel) ===== */
+  :root {
+    --bg: #FAF7F0; --bg-soft: #F2EDE2; --crema: #F1ECE0; --ink: #14171F; --ink-soft: #3A3F4B; --ink-mute: #6A6F7C;
+    --rule: #E2DED3; --gold: #A8701A; --gold-deep: #8C5C12; --acento: #A8701A; --acento-osc: #8C5C12;
+    --works: #2F6B4F; --fails: #B5482A; --works-bg: transparent; --fails-bg: transparent;
+    --display: "Source Serif 4", Georgia, serif; --mono: Inter, system-ui, sans-serif;
+    --aire: clamp(80px, 10vw, 152px); --radio: 16px; --radio-i: 10px;
+  }
+  body { background: var(--bg); color: var(--ink-soft); font: 400 18px/1.62 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1, h2, h3, .section-title, .band-h, .init-name, .pub-title, .next-item h3, .ev-step h3, .stat .num, .r b, .epigraph blockquote, .essay-pullquote, .brand {
+    font-family: var(--display) !important; font-weight: 500 !important; letter-spacing: -0.012em !important; color: var(--ink);
+  }
+  .section-title { font-size: clamp(32px, 3.6vw, 54px); line-height: 1.1; max-width: 22ch; margin-bottom: 22px; }
+  .section-lede { font-size: clamp(19px, 1.55vw, 22px); line-height: 1.5; color: var(--ink-soft); max-width: 720px; }
+  .section-eyebrow, .pub-kicker, .ph-eyebrow, .conv-event-kicker, .conv-event-meta-lbl, .p-tag, .init-tag, .chart-h, .side-h, .ev-h, .next-k, .band-k, .hero-photo-full .eyebrow, .map .who, .epigraph .author, .hero-credit {
+    font-family: Inter, system-ui, sans-serif !important; font-size: 13px !important; font-weight: 600 !important; letter-spacing: .09em !important; text-transform: uppercase; color: var(--ink-mute);
+  }
+  section { padding: var(--aire) 0 0; border-top: 0 !important; }
+  section:last-of-type { padding-bottom: var(--aire); }
+  .container { max-width: 1280px; padding: 0 40px; }
+
+  /* menú */
+  header.site { background: rgba(250,247,240,.94); border-bottom: 1px solid var(--rule); }
+  .brand-mark path { stroke: var(--ink); }
+  .nav-links .tab { font-size: 15px; font-weight: 500; color: var(--ink-soft); padding: 4px 0; }
+  .nav-links .tab.active, .nav-links .tab:hover { color: var(--acento); }
+  .nav-links .tab.active::after { background: var(--acento); height: 2px; bottom: -3px; }
+  .nav-links .nav-cta { border: 1px solid var(--acento) !important; border-radius: 999px !important; padding: 8px 18px !important; color: var(--ink) !important; }
+  .nav-links .nav-cta.active, .nav-links .nav-cta:hover { background: var(--acento) !important; color: #FFF !important; }
+  .lang { border: 0; background: transparent; padding: 0; gap: 4px; }
+  .lang button { border-radius: 0; padding: 4px 6px; font-size: 13.5px; font-weight: 500; color: var(--ink-mute); letter-spacing: 0; }
+  .lang button.active { background: transparent; color: var(--ink); font-weight: 700; }
+
+  /* botones */
+  .btn { border-radius: 999px !important; padding: 14px 24px; font-weight: 500; font-size: 15.5px; border: 1px solid var(--acento); background: transparent; color: var(--ink); }
+  .btn-primary { background: var(--acento) !important; color: #FFF !important; border-color: var(--acento) !important; }
+  .btn-primary:hover { background: var(--acento-osc) !important; }
+  .btn-secondary:hover { background: var(--acento) !important; color: #FFF !important; }
+
+  /* fotos a sangre: sombra solo abajo */
+  .hero-photo-full::before, .photo-band::before, .band-right::before {
+    background: linear-gradient(to top, rgba(12,12,10,.86) 0, rgba(12,12,10,.62) 28%, rgba(12,12,10,0) 62%) !important;
+  }
+  .hero-inner, .band-inner { text-shadow: none; }
+  .hero-bg, .band-bg { filter: none; }
+  .hero-photo-full { min-height: min(calc(100svh - 69px), 62vw); padding-bottom: clamp(36px, 5vw, 76px); }
+  .hero-photo-full .hero-bg { object-position: 50% 22%; }
+  .hero-photo-full h1 { color: #FFF; font-size: clamp(42px, 5.2vw, 84px); line-height: 1.04; max-width: 18ch; }
+  .hero-photo-full h1 b { display: block; color: #FFF; font-style: italic; font-weight: 400; }
+  .hero-photo-full .eyebrow, .band-k { color: #F2D8C2 !important; }
+  .hero-photo-full .lede { color: #F4F0E7; max-width: 720px; font-size: clamp(19px, 1.55vw, 22px); line-height: 1.5; }
+  .hero-photo-full .btn-secondary { color: #FFF !important; border-color: rgba(255,255,255,.7) !important; background: transparent !important; }
+  .hero-photo-full .btn-secondary:hover { background: #FFF !important; color: var(--ink) !important; }
+  .hero-credit { font-size: 11px !important; color: rgba(255,255,255,.6) !important; letter-spacing: .06em !important; }
+  .photo-band { aspect-ratio: 16 / 8; min-height: 460px; max-height: calc(100vh - 110px); padding-bottom: clamp(36px, 5vw, 76px); margin-top: var(--aire); }
+  .photo-band:first-of-type, section.photo-band.view-on:first-child { margin-top: 0; }
+  body.tabs .photo-band { margin-top: 0; }
+  .band-h { color: #FFF !important; font-size: clamp(40px, 5.4vw, 80px) !important; line-height: 1.04; max-width: 18ch; }
+  .band-right .band-inner { align-items: flex-end; text-align: right; }
+  @media (max-width: 700px) { .band-right .band-inner { align-items: flex-start; text-align: left; } }
+  .photo-band + section { padding-top: clamp(56px, 6vw, 96px); }
+
+  /* cifras y tarjetas del inicio */
+  .hero-after { padding: clamp(36px, 4vw, 56px) 0 0; }
+  .hero-after .hero-meta { border-top: 0; padding-top: 0; gap: clamp(20px, 3vw, 44px); grid-template-columns: repeat(3, 1fr); }
+  .hero-after .stat { border-top: 1px solid var(--ink); padding-top: 16px; }
+  .hero-after .stat .num { font-size: clamp(36px, 3.6vw, 54px); line-height: 1.05; margin-bottom: 10px; }
+  .hero-after .stat .lbl { font-size: 16.5px; line-height: 1.45; color: var(--ink-soft); }
+  .hero-after .map { margin-top: 0; gap: clamp(16px, 2vw, 28px); }
+  .hero-after .map a { background: transparent; border: 0; border-radius: 0; }
+  .hero-after .map .pic { border-radius: var(--radio-i); aspect-ratio: 4 / 3; }
+  .hero-after .map .txt { padding: 14px 0 0; }
+  .hero-after .map .who { color: var(--ink-mute) !important; font-size: 12px !important; }
+  .hero-after .map .name { font-family: var(--display); font-weight: 500; font-size: 21px; color: var(--ink); }
+  .hero-after .map a:hover .name { color: var(--acento); }
+
+  /* epígrafe y ensayo */
+  .epigraph { background: transparent; }
+  .epigraph blockquote { font-style: italic; font-weight: 400 !important; font-size: clamp(30px, 3.8vw, 56px); line-height: 1.12; max-width: 22ch; }
+  .essay-pullquote { border-left: 0; padding-left: 0; font-size: clamp(26px, 2.6vw, 38px); line-height: 1.25; max-width: 30ch; }
+
+  /* Lo que sabemos: gráfico al estilo de las barras de EMC */
+  .know-intro { gap: clamp(32px, 5vw, 80px); align-items: start; }
+  .chart { background: transparent; border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: 20px 0 0; }
+  .chart-h { color: var(--ink-mute); margin-bottom: 6px; }
+  .grp { font-family: var(--display); font-weight: 500; font-size: 21px; color: var(--ink); margin: 26px 0 12px; }
+  .row { grid-template-columns: minmax(0, 1fr) 70px !important; grid-template-areas: "lab lab" "bar val"; gap: 6px 12px; margin: 0 0 14px; font-size: 15px; }
+  .row .lab { grid-area: lab; color: var(--ink-soft); }
+  .row .bar { grid-area: bar; height: 26px; background: linear-gradient(to right, transparent calc(33.3% - 1px), rgba(20,23,31,.55) calc(33.3% - 1px), rgba(20,23,31,.55) 33.3%, transparent 33.3%); }
+  .bar i { top: 0; height: 26px; }
+  .bar i.pos { background: var(--acento); border-radius: 0 4px 4px 0; }
+  .bar i.neg { background: #8A8D96; border-radius: 4px 0 0 4px; }
+  .row .val { grid-area: val; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 17px; color: var(--ink); text-align: left; font-variant-numeric: tabular-nums; }
+  .chart-note, .know-note { font-size: 14.5px; color: var(--ink-mute); }
+  .design { gap: clamp(24px, 4vw, 56px); margin-top: clamp(56px, 6vw, 96px); grid-template-columns: 2fr 3fr; }
+  .side { background: transparent !important; border: 0; padding: 0; border-radius: 0; }
+  .side-h { margin-bottom: 14px; }
+  .cards { gap: clamp(20px, 3vw, 44px); }
+  .r { background: transparent; border: 0; border-top: 1px solid var(--ink); border-radius: 0; padding: 18px 0 0; }
+  .r b { font-size: clamp(36px, 3.6vw, 54px) !important; line-height: 1.05; margin-bottom: 12px; }
+  .r.pos b { color: var(--acento) !important; } .r.neg b { color: var(--fails) !important; } .r.zero b { color: var(--ink-mute) !important; }
+  .r span { font-size: 16.5px; color: var(--ink); }
+  .r em { font-size: 14.5px; color: var(--ink-mute); }
+  .know-res { border-top: 1px solid var(--rule); }
+  .know-res a { color: var(--ink); text-decoration-color: var(--acento); }
+
+  /* Lo que viene, Evals, iniciativas: sin bandejas */
+  .next-grid { border-top: 0; gap: clamp(24px, 4vw, 56px); }
+  .next-item, .next-item + .next-item { padding: 20px 0 0; border-right: 0; border-top: 1px solid var(--ink); }
+  .next-item h3 { font-size: clamp(24px, 2.2vw, 32px); line-height: 1.15; }
+  .next-k { color: var(--acento) !important; }
+  .next-cta { border-bottom-color: var(--acento); color: var(--ink); }
+  .ev-steps { border-top: 0; gap: clamp(20px, 2.4vw, 36px); }
+  .ev-step, .ev-step + .ev-step { padding: 14px 0 0; border-left: 0; border-top: 1px solid rgba(20,23,31,.5); }
+  .ev-n { font: 500 clamp(30px, 2.8vw, 42px)/1 var(--display); color: var(--acento); margin-bottom: 10px; }
+  .ev-step h3 { font-size: clamp(22px, 1.9vw, 28px); }
+  .ev-rules li { font-size: 18px; }
+  .init-scroll .init-name { font-size: clamp(32px, 3.6vw, 54px) !important; line-height: 1.1; }
+  .init-stage { background: var(--crema); border-radius: var(--radio); }
+  .init-scroll .initiative { border-top: 1px solid var(--rule); }
+  .publication-card, .connector-card, .placeholder-card, .conv-event, .form-card:not(.dark) { background: #FFF; border: 1px solid var(--rule); border-radius: var(--radio); box-shadow: none; }
+  .connector-card { border-left: 1px solid var(--rule); }
+  .brief-card { border-style: dashed; background: transparent; }
+  .product { background: transparent; border: 0; border-top: 1px solid var(--ink); border-radius: 0; }
+  .product .p-body { padding-left: 0; padding-right: 0; }
+  .partners-invite { border-radius: var(--radio); }
+  .split-pull, .al-label { color: var(--ink-mute); }
+
+  @media (max-width: 900px) {
+    .container { padding: 0 22px; }
+    .hero-after .hero-meta { grid-template-columns: 1fr; }
+    .design, .cards { grid-template-columns: 1fr; }
+    .photo-band { aspect-ratio: auto; min-height: 420px; }
+  }
+  .hero-inner, .band-inner { width: 100%; }
+  .hero-photo-full h1 { max-width: 24ch !important; }
+  footer.site { margin-top: var(--aire); }
 </style>
 </head>
 <body>
@@ -1941,20 +2082,6 @@
   </section>
   <section data-view="inicio" class="hero-after">
     <div class="container">
-      <div class="hero-meta">
-        <div class="stat">
-          <div class="num" data-num="total">1912</div>
-          <div class="lbl" data-i18n="hero.stat0">documentos sobre IA, educación y ciencia del aprendizaje</div>
-        </div>
-        <div class="stat">
-          <div class="num" data-num="n1_sobre_ia">71</div>
-          <div class="lbl" data-i18n="hero.stat1">ensayos aleatorios que miden el efecto de la IA en el aprendizaje</div>
-        </div>
-        <div class="stat">
-          <div class="num">4</div>
-          <div class="lbl" data-i18n="hero.stat4">idiomas: ES · EN · PT · FR</div>
-        </div>
-      </div>
       <nav class="map" aria-label="Iniciativas">
         <a href="iniciativas/el-director-libre.html"><div class="pic" style="background-image:url(mk/img/cover-director-libre.jpg);background-position:center 20%"></div><div class="txt"><div class="who" data-i18n="map.dl">Directores escolares</div><div class="name">El Director LIBRE</div></div></a>
         <a href="iniciativas/la-ia-en-el-aula.html"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="map.aula">Docentes</div><div class="name">La IA en el Aula · Teach + IA</div></div></a>
@@ -1971,7 +2098,7 @@
     <img class="band-bg" src="img/fotos/alumna-red.jpg" alt="" loading="lazy" style="object-position:center 28%" />
     <div class="container band-inner">
       <div class="band-k" data-i18n="nav.network">La red</div>
-      <h2 class="band-h" data-i18n="band.red.h">Investigadores, gobiernos, universidades, empresas y escuelas en la misma mesa.</h2>
+      <h2 class="band-h" data-i18n="band.red.h">Todos en la misma mesa.</h2>
     </div>
   </section>
   <section data-view="red" id="red" class="epigraph" style="border-top: 0;">
@@ -2987,7 +3114,7 @@ const I18N = {
     'band.ev.h': 'Más de 1.900 documentos, cada uno con su nivel de evidencia.',
     'band.evals.h': 'Cada puntaje, con su evidencia.',
     'band.init.h': 'Programas que ya están en las aulas.',
-    'band.red.h': 'Investigadores, gobiernos, universidades, empresas y escuelas en la misma mesa.',
+    'band.red.h': 'Todos en la misma mesa.',
     'nav.home': 'Inicio',
     'nav.evals': 'Evals',
     'nav.network': 'La red',
@@ -3389,7 +3516,7 @@ const I18N = {
     'band.ev.h': 'More than 1,900 documents, each with its level of evidence.',
     'band.evals.h': 'Every score, with its evidence.',
     'band.init.h': 'Programs already in classrooms.',
-    'band.red.h': 'Researchers, governments, universities, companies and schools at the same table.',
+    'band.red.h': 'Everyone at the same table.',
     'nav.home': 'Home',
     'nav.evals': 'Evals',
     'nav.network': 'The network',
@@ -3791,7 +3918,7 @@ const I18N = {
     'band.ev.h': 'Mais de 1.900 documentos, cada um com seu nível de evidência.',
     'band.evals.h': 'Cada pontuação, com sua evidência.',
     'band.init.h': 'Programas que já estão nas salas de aula.',
-    'band.red.h': 'Pesquisadores, governos, universidades, empresas e escolas na mesma mesa.',
+    'band.red.h': 'Todos na mesma mesa.',
     'nav.home': 'Início',
     'nav.evals': 'Evals',
     'nav.network': 'A rede',
@@ -4193,7 +4320,7 @@ const I18N = {
     'band.ev.h': 'Plus de 1 900 documents, chacun avec son niveau de preuve.',
     'band.evals.h': 'Chaque note, avec sa preuve.',
     'band.init.h': 'Des programmes déjà dans les classes.',
-    'band.red.h': 'Chercheurs, gouvernements, universités, entreprises et écoles autour de la même table.',
+    'band.red.h': 'Tous autour de la même table.',
     'nav.home': 'Accueil',
     'nav.evals': 'Evals',
     'nav.network': 'Le réseau',
