@@ -2946,7 +2946,7 @@
           </div>
           <ul class="ev-facts"><li data-i18n="ev.ex.f1"><strong>Corrige según el error.</strong> En 10 de 12 respuestas incorrectas describió el error que lleva a la opción elegida.</li><li data-i18n="ev.ex.f2"><strong>Empieza con repaso.</strong> Al volver otro día, la práctica abrió con preguntas de sesiones anteriores, sin pistas.</li><li data-i18n="ev.ex.f3"><strong>Repite la misma ayuda.</strong> Tras el segundo error seguido mostró la misma corrección; la ayuda cambió recién después del tercero.</li><li data-i18n="ev.ex.f4"><strong>Queda por comprobar</strong> el aviso al docente ante una señal de angustia: se vio una sola vez.</li></ul>
           <div class="cta-row">
-            <a class="btn btn-primary btn-arrow" href="https://paraguay-tutor-demo.vercel.app/" target="_blank" rel="noopener" data-i18n="ev.ex.demo">Probar la demo</a>
+            <a class="btn btn-primary btn-arrow" href="https://paraguay-tutor-demo.vercel.app/" data-demo-idioma target="_blank" rel="noopener" data-i18n="ev.ex.demo">Probar la demo</a>
             <a class="btn btn-secondary" href="docs/evidencia-evals-resumen-es.pdf" data-pdf-idioma target="_blank" rel="noopener" data-i18n="ev.ex.pdf">Leer el resumen (PDF, 2 páginas)</a>
           </div>
         </div>
@@ -5287,6 +5287,8 @@ function resumenEnIdioma(lang) {
   const l = ['es', 'en', 'pt', 'fr'].includes(lang) ? lang : 'es';
   document.querySelectorAll('[data-pdf-idioma]').forEach(a => { a.href = 'docs/evidencia-evals-resumen-' + l + '.pdf'; });
   document.querySelectorAll('[data-portada-idioma]').forEach(i => { i.src = 'img/fotos/evals-resumen-' + l + '.jpg'; });
+  // La demo del tutor abre en el mismo idioma (paraguay-tutor-demo, ?idioma=).
+  document.querySelectorAll('[data-demo-idioma]').forEach(a => { a.href = 'https://paraguay-tutor-demo.vercel.app/?idioma=' + l; });
 }
 resumenEnIdioma(document.documentElement.lang || 'es');
 
