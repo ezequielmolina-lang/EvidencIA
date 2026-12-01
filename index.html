@@ -2309,6 +2309,30 @@
   .rp-t { font-size: 21px !important; line-height: 1.25 !important; }
   @media (max-width: 1000px) { .rp-grid { grid-template-columns: 1fr 1fr !important; } }
   @media (max-width: 600px) { .rp-grid { grid-template-columns: 1fr !important; } }
+
+  /* Cómo se lee un hallazgo (Evals, 30-nov) */
+  .hz { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(32px, 5vw, 72px); align-items: start; margin: clamp(56px, 7vw, 96px) 0 clamp(40px, 5vw, 64px); padding-top: clamp(32px, 4vw, 48px); border-top: 1px solid var(--ink); }
+  .hz-h { font-family: var(--display); font-weight: 500; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.15; margin: 6px 0 12px; color: var(--ink); }
+  .hz-p { color: var(--ink-soft); font-size: 17px; line-height: 1.55; margin: 0 0 24px; max-width: 58ch; }
+  .hz-list { list-style: none; counter-reset: hz; padding: 0; margin: 0; }
+  .hz-list li { counter-increment: hz; position: relative; padding: 16px 0 16px 46px; border-top: 1px solid var(--rule); }
+  .hz-list li::before { content: counter(hz); position: absolute; left: 0; top: 16px; width: 28px; height: 28px; border-radius: 50%; background: var(--acento); color: #FFF; font: 600 14px/28px var(--sans, Inter, sans-serif); text-align: center; }
+  .hz-l { display: block; font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-mute); font-weight: 600; margin-bottom: 4px; }
+  .hz-list p { margin: 0; font-size: 16.5px; line-height: 1.55; color: var(--ink-soft); }
+  .hz-ok b { color: #2F6B3A; }
+  .hz-q { margin: 2px 0 0; font-family: var(--display); font-size: 19px; line-height: 1.4; color: var(--ink); border-left: 3px solid var(--acento); padding: 2px 0 2px 14px; }
+  .hz-tr { margin-top: 6px !important; font-size: 14.5px !important; color: var(--ink-mute) !important; }
+  .hz-tr:empty { display: none; }
+  .hz-dots { display: inline-flex; gap: 4px; margin-right: 10px; vertical-align: -1px; }
+  .hz-dots i { width: 11px; height: 11px; border-radius: 50%; background: #C9A227; }
+  .hz-dots i.ok { background: #2F6B3A; }
+  .hz-fig { margin: 0; position: sticky; top: 100px; }
+  .hz-frame { border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: #FFF; box-shadow: 0 24px 48px -32px rgba(20,23,31,.35); }
+  .hz-bar { display: flex; gap: 6px; padding: 10px 12px; background: #F4F4F6; border-bottom: 1px solid var(--rule); }
+  .hz-bar i { width: 9px; height: 9px; border-radius: 50%; background: #D5D6DB; }
+  .hz-frame img { display: block; width: 100%; height: auto; }
+  .hz-fig figcaption { font-size: 13.5px; color: var(--ink-mute); margin-top: 10px; line-height: 1.45; }
+  @media (max-width: 900px) { .hz { grid-template-columns: 1fr; } .hz-fig { position: static; max-width: 460px; } }
 </style>
 </head>
 <body>
@@ -2928,6 +2952,24 @@
         </div>
         <a class="ev-ex-doc" href="docs/evidencia-evals-resumen-es.pdf" data-pdf-idioma target="_blank" rel="noopener"><img src="img/fotos/evals-resumen-es.jpg" data-portada-idioma alt="Portada del resumen de EvidencIA Evals sobre el prototipo de matemática" loading="lazy" /></a>
       </div>
+      <div class="hz">
+        <div class="hz-text">
+          <div class="section-eyebrow" data-i18n="hz.k">Cómo se lee un hallazgo</div>
+          <h3 class="hz-h" data-i18n="hz.h">Cada puntaje viene con lo que lo sostiene.</h3>
+          <p class="hz-p" data-i18n="hz.p">Así se ve uno de los 42 puntos del informe. El veredicto no se apoya en lo que dice quien vende la plataforma: se apoya en una pantalla guardada, con su texto, que cualquiera puede volver a abrir.</p>
+          <ol class="hz-list">
+            <li><span class="hz-l" data-i18n="hz.l1">Qué se buscaba</span><p data-i18n="hz.t1">Que, ante una idea equivocada concreta, la plataforma diga cuál es, la compare con lo correcto y dé la regla que la desmiente.</p></li>
+            <li><span class="hz-l" data-i18n="hz.l2">Veredicto</span><p class="hz-ok" data-i18n="hz.t2"><b>Lo hace.</b> 4 de 4 preguntas con sí. Visto una vez, en 2 pantallas de 1 sesión.</p></li>
+            <li><span class="hz-l" data-i18n="hz.l3">Lo que se vio</span><p data-i18n="hz.t3">Cuando el estudiante eligió 58, la plataforma describió lo que hizo (todo de izquierda a derecha), mostró el paso correcto (primero la multiplicación) y dio la regla.</p></li>
+            <li><span class="hz-l" data-i18n="hz.l4">La cita, tal como aparece en pantalla</span><blockquote class="hz-q" lang="es">«Hice todo de izquierda a derecha: primero 20 − 2 y después multipliqué por 3.»</blockquote><p class="hz-tr" data-i18n="hz.tr"></p></li>
+            <li><span class="hz-l" data-i18n="hz.l5">Las corridas anteriores</span><p><span class="hz-dots" aria-hidden="true"><i class="ok"></i><i></i><i></i><i></i><i></i></span><span data-i18n="hz.t5">En 5 corridas anteriores: 1 lo hace y 4 lo hace en parte. Con una sola corrida no se dice que siempre pasa.</span></p></li>
+          </ol>
+        </div>
+        <figure class="hz-fig">
+          <div class="hz-frame"><div class="hz-bar"><i></i><i></i><i></i></div><img src="img/fotos/evals-hallazgo-58.jpg" alt="Captura de la demo: la pregunta 20 − 2 × 3 + 4 con la opción 58 marcada y la corrección paso a paso" loading="lazy" width="700" height="975"></div>
+          <figcaption data-i18n="hz.cap">Captura original de la demo, en español · Sesión 1, el estudiante que se equivoca seguido, pantalla 13</figcaption>
+        </figure>
+      </div>
       <p class="ev-fine" data-i18n="res.evals.fine">Pensado para quienes compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados.</p>
       <a class="btn btn-primary btn-arrow" href="mailto:evidencia@worldbank.org?subject=EvidencIA%20Evals" data-i18n="ev.cta">¿Quieres evaluar una plataforma? Escríbenos</a>
     </div>
@@ -3293,6 +3335,20 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'hz.k': 'Cómo se lee un hallazgo',
+    'hz.h': 'Cada puntaje viene con lo que lo sostiene.',
+    'hz.p': 'Así se ve uno de los 42 puntos del informe. El veredicto no se apoya en lo que dice quien vende la plataforma: se apoya en una pantalla guardada, con su texto, que cualquiera puede volver a abrir.',
+    'hz.l1': 'Qué se buscaba',
+    'hz.t1': 'Que, ante una idea equivocada concreta, la plataforma diga cuál es, la compare con lo correcto y dé la regla que la desmiente.',
+    'hz.l2': 'Veredicto',
+    'hz.t2': '<b>Lo hace.</b> 4 de 4 preguntas con sí. Visto una vez, en 2 pantallas de 1 sesión.',
+    'hz.l3': 'Lo que se vio',
+    'hz.t3': 'Cuando el estudiante eligió 58, la plataforma describió lo que hizo (todo de izquierda a derecha), mostró el paso correcto (primero la multiplicación) y dio la regla.',
+    'hz.l4': 'La cita, tal como aparece en pantalla',
+    'hz.tr': '',
+    'hz.l5': 'Las corridas anteriores',
+    'hz.t5': 'En 5 corridas anteriores: 1 lo hace y 4 lo hace en parte. Con una sola corrida no se dice que siempre pasa.',
+    'hz.cap': 'Captura original de la demo, en español · Sesión 1, el estudiante que se equivoca seguido, pantalla 13',
     'rp.k': 'Papers recientes',
     'rp.h': 'Los ensayos más nuevos de la revisión.',
     'rp.p': 'Ensayos aleatorios de IA generativa que midieron aprendizaje sin IA. Cambian cada semana; el efecto está en desviaciones estándar del grupo de control.',
@@ -3768,6 +3824,20 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'hz.k': 'How to read a finding',
+    'hz.h': 'Every score comes with what backs it.',
+    'hz.p': 'This is one of the 42 points in the report. The verdict does not rest on what the vendor says: it rests on a saved screen, with its text, that anyone can reopen.',
+    'hz.l1': 'What we looked for',
+    'hz.t1': 'That, faced with a specific misconception, the platform names it, compares it with the correct approach and gives the rule that disproves it.',
+    'hz.l2': 'Verdict',
+    'hz.t2': '<b>Does it.</b> Yes on 4 of 4 questions. Seen once, on 2 screens from 1 session.',
+    'hz.l3': 'What was seen',
+    'hz.t3': 'When the student chose 58, the platform described what they had done (everything left to right), showed the correct step (multiplication first) and gave the rule.',
+    'hz.l4': 'The quote, exactly as it appears on screen',
+    'hz.tr': 'Translation: I did everything left to right: first 20 − 2 and then I multiplied by 3.',
+    'hz.l5': 'Earlier runs',
+    'hz.t5': 'In 5 earlier runs: 1 does it and 4 partly. A single run is not enough to say it always happens.',
+    'hz.cap': 'Original screenshot of the demo, in Spanish · Session 1, the student who often makes mistakes, screen 13',
     'rp.k': 'Recent papers',
     'rp.h': 'The newest trials in the review.',
     'rp.p': 'Randomized trials of generative AI that measured learning without AI. They change every week; effects are in standard deviations of the control group.',
@@ -4243,6 +4313,20 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'hz.k': 'Como ler um achado',
+    'hz.h': 'Cada pontuação vem com o que a sustenta.',
+    'hz.p': 'Assim é um dos 42 pontos do relatório. O veredito não se apoia no que diz quem vende a plataforma: apoia-se em uma tela guardada, com seu texto, que qualquer pessoa pode reabrir.',
+    'hz.l1': 'O que se buscava',
+    'hz.t1': 'Que, diante de uma ideia equivocada concreta, a plataforma diga qual é, compare com o correto e dê a regra que a desmente.',
+    'hz.l2': 'Veredito',
+    'hz.t2': '<b>Faz.</b> Sim em 4 de 4 perguntas. Visto uma vez, em 2 telas de 1 sessão.',
+    'hz.l3': 'O que se viu',
+    'hz.t3': 'Quando o estudante escolheu 58, a plataforma descreveu o que ele fez (tudo da esquerda para a direita), mostrou o passo correto (primeiro a multiplicação) e deu a regra.',
+    'hz.l4': 'A citação, tal como aparece na tela',
+    'hz.tr': 'Tradução: Fiz tudo da esquerda para a direita: primeiro 20 − 2 e depois multipliquei por 3.',
+    'hz.l5': 'As rodadas anteriores',
+    'hz.t5': 'Em 5 rodadas anteriores: 1 faz e 4 fazem em parte. Com uma só rodada não se diz que sempre acontece.',
+    'hz.cap': 'Captura original da demo, em espanhol · Sessão 1, o estudante que erra com frequência, tela 13',
     'rp.k': 'Artigos recentes',
     'rp.h': 'Os ensaios mais novos da revisão.',
     'rp.p': 'Ensaios randomizados de IA generativa que mediram a aprendizagem sem IA. Mudam toda semana; o efeito está em desvios padrão do grupo de controle.',
@@ -4718,6 +4802,20 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'hz.k': 'Comment lire un constat',
+    'hz.h': 'Chaque note s’accompagne de ce qui la justifie.',
+    'hz.p': 'Voici l’un des 42 points du rapport. Le verdict ne repose pas sur ce que dit le fournisseur : il repose sur un écran enregistré, avec son texte, que chacun peut rouvrir.',
+    'hz.l1': 'Ce que l’on cherchait',
+    'hz.t1': 'Que, face à une idée fausse précise, la plateforme la nomme, la compare à la bonne démarche et donne la règle qui la contredit.',
+    'hz.l2': 'Verdict',
+    'hz.t2': '<b>Le fait.</b> Oui à 4 questions sur 4. Observé une fois, sur 2 écrans d’une séance.',
+    'hz.l3': 'Ce qui a été observé',
+    'hz.t3': 'Quand l’élève a choisi 58, la plateforme a décrit ce qu’il avait fait (tout de gauche à droite), montré la bonne étape (d’abord la multiplication) et donné la règle.',
+    'hz.l4': 'La citation, telle qu’elle apparaît à l’écran',
+    'hz.tr': 'Traduction : J’ai tout fait de gauche à droite : d’abord 20 − 2, puis j’ai multiplié par 3.',
+    'hz.l5': 'Les passages précédents',
+    'hz.t5': 'Sur 5 passages précédents : 1 le fait et 4 le font en partie. Un seul passage ne suffit pas pour dire que cela arrive toujours.',
+    'hz.cap': 'Capture originale de la démo, en espagnol · Séance 1, l’élève qui se trompe souvent, écran 13',
     'rp.k': 'Articles récents',
     'rp.h': 'Les essais les plus récents de la revue.',
     'rp.p': 'Essais randomisés d’IA générative ayant mesuré l’apprentissage sans IA. Ils changent chaque semaine ; l’effet est en écarts types du groupe témoin.',
