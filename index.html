@@ -2411,7 +2411,7 @@
       <p class="tm-lead" data-i18n="tm.lead">Una base de evidencia, dos maneras de usarla: lee lo que encontraron los ensayos o pregúntale a tu IA.</p>
       <nav class="map tabmap duo" aria-label="Dos maneras de usar la evidencia">
         <a href="#evidencia"><div class="pic" style="background-image:url(img/fotos/papers-neutro.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="nav.research">Revisión viva</div><div class="name" data-i18n="evh.h">Qué encontraron los ensayos sobre IA y aprendizaje.</div></div></a>
-        <a href="#conector"><div class="pic" style="background-image:url(img/fotos/conector.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="cx.name">Conector de EvidencIA</div><div class="name" data-i18n="tc.cx.t">Pregúntale a tu IA y recibe la evidencia con su fuente</div></div></a>
+        <a href="#conector"><div class="pic" data-conector-idioma style="background-image:url(img/fotos/conector-es.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="cx.name">Conector de EvidencIA</div><div class="name" data-i18n="tc.cx.t">Pregúntale a tu IA y recibe la evidencia con su fuente</div></div></a>
       </nav>
       <nav class="map tabmap trio" aria-label="Más de la red">
         <a href="#red"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
@@ -5334,6 +5334,8 @@ function resumenEnIdioma(lang) {
   document.querySelectorAll('[data-portada-idioma]').forEach(i => { i.src = 'img/fotos/evals-resumen-' + l + '.jpg'; });
   // Captura del hallazgo: en español la del informe; en otro idioma, la misma pantalla de la demo traducida.
   document.querySelectorAll('[data-captura-idioma]').forEach(i => { i.src = l === 'es' ? 'img/fotos/evals-hallazgo-58.jpg' : 'img/fotos/evals-hallazgo-58-' + l + '.jpg'; });
+  // Tarjeta del Conector en el inicio: la captura de la respuesta en el idioma de la página.
+  document.querySelectorAll('[data-conector-idioma]').forEach(d => { d.style.backgroundImage = 'url(img/fotos/conector-' + l + '.jpg)'; });
   // La demo del tutor abre en el mismo idioma (paraguay-tutor-demo, ?idioma=).
   document.querySelectorAll('[data-demo-idioma]').forEach(a => { a.href = 'https://paraguay-tutor-demo.vercel.app/?idioma=' + l; });
 }
