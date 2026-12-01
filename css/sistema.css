@@ -71,3 +71,10 @@ h1 em, .section-title em { font-style: italic; font-weight: 400; color: inherit;
 /* acento azul; el logo sigue dorado (30-nov) */
 :root { --gold: #1D4ED8; --gold-deep: #1E3A8A; }
 .brand b, .brand-word b { color: #A8701A !important; }
+
+/* Secciones oscuras (1-dic-2026). El título heredaba la tinta oscura de .section-title y desaparecía sobre el fondo
+   oscuro; las tarjetas blancas dentro de esas secciones heredaban el texto blanco de la sección. */
+section.block.dark .section-title, section.block.dark h2 { color: #FFFFFF; }
+section.block.dark .col-card, section.block.dark .res-card, section.block.dark .team-card, section.block.dark .tool { color: var(--ink-soft); }
+section.block.dark .col-card h3, section.block.dark .res-card h3, section.block.dark .res-card h4, section.block.dark .team-card h3,
+section.block.dark .tool h3 { color: var(--ink); }
