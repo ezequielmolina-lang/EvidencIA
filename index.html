@@ -2347,6 +2347,13 @@
     .photo-band .band-k { color: var(--acento) !important; }
     body.tabs section.photo-band[data-view]:not(.view-on) { display: none !important; }
   }
+
+  /* Seis pasos en tres columnas (1-dic-2026) */
+  .ev-steps { grid-template-columns: repeat(3, 1fr) !important; }
+  .ev-step:nth-child(3n+1) { padding-left: 0 !important; border-left: 0 !important; }
+  .ev-step:nth-child(n+4) { border-top: 1px solid var(--rule); }
+  .ev-step:nth-child(3) .ev-n, .ev-step:nth-child(3) h3 { color: var(--acento); }
+  @media (max-width: 900px) { .ev-steps { grid-template-columns: 1fr !important; } .ev-step { padding-left: 0 !important; border-left: 0 !important; } .ev-step + .ev-step { border-top: 1px solid var(--rule); } }
 </style>
 </head>
 <body>
@@ -2932,10 +2939,12 @@
       <p class="section-lede" data-i18n="res.evals.hook">EvidencIA Evals recorre una plataforma de aprendizaje como lo haría un estudiante y entrega un diagnóstico en el que cada puntaje cita su evidencia: una captura y el texto de la página, guardados para poder revisarlos un año después. Lo que no se pudo observar se informa como no evaluado, nunca como un cero.</p>
       <div class="ev-h" data-i18n="ev.steps.h">Cómo funciona</div>
       <div class="ev-steps">
-        <div class="ev-step"><div class="ev-n">01</div><h3 data-i18n="ev.s1.h">Recorre</h3><p data-i18n="ev.s1.p">Entra a la plataforma con cuentas de prueba y la usa como lo haría un estudiante o un docente.</p></div>
-        <div class="ev-step"><div class="ev-n">02</div><h3 data-i18n="ev.s2.h">Guarda</h3><p data-i18n="ev.s2.p">Cada pantalla queda guardada con su texto y una huella digital que prueba que no cambió.</p></div>
-        <div class="ev-step"><div class="ev-n">03</div><h3 data-i18n="ev.s3.h">Juzga</h3><p data-i18n="ev.s3.p">Un modelo evalúa cada criterio y solo puede citar evidencia que de verdad recibió.</p></div>
-        <div class="ev-step"><div class="ev-n">04</div><h3 data-i18n="ev.s4.h">Informa</h3><p data-i18n="ev.s4.p">Un informe en lenguaje claro, en HTML y PDF, donde cada puntaje lleva su evidencia.</p></div>
+        <div class="ev-step"><div class="ev-n">01</div><h3 data-i18n="ev.s1.h">Instrumento</h3><p data-i18n="ev.s1.p">Parte de una lista de criterios tomados de marcos de referencia de ciencia del aprendizaje, seguridad y protección de datos, ajustada a cómo se va a usar la plataforma.</p></div>
+        <div class="ev-step"><div class="ev-n">02</div><h3 data-i18n="ev.s2.h">Plan</h3><p data-i18n="ev.s2.p">Recorre la plataforma una primera vez y propone un plan con capturas: qué va a probar, con qué estudiantes de prueba y qué no se puede evaluar sin documentos.</p></div>
+        <div class="ev-step"><div class="ev-n">03</div><h3 data-i18n="ev.s3.h">Una persona aprueba</h3><p data-i18n="ev.s3.p">Alguien del equipo revisa el plan, lo corrige y lo aprueba antes de gastar. Nada con consecuencias reales corre sin su firma.</p></div>
+        <div class="ev-step"><div class="ev-n">04</div><h3 data-i18n="ev.s4.h">Recorre y guarda</h3><p data-i18n="ev.s4.p">Usa la plataforma con cuentas de prueba, como un estudiante o un docente, y guarda cada pantalla con su texto y una huella digital que prueba que no cambió.</p></div>
+        <div class="ev-step"><div class="ev-n">05</div><h3 data-i18n="ev.s5.h">Juzga</h3><p data-i18n="ev.s5.p">Un modelo evalúa cada criterio y solo puede citar evidencia que de verdad recibió.</p></div>
+        <div class="ev-step"><div class="ev-n">06</div><h3 data-i18n="ev.s6.h">Informa</h3><p data-i18n="ev.s6.p">Un informe en lenguaje claro, en HTML y PDF, donde cada puntaje lleva su evidencia.</p></div>
       </div>
       <div class="ev-rules">
         <div class="ev-h" data-i18n="ev.rules.h">Tres reglas</div>
@@ -3349,6 +3358,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
+    'ev.s5.h': 'Juzga',
+    'ev.s5.p': 'Un modelo evalúa cada criterio y solo puede citar evidencia que de verdad recibió.',
+    'ev.s6.h': 'Informa',
+    'ev.s6.p': 'Un informe en lenguaje claro, en HTML y PDF, donde cada puntaje lleva su evidencia.',
     'hz.q': '«Hice todo de izquierda a derecha: primero 20 − 2 y después multipliqué por 3.»',
     'hz.k': 'Cómo se lee un hallazgo',
     'hz.h': 'Cada puntaje viene con lo que lo sostiene.',
@@ -3458,14 +3471,14 @@ const I18N = {
     'next.ife.p': 'Plenario en la Conferencia IFE del Tecnológico de Monterrey.',
     'next.ife.cta': 'Ver el evento',
     'ev.steps.h': 'Cómo funciona',
-    'ev.s1.h': 'Recorre',
-    'ev.s1.p': 'Entra a la plataforma con cuentas de prueba y la usa como lo haría un estudiante o un docente.',
-    'ev.s2.h': 'Guarda',
-    'ev.s2.p': 'Cada pantalla queda guardada con su texto y una huella digital que prueba que no cambió.',
-    'ev.s3.h': 'Juzga',
-    'ev.s3.p': 'Un modelo evalúa cada criterio y solo puede citar evidencia que de verdad recibió.',
-    'ev.s4.h': 'Informa',
-    'ev.s4.p': 'Un informe en lenguaje claro, en HTML y PDF, donde cada puntaje lleva su evidencia.',
+    'ev.s1.h': 'Instrumento',
+    'ev.s1.p': 'Parte de una lista de criterios tomados de marcos de referencia de ciencia del aprendizaje, seguridad y protección de datos, ajustada a cómo se va a usar la plataforma.',
+    'ev.s2.h': 'Plan',
+    'ev.s2.p': 'Recorre la plataforma una primera vez y propone un plan con capturas: qué va a probar, con qué estudiantes de prueba y qué no se puede evaluar sin documentos.',
+    'ev.s3.h': 'Una persona aprueba',
+    'ev.s3.p': 'Alguien del equipo revisa el plan, lo corrige y lo aprueba antes de gastar. Nada con consecuencias reales corre sin su firma.',
+    'ev.s4.h': 'Recorre y guarda',
+    'ev.s4.p': 'Usa la plataforma con cuentas de prueba, como un estudiante o un docente, y guarda cada pantalla con su texto y una huella digital que prueba que no cambió.',
     'ev.rules.h': 'Tres reglas',
     'ev.r1': '<strong>Lo que no se vio no es un cero.</strong> Se informa como no evaluado, con la evidencia que habría hecho falta. Esconder una parte de la plataforma no mejora la nota.',
     'ev.r2': '<strong>Una corrida no es unanimidad.</strong> El informe dice cuántas corridas hubo y no afirma más de lo que ellas sostienen.',
@@ -3839,6 +3852,10 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
+    'ev.s5.h': 'Judges',
+    'ev.s5.p': 'A model scores each criterion and can only cite evidence it actually received.',
+    'ev.s6.h': 'Reports',
+    'ev.s6.p': 'A plain-language report, in HTML and PDF, where every score carries its evidence.',
     'hz.q': '«I did everything from left to right: first 20 − 2 and then I multiplied by 3.»',
     'hz.k': 'How to read a finding',
     'hz.h': 'Every score comes with what backs it.',
@@ -3948,14 +3965,14 @@ const I18N = {
     'next.ife.p': 'Plenary at the IFE Conference, Tecnológico de Monterrey.',
     'next.ife.cta': 'See the event',
     'ev.steps.h': 'How it works',
-    'ev.s1.h': 'Walks through',
-    'ev.s1.p': 'Logs into the platform with test accounts and uses it as a student or teacher would.',
-    'ev.s2.h': 'Records',
-    'ev.s2.p': 'Every screen is stored with its text and a digital fingerprint that proves it has not changed.',
-    'ev.s3.h': 'Judges',
-    'ev.s3.p': 'A model scores each criterion and can only cite evidence it actually received.',
-    'ev.s4.h': 'Reports',
-    'ev.s4.p': 'A plain-language report, in HTML and PDF, where every score carries its evidence.',
+    'ev.s1.h': 'Instrument',
+    'ev.s1.p': 'It starts from a list of criteria drawn from frameworks on the science of learning, safety and data protection, adjusted to how the platform will be used.',
+    'ev.s2.h': 'Plan',
+    'ev.s2.p': 'It walks through the platform once and proposes a plan with screenshots: what it will test, with which test students, and what cannot be assessed without documents.',
+    'ev.s3.h': 'A person approves',
+    'ev.s3.p': 'Someone on the team reviews the plan, edits it and approves it before any money is spent. Nothing with real-world consequences runs without their sign-off.',
+    'ev.s4.h': 'Walks through and records',
+    'ev.s4.p': 'It uses the platform with test accounts, as a student or teacher would, and stores every screen with its text and a digital fingerprint that proves it has not changed.',
     'ev.rules.h': 'Three rules',
     'ev.r1': '<strong>What was not seen is not a zero.</strong> It is reported as not evaluated, with the evidence that would have been needed. Hiding part of a platform does not improve its score.',
     'ev.r2': '<strong>One run is not consensus.</strong> The report says how many runs there were and claims no more than they support.',
@@ -4329,6 +4346,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
+    'ev.s5.h': 'Julga',
+    'ev.s5.p': 'Um modelo avalia cada critério e só pode citar evidência que de fato recebeu.',
+    'ev.s6.h': 'Informa',
+    'ev.s6.p': 'Um relatório em linguagem clara, em HTML e PDF, em que cada pontuação traz sua evidência.',
     'hz.q': '«Fiz tudo da esquerda para a direita: primeiro 20 − 2 e depois multipliquei por 3.»',
     'hz.k': 'Como ler um achado',
     'hz.h': 'Cada pontuação vem com o que a sustenta.',
@@ -4438,14 +4459,14 @@ const I18N = {
     'next.ife.p': 'Plenária na Conferência IFE do Tecnológico de Monterrey.',
     'next.ife.cta': 'Ver o evento',
     'ev.steps.h': 'Como funciona',
-    'ev.s1.h': 'Percorre',
-    'ev.s1.p': 'Entra na plataforma com contas de teste e a usa como faria um estudante ou um professor.',
-    'ev.s2.h': 'Registra',
-    'ev.s2.p': 'Cada tela fica guardada com seu texto e uma impressão digital que prova que não mudou.',
-    'ev.s3.h': 'Julga',
-    'ev.s3.p': 'Um modelo avalia cada critério e só pode citar evidência que de fato recebeu.',
-    'ev.s4.h': 'Informa',
-    'ev.s4.p': 'Um relatório em linguagem clara, em HTML e PDF, em que cada pontuação traz sua evidência.',
+    'ev.s1.h': 'Instrumento',
+    'ev.s1.p': 'Parte de uma lista de critérios tirados de marcos de referência de ciência da aprendizagem, segurança e proteção de dados, ajustada a como a plataforma será usada.',
+    'ev.s2.h': 'Plano',
+    'ev.s2.p': 'Percorre a plataforma uma primeira vez e propõe um plano com capturas: o que vai testar, com quais estudantes de teste e o que não dá para avaliar sem documentos.',
+    'ev.s3.h': 'Uma pessoa aprova',
+    'ev.s3.p': 'Alguém da equipe revisa o plano, corrige e aprova antes de gastar. Nada com consequências reais roda sem a sua assinatura.',
+    'ev.s4.h': 'Percorre e registra',
+    'ev.s4.p': 'Usa a plataforma com contas de teste, como um estudante ou um professor, e guarda cada tela com seu texto e uma impressão digital que prova que não mudou.',
     'ev.rules.h': 'Três regras',
     'ev.r1': '<strong>O que não foi visto não é zero.</strong> É informado como não avaliado, com a evidência que teria sido necessária. Esconder parte da plataforma não melhora a nota.',
     'ev.r2': '<strong>Uma rodada não é unanimidade.</strong> O relatório diz quantas rodadas houve e não afirma mais do que elas sustentam.',
@@ -4819,6 +4840,10 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
+    'ev.s5.h': 'Juge',
+    'ev.s5.p': 'Un modèle évalue chaque critère et ne peut citer que des preuves qu’il a réellement reçues.',
+    'ev.s6.h': 'Rend compte',
+    'ev.s6.p': 'Un rapport en langage clair, en HTML et PDF, où chaque note porte sa preuve.',
     'hz.q': '«J’ai tout fait de gauche à droite : d’abord 20 − 2, puis j’ai multiplié par 3.»',
     'hz.k': 'Comment lire un constat',
     'hz.h': 'Chaque note s’accompagne de ce qui la justifie.',
@@ -4928,14 +4953,14 @@ const I18N = {
     'next.ife.p': 'Plénière à la Conférence IFE du Tecnológico de Monterrey.',
     'next.ife.cta': 'Voir l’événement',
     'ev.steps.h': 'Comment ça marche',
-    'ev.s1.h': 'Parcourt',
-    'ev.s1.p': 'Se connecte à la plateforme avec des comptes de test et l’utilise comme le ferait un élève ou un enseignant.',
-    'ev.s2.h': 'Enregistre',
-    'ev.s2.p': 'Chaque écran est conservé avec son texte et une empreinte numérique qui prouve qu’il n’a pas changé.',
-    'ev.s3.h': 'Juge',
-    'ev.s3.p': 'Un modèle évalue chaque critère et ne peut citer que des preuves qu’il a réellement reçues.',
-    'ev.s4.h': 'Rend compte',
-    'ev.s4.p': 'Un rapport en langage clair, en HTML et PDF, où chaque note porte sa preuve.',
+    'ev.s1.h': 'Instrument',
+    'ev.s1.p': 'Il part d’une liste de critères tirés de cadres de référence sur la science de l’apprentissage, la sécurité et la protection des données, ajustée à l’usage prévu de la plateforme.',
+    'ev.s2.h': 'Plan',
+    'ev.s2.p': 'Il parcourt une première fois la plateforme et propose un plan avec captures : ce qu’il va tester, avec quels élèves fictifs, et ce qui ne peut pas être évalué sans documents.',
+    'ev.s3.h': 'Une personne approuve',
+    'ev.s3.p': 'Une personne de l’équipe relit le plan, le corrige et l’approuve avant toute dépense. Rien qui ait des conséquences réelles ne se lance sans sa signature.',
+    'ev.s4.h': 'Parcourt et enregistre',
+    'ev.s4.p': 'Il utilise la plateforme avec des comptes de test, comme un élève ou un enseignant, et conserve chaque écran avec son texte et une empreinte numérique qui prouve qu’il n’a pas changé.',
     'ev.rules.h': 'Trois règles',
     'ev.r1': '<strong>Ce qui n’a pas été vu n’est pas un zéro.</strong> C’est signalé comme non évalué, avec la preuve qui aurait été nécessaire. Cacher une partie de la plateforme n’améliore pas sa note.',
     'ev.r2': '<strong>Un passage n’est pas l’unanimité.</strong> Le rapport indique combien de passages ont eu lieu et n’affirme rien de plus que ce qu’ils permettent.',
