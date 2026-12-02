@@ -488,7 +488,8 @@ aside.detalle{position:fixed; top:0; right:0; bottom:0; width:min(680px,100%); b
   const FALTAS_EN = {"no es un ensayo aleatorio": "not a randomized trial", "el registro no tiene el tamaño de muestra": "sample size not in the record",
     "IA disponible en la prueba": "AI available during the test", "prueba plataforma": "test inside the platform", "prueba autorreporte": "self-reported outcome",
     "aleatorización con riesgo alto": "high risk in randomization", "atrición alta, sin tasa total en el registro": "high attrition, no total rate in the record",
-    "todavía no evaluado con la regla de EvidencIA": "not yet assessed with the EvidencIA rule"};
+    "todavía no evaluado con la regla de EvidencIA": "not yet assessed with the EvidencIA rule",
+    "ponencia o actas de congreso, no una revista": "conference paper or proceedings, not a journal article"};
   const faltaEN = f => f.startsWith("atrición de") ? f.replace("atrición de", "attrition of")
     : f.startsWith("menos de 50") ? "fewer than 50 participants" + f.slice(f.indexOf(" ("))
     : (FALTAS_EN[f.split(" (")[0]] || EN[f] || f);
@@ -798,14 +799,14 @@ aside.detalle{position:fixed; top:0; right:0; bottom:0; width:min(680px,100%); b
   }
   function abrir(f, el) {
     const s = E[f.estudio];
-    origen = el;
+    if (el !== "html") origen = el;
     const nuestras = D.filas.filter(r => r.estudio === s.id && r.paso !== "A");
     const det = r => `<div class="item"><span>${esc(tr(r.resultado))}${r.ver_brazo && r.brazo ? `<br><span class="sub">${esc(tr(r.brazo))}</span>` : ""}</span><span class="v">${fmtS(r.g)}</span>
       <span class="s">${r.principal ? t("principal") + " · " : ""}${r.con_ia ? t("con_ia_l") : t("sin_ia")} · ${r.ic ? `${L === "en" ? "CI" : "IC"} ${fmt(r.ic[0])} ${L === "en" ? "to" : "a"} ${fmt(r.ic[1])} · ` : ""}${t("pct", {p: pct(r.g)})}</span>${comoH(r, r === nuestras.find(x => x.principal) || (!nuestras.some(x => x.principal) && r === nuestras[0]))}</div>`;
     const deAtlas = s.atlas.filter(a => a.g != null);
     const detA = a => `<div class="item atlas"><span>${esc(a.resultado)}</span><span class="v">${fmtS(a.g)}</span>
       <span class="s">${a.subgrupo ? t("subgrupo") + " · " : ""}${a.con_ia ? t("con_ia_l") : t("sin_ia")}${a.ic && a.ic[0] != null ? ` · ${L === "en" ? "CI" : "IC"} ${fmt(a.ic[0])} ${L === "en" ? "to" : "a"} ${fmt(a.ic[1])}` : ""}</span></div>`;
-    $("detalle").innerHTML = `<button class="cerrar" id="cerrar" type="button">${t("cerrar")}</button>
+    const html = `<button class="cerrar" id="cerrar" type="button">${t("cerrar")}</button>
       <span class="fuente f-${s.fuente}">${T[L].ori[s.fuente]}</span>
       <h3 id="det-cita">${esc(citaL(s))}</h3>
       <p class="tit">${esc(tituloL(s))}</p>
@@ -823,9 +824,13 @@ aside.detalle{position:fixed; top:0; right:0; bottom:0; width:min(680px,100%); b
       </dl>
       ${nuestras.length ? `<h4><span>${t("nuestra")}</span><span>${L === "en" ? "SD" : "DE"}</span></h4>${nuestras.map(det).join("")}` : ""}
       ${fichaH(s)}`;
+    if (el === "html") return html;
+    $("detalle").innerHTML = html;
     $("detalle").hidden = false; $("velo").hidden = false;
     $("cerrar").addEventListener("click", cerrar); $("cerrar").focus();
   }
+  // La página principal abre la ficha al tocar un punto de su gráfico (1-dic-2026).
+  window.fichaEstudio = id => E[id] ? abrir({estudio: id}, "html") : null;
   function cerrar() { $("detalle").hidden = true; $("velo").hidden = true; if (origen && document.contains(origen)) origen.focus(); }
   $("velo").addEventListener("click", cerrar);
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("detalle").hidden) cerrar(); });

@@ -2356,6 +2356,13 @@
   @media (max-width: 900px) { .ev-steps { grid-template-columns: 1fr !important; } .ev-step { padding-left: 0 !important; border-left: 0 !important; } .ev-step + .ev-step { border-top: 1px solid var(--rule); } }
 
   .ev-step .ev-link { display: inline-block; margin-top: 8px; color: var(--acento); font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
+
+  /* Puntos tocables → ficha del estudio (1-dic-2026) */
+  .sw-dot { cursor: pointer; }
+  .sw-dot.in:hover, .sw-dot:focus-visible { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--ink); outline: none; z-index: 3; }
+  .sw-dot.sel { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--ink); z-index: 3; }
+  .sw-legend .sw-hint { flex-basis: 100%; font-size: 14px; color: var(--ink-mute); }
+  html.sw-ficha-on { overflow: hidden; }
 </style>
 </head>
 <body>
@@ -3400,6 +3407,7 @@ const I18N = {
     'sw.orientacion': 'Chatbot general, con pautas de uso',
     'sw.abierta': 'Chatbot general, sin pautas',
     'sw.docentes': 'IA que usa el docente, no el alumno',
+    'sw.hint': 'Toca un punto para ver la ficha del estudio.',
     'tm.lead': 'Una base de evidencia, dos maneras de usarla: lee lo que encontraron los ensayos o pregúntale a tu IA.',
     'br.rv': '¿Tienes una pregunta concreta, para tu contexto? Pregúntale al Conector de EvidencIA',
     'br.cx': '¿Quieres el panorama de lo que encontraron los ensayos? Mira la revisión sistemática viva',
@@ -3894,6 +3902,7 @@ const I18N = {
     'sw.orientacion': 'General chatbot, with guidance',
     'sw.abierta': 'General chatbot, no guidance',
     'sw.docentes': 'AI used by the teacher, not the student',
+    'sw.hint': 'Tap a dot to see the study’s details.',
     'tm.lead': 'One evidence base, two ways to use it: read what the trials found, or ask your AI.',
     'br.rv': 'Have a specific question for your context? Ask the EvidencIA Connector',
     'br.cx': 'Want the big picture of what the trials found? See the living systematic review',
@@ -4388,6 +4397,7 @@ const I18N = {
     'sw.orientacion': 'Chatbot geral, com orientações de uso',
     'sw.abierta': 'Chatbot geral, sem orientações',
     'sw.docentes': 'IA usada pelo professor, não pelo aluno',
+    'sw.hint': 'Toque um ponto para ver a ficha do estudo.',
     'tm.lead': 'Uma base de evidência, duas maneiras de usá-la: leia o que os ensaios encontraram ou pergunte à sua IA.',
     'br.rv': 'Tem uma pergunta concreta, para o seu contexto? Pergunte ao Conector da EvidencIA',
     'br.cx': 'Quer o panorama do que os ensaios encontraram? Veja a revisão sistemática viva',
@@ -4882,6 +4892,7 @@ const I18N = {
     'sw.orientacion': 'Chatbot généraliste, avec consignes d’usage',
     'sw.abierta': 'Chatbot généraliste, sans consignes',
     'sw.docentes': 'IA utilisée par l’enseignant, pas par l’élève',
+    'sw.hint': 'Touchez un point pour voir la fiche de l’étude.',
     'tm.lead': 'Une base de données probantes, deux façons de l’utiliser : lire ce qu’ont trouvé les essais, ou interroger votre IA.',
     'br.rv': 'Une question précise, pour votre contexte ? Posez-la au Connecteur EvidencIA',
     'br.cx': 'Vous voulez la vue d’ensemble de ce qu’ont trouvé les essais ? Consultez la revue systématique vivante',
@@ -5218,7 +5229,7 @@ const I18N = {
 
 
 // Evidencia: gráfico de bosque que se desplaza solo, con los ensayos de nivel 1 de la base.
-const FOREST = [{"c": "Akgun y Toker (2025)", "g": 1.26, "t": "abierta"}, {"c": "Kumar et al. (2026)", "g": 0.98, "t": "tutor"}, {"c": "Kestin et al. (2025)", "g": 0.63, "t": "tutor"}, {"c": "Wen et al. (2026)", "g": 0.61, "t": "orientacion"}, {"c": "Yang et al. (2025)", "g": 0.58, "t": "abierta"}, {"c": "Chen et al. (2026)", "g": 0.54, "t": "tutor"}, {"c": "Wong y Qiu (2026)", "g": 0.54, "t": "orientacion"}, {"c": "Heldreth et al. (2026)", "g": 0.49, "t": "tutor"}, {"c": "Pardos y Bhandari (2024)", "g": 0.37, "t": "tutor"}, {"c": "Harrison et al. (2026)", "g": 0.33, "t": "tutor"}, {"c": "Autor et al. (2026)", "g": 0.32, "t": "abierta"}, {"c": "Northcutt et al. (2026)", "g": 0.32, "t": "tutor"}, {"c": "LearnLM Team y Fab AI (2026)", "g": 0.3, "t": "tutor"}, {"c": "Northcutt et al. (2026)", "g": 0.29, "t": "tutor"}, {"c": "LearnLM Team y Eedi (2025)", "g": 0.24, "t": "tutor"}, {"c": "De Simone et al. (2025)", "g": 0.24, "t": "tutor"}, {"c": "Gallegos (2026)", "g": 0.22, "t": "orientacion"}, {"c": "Barrera-Osorio y Muñoz-Morales (2026)", "g": 0.21, "t": "docentes"}, {"c": "Chung et al. (2026)", "g": 0.15, "t": "tutor"}, {"c": "LearnLM Team y Eedi (2025)", "g": 0.14, "t": "tutor"}, {"c": "Wang et al. (2025)", "g": 0.1, "t": "docentes"}, {"c": "Oreopoulos et al. (2026)", "g": 0.07, "t": "tutor"}, {"c": "Gallegos (2026)", "g": 0.05, "t": "orientacion"}, {"c": "Oreopoulos y Low (2026)", "g": 0.05, "t": "tutor"}, {"c": "Wong y Qiu (2026)", "g": 0.04, "t": "orientacion"}, {"c": "Bastani et al. (2025)", "g": -0.01, "t": "tutor"}, {"c": "Singh et al. (2026)", "g": -0.02, "t": "orientacion"}, {"c": "Sungu et al. (2026)", "g": -0.02, "t": "docentes"}, {"c": "Thomas et al. (2025)", "g": -0.08, "t": "docentes"}, {"c": "Dickey, Mertzanidis y Psomas (2026)", "g": -0.08, "t": "orientacion"}, {"c": "Liu et al. (2026)", "g": -0.19, "t": "abierta"}, {"c": "Bastani et al. (2025)", "g": -0.2, "t": "abierta"}, {"c": "Liu et al. (2026)", "g": -0.28, "t": "abierta"}, {"c": "Kreijkes et al. (2026)", "g": -0.38, "t": "abierta"}, {"c": "Shen y Tamkin (2026)", "g": -0.7, "t": "abierta"}, {"c": "Bergh et al. (2026)", "g": -0.8, "t": "abierta"}];
+const FOREST = [{"c": "Akgun y Toker (2025)", "g": 1.26, "t": "abierta", "id": "pais-no-informado-chatgpt-google-retencion-2025"}, {"c": "Kumar et al. (2026)", "g": 0.98, "t": "tutor", "id": "estados-unidos-coach-ia-comunicacion-empatica-2026"}, {"c": "Kestin et al. (2025)", "g": 0.63, "t": "tutor", "id": "kestin-harvard-2025"}, {"c": "Wen et al. (2026)", "g": 0.61, "t": "orientacion", "id": "china-chatgpt-odontologia-realidad-virtual-2026"}, {"c": "Yang et al. (2025)", "g": 0.58, "t": "abierta", "id": "corea-del-sur-chatbot-busqueda-aprendizaje-2025"}, {"c": "Chen et al. (2026)", "g": 0.54, "t": "tutor", "id": "estados-unidos-autoexplicacion-llm-calculo-2026"}, {"c": "Wong y Qiu (2026)", "g": 0.54, "t": "orientacion", "id": "pensar-primero-singapur-2026"}, {"c": "Heldreth et al. (2026)", "g": 0.49, "t": "tutor", "id": "estados-unidos-learn-your-way-2026"}, {"c": "Pardos y Bhandari (2024)", "g": 0.37, "t": "tutor", "id": "mturk-pistas-chatgpt-algebra-estadistica-2024"}, {"c": "Harrison et al. (2026)", "g": 0.33, "t": "tutor", "id": "reino-unido-medly-tutor-ia-2026"}, {"c": "Autor et al. (2026)", "g": 0.32, "t": "abierta", "id": "estados-unidos-asistente-ia-patentes-abogados-2026"}, {"c": "Northcutt et al. (2026)", "g": 0.32, "t": "tutor", "id": "tutor-ia-vs-tutoria-humana-gre-2026"}, {"c": "LearnLM Team y Fab AI (2026)", "g": 0.3, "t": "tutor", "id": "gemini-sierra-leona-2026"}, {"c": "Northcutt et al. (2026)", "g": 0.29, "t": "tutor", "id": "tutor-ia-vs-tutoria-humana-gre-2026"}, {"c": "LearnLM Team y Eedi (2025)", "g": 0.24, "t": "tutor", "id": "learnlm-eedi-reino-unido-2025"}, {"c": "De Simone et al. (2025)", "g": 0.24, "t": "tutor", "id": "nigeria-edo-2025"}, {"c": "Gallegos (2026)", "g": 0.22, "t": "orientacion", "id": "gallegos-chile-2026"}, {"c": "Barrera-Osorio y Muñoz-Morales (2026)", "g": 0.21, "t": "docentes", "id": "shaia-bogota-2026"}, {"c": "Chung et al. (2026)", "g": 0.15, "t": "tutor", "id": "taipei-adaptativo-2026"}, {"c": "LearnLM Team y Eedi (2025)", "g": 0.14, "t": "tutor", "id": "learnlm-eedi-reino-unido-2025"}, {"c": "Wang et al. (2025)", "g": 0.1, "t": "docentes", "id": "tutor-copilot-eeuu-2025"}, {"c": "Oreopoulos et al. (2026)", "g": 0.07, "t": "tutor", "id": "estados-unidos-numi-2026"}, {"c": "Gallegos (2026)", "g": 0.05, "t": "orientacion", "id": "gallegos-chile-2026"}, {"c": "Oreopoulos y Low (2026)", "g": 0.05, "t": "tutor", "id": "khanmigo-tennessee-2026"}, {"c": "Wong y Qiu (2026)", "g": 0.04, "t": "orientacion", "id": "pensar-primero-singapur-2026"}, {"c": "Bastani et al. (2025)", "g": -0.01, "t": "tutor", "id": "bastani-turquia-2025-con-guia"}, {"c": "Singh et al. (2026)", "g": -0.02, "t": "orientacion", "id": "estados-unidos-pistas-ia-diferida-ciencia-de-datos-2026"}, {"c": "Sungu et al. (2026)", "g": -0.02, "t": "docentes", "id": "turquia-docentes-ia-2026"}, {"c": "Thomas et al. (2025)", "g": -0.08, "t": "docentes", "id": "cmu-retroalimentacion-llm-tutores-2025"}, {"c": "Dickey, Mertzanidis y Psomas (2026)", "g": -0.08, "t": "orientacion", "id": "estados-unidos-evaluar-soluciones-ia-algoritmos-2026"}, {"c": "Liu et al. (2026)", "g": -0.19, "t": "abierta", "id": "estados-unidos-persistencia-ia-2026"}, {"c": "Bastani et al. (2025)", "g": -0.2, "t": "abierta", "id": "bastani-turquia-2025-sin-guia"}, {"c": "Liu et al. (2026)", "g": -0.28, "t": "abierta", "id": "estados-unidos-maryland-tutor-ia-2026"}, {"c": "Kreijkes et al. (2026)", "g": -0.38, "t": "abierta", "id": "inglaterra-llm-toma-de-notas-2026"}, {"c": "Shen y Tamkin (2026)", "g": -0.7, "t": "abierta", "id": "shen-tamkin-habilidades-ia-2026"}, {"c": "Bergh et al. (2026)", "g": -0.8, "t": "abierta", "id": "australia-chatgpt-programacion-retencion-2026"}];
 let SW_TIMER = null, SW_LANG = 'es';
 function renderForest(lang) {
   SW_LANG = lang || 'es';
@@ -5229,7 +5240,7 @@ function renderForest(lang) {
   const pct = v => ((Math.max(MIN, Math.min(MAX, v)) - MIN) / (MAX - MIN)) * 100;
   const f = v => { const t = (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2); return comma ? t.replace('.', ',') : t; };
   const leg = document.getElementById('sw-legend');
-  if (leg) leg.innerHTML = ['tutor', 'orientacion', 'abierta', 'docentes'].filter(k => FOREST.some(r => r.t === k)).map(k => '<span><i class="t-' + k + '"></i>' + ((I18N[SW_LANG] && I18N[SW_LANG]['sw.' + k]) || k) + '</span>').join('');
+  if (leg) leg.innerHTML = ['tutor', 'orientacion', 'abierta', 'docentes'].filter(k => FOREST.some(r => r.t === k)).map(k => '<span><i class="t-' + k + '"></i>' + ((I18N[SW_LANG] && I18N[SW_LANG]['sw.' + k]) || k) + '</span>').join('') + '<span class="sw-hint">' + ((I18N[SW_LANG] && I18N[SW_LANG]['sw.hint']) || '') + '</span>';
   const ticks = [[-1, '−1'], [-0.5, '−0.5'], [0, '0'], [0.5, '+0.5'], [1, '+1'], [1.5, '+1.5']];
   axis.innerHTML = ticks.map(t => '<span style="left:' + pct(t[0]) + '%">' + (comma ? t[1].replace('.', ',') : t[1]) + '</span>').join('');
   // orden pseudoaleatorio fijo
@@ -5243,6 +5254,7 @@ function renderForest(lang) {
   const dots = FOREST.map((r, i) => {
     const d = document.createElement('i');
     d.className = 'sw-dot t-' + (r.t || 'otra');
+    d.dataset.id = r.id || ''; d.tabIndex = 0; d.setAttribute('role', 'button'); d.setAttribute('aria-label', r.c + ' ' + f(r.g));
     d.style.left = pct(pos[i].b * BIN) + '%';
     d.style.bottom = (pos[i].k * 21) + 'px';
     stage.appendChild(d); return d;
@@ -5275,6 +5287,37 @@ function renderForest(lang) {
   SW_TIMER = setTimeout(step, 600);
 }
 renderForest(document.documentElement.lang || 'es');
+
+// Puntos del gráfico → ficha del estudio (1-dic-2026). La arma el iframe de la revisión viva (estudios/, misma
+// ficha y mismos estilos); se muestra acá en un panel lateral. Al tocar, la animación se detiene con todos los puntos.
+;(function () {
+  const stage = document.getElementById('sw-stage'), fr = document.getElementById('rv-frame'); if (!stage || !fr) return;
+  const host = document.createElement('div'); host.id = 'sw-ficha'; document.body.appendChild(host);
+  const root = host.attachShadow({ mode: 'open' }); let origen = null;
+  const cerrar = () => { root.innerHTML = ''; document.documentElement.classList.remove('sw-ficha-on'); if (origen) origen.focus(); };
+  const conDoc = cb => { const d = fr.contentWindow && fr.contentWindow.fichaEstudio ? fr.contentDocument : null; if (d) cb(d); else fr.addEventListener('load', () => setTimeout(() => conDoc(cb), 50), { once: true }); };
+  const abrir = (id, el) => conDoc(d => {
+    const html = fr.contentWindow.fichaEstudio(id); if (!html) return;
+    origen = el;
+    const css = [...d.querySelectorAll('style')].map(x => x.textContent).join('\n').replace(/:root/g, ':host').replace(/html\.embebido[^{]*\{[^}]*\}/g, '');
+    root.innerHTML = '<style>' + css + ' :host{all:initial} .velo{position:fixed;inset:0;background:rgba(15,14,12,.35);z-index:19} aside.detalle{font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.5;z-index:120} .velo{z-index:119}</style>'
+      + '<div class="velo"></div><aside class="detalle" role="dialog" aria-modal="true" aria-labelledby="det-cita">' + html + '</aside>';
+    root.querySelector('.velo').addEventListener('click', cerrar);
+    const b = root.getElementById('cerrar'); b.addEventListener('click', cerrar); b.focus({ preventScroll: true });
+    document.documentElement.classList.add('sw-ficha-on');
+  });
+  const elegir = d => {
+    if (SW_TIMER) { clearTimeout(SW_TIMER); SW_TIMER = null; }
+    stage.querySelectorAll('.sw-dot').forEach(x => { x.classList.remove('out'); x.classList.add('in'); });
+    stage.querySelectorAll('.sw-dot.sel').forEach(x => x.classList.remove('sel')); d.classList.add('sel');
+    const lab = document.getElementById('sw-label'), r = FOREST.find(x => x.id === d.dataset.id);
+    if (lab && r) { lab.className = 'sw-label'; lab.innerHTML = '<b>' + r.c + '</b> <span class="' + (r.g > 0 ? 'pos' : 'neg') + '">' + d.getAttribute('aria-label').slice(r.c.length + 1) + '</span>'; }
+    abrir(d.dataset.id, d);
+  };
+  stage.addEventListener('click', e => { const d = e.target.closest('.sw-dot'); if (d && d.dataset.id) elegir(d); });
+  stage.addEventListener('keydown', e => { const d = e.target.closest('.sw-dot'); if (d && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); elegir(d); } });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.documentElement.classList.contains('sw-ficha-on')) cerrar(); });
+})();
 
 
 // Revisión viva embebida: una sola barra de desplazamiento. El iframe (mismo origen) toma la altura de su
