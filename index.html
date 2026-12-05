@@ -2363,6 +2363,10 @@
   .sw-dot.sel { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--ink); z-index: 3; }
   .sw-legend .sw-hint { flex-basis: 100%; font-size: 14px; color: var(--ink-mute); }
   html.sw-ficha-on { overflow: hidden; }
+
+  /* Evals: en qué se basa (4-dic-2026) */
+  .ev-base { max-width: 74ch; margin: 8px 0 0; }
+  .ev-base p { font-size: 17px; line-height: 1.6; color: var(--ink-soft); margin: 0; }
 </style>
 </head>
 <body>
@@ -2512,8 +2516,8 @@
         </a>
         <a class="next-item" href="#evals">
           <div class="next-k" data-i18n="next.evals.k">En prueba · EvidencIA Evals</div>
-          <h3 data-i18n="next.evals.t">Evaluar plataformas educativas con evidencia que se puede reabrir.</h3>
-          <p data-i18n="next.evals.p">Para quienes compran plataformas con dinero público y después tienen que defender la decisión.</p>
+          <h3 data-i18n="next.evals.t">Probar plataformas educativas antes de que lleguen al aula.</h3>
+          <p data-i18n="next.evals.p">Una herramienta de IA que revisa si una plataforma cumple estándares de buena enseñanza y de seguridad, con la pantalla que respalda cada conclusión.</p>
           <span class="next-cta" data-i18n="next.evals.cta">Cómo funciona</span>
         </a>
         <a class="next-item" href="#conversaciones">
@@ -2944,23 +2948,24 @@
   <section data-view="evals" id="evals" class="evals-page">
     <div class="container">
       <div class="section-eyebrow" data-i18n="res.evals.kicker">En prueba · EvidencIA Evals</div>
-      <h2 class="section-title" data-i18n="res.evals.title">Revisar una plataforma educativa con evidencia que se puede reabrir.</h2>
-      <p class="section-lede" data-i18n="res.evals.hook">EvidencIA Evals recorre una plataforma de aprendizaje como lo haría un estudiante y entrega un diagnóstico en el que cada puntaje cita su evidencia: una captura y el texto de la página, guardados para poder revisarlos un año después. Lo que no se pudo observar se informa como no evaluado, nunca como un cero.</p>
-      <div class="ev-h" data-i18n="ev.steps.h">Cómo funciona</div>
+      <h2 class="section-title" data-i18n="res.evals.title">Probar una plataforma educativa antes de que la usen los estudiantes.</h2>
+      <p class="section-lede" data-i18n="res.evals.hook">EvidencIA Evals es una herramienta de IA que revisa si una plataforma de aprendizaje cumple con estándares de buena enseñanza y de seguridad. Agentes de IA la usan como lo harían estudiantes y docentes, durante varias sesiones, y un modelo revisa lo que vieron contra una lista de criterios. El informe dice, criterio por criterio, si la plataforma lo hace, lo hace en parte, no lo hace o no se pudo comprobar, y muestra la pantalla en que se apoya cada conclusión.</p>
+      <div class="ev-base"><div class="ev-h" data-i18n="ev.base.h">En qué se basa</div><p data-i18n="ev.base.p">Los criterios salen de la investigación sobre cómo se aprende: los principios de instrucción de Rosenshine, la teoría de la carga cognitiva de Sweller, la práctica de recuperación, el espaciado y el intercalado (Roediger y Karpicke, Cepeda, Rohrer, Bjork) y la corrección de errores. Se suman la investigación sobre tutores de IA, como la tarea compartida BEA 2025 sobre su capacidad pedagógica; guías del Banco Mundial (Digital Pathways for Education, el programa Coach) y del GEEAP (Smart Buys), y las normas de protección de la niñez del país. Según la plataforma, se agregan criterios de privacidad de datos (Common Sense) y de manejo de riesgos de la IA (marco del NIST). Cada criterio del instrumento dice de qué fuente sale.</p></div>
+      <div class="ev-h" data-i18n="ev.steps.h">Cómo funciona, paso a paso</div>
       <div class="ev-steps">
-        <div class="ev-step"><div class="ev-n">01</div><h3 data-i18n="ev.s1.h">Instrumento</h3><p data-i18n="ev.s1.p">Parte de una lista de criterios tomados de marcos de referencia de ciencia del aprendizaje, seguridad y protección de datos, ajustada a cómo se va a usar la plataforma. <a class="ev-link" href="evals/instrumento.html?lang=es">Ver el instrumento del ejemplo →</a></p></div>
-        <div class="ev-step"><div class="ev-n">02</div><h3 data-i18n="ev.s2.h">Plan</h3><p data-i18n="ev.s2.p">Recorre la plataforma una primera vez y propone un plan con capturas: qué va a probar, con qué estudiantes de prueba y qué no se puede evaluar sin documentos.</p></div>
-        <div class="ev-step"><div class="ev-n">03</div><h3 data-i18n="ev.s3.h">Una persona aprueba</h3><p data-i18n="ev.s3.p">Alguien del equipo revisa el plan, lo corrige y lo aprueba antes de gastar. Nada con consecuencias reales corre sin su firma.</p></div>
-        <div class="ev-step"><div class="ev-n">04</div><h3 data-i18n="ev.s4.h">Recorre y guarda</h3><p data-i18n="ev.s4.p">Usa la plataforma con cuentas de prueba, como un estudiante o un docente, y guarda cada pantalla con su texto y una huella digital que prueba que no cambió.</p></div>
-        <div class="ev-step"><div class="ev-n">05</div><h3 data-i18n="ev.s5.h">Juzga</h3><p data-i18n="ev.s5.p">Un modelo evalúa cada criterio y solo puede citar evidencia que de verdad recibió.</p></div>
-        <div class="ev-step"><div class="ev-n">06</div><h3 data-i18n="ev.s6.h">Informa</h3><p data-i18n="ev.s6.p">Un informe en lenguaje claro, en HTML y PDF, donde cada puntaje lleva su evidencia.</p></div>
+        <div class="ev-step"><div class="ev-n">01</div><h3 data-i18n="ev.s1.h">Elegimos los criterios</h3><p data-i18n="ev.s1.p">Partimos de un banco general de criterios y nos quedamos con los que corresponden a cómo se usa la plataforma. Si el docente explica el tema en la clase, por ejemplo, no se juzga la explicación. <a class="ev-link" href="evals/instrumento.html?lang=es">Ver el instrumento del ejemplo →</a></a></p></div>
+        <div class="ev-step"><div class="ev-n">02</div><h3 data-i18n="ev.s2.h">Los agentes exploran</h3><p data-i18n="ev.s2.p">Agentes de IA recorren la plataforma una primera vez y proponen un plan: qué probar, con qué estudiantes de prueba (por ejemplo, uno que acierta casi todo y otro que se equivoca seguido) y qué no se puede probar sin documentos del proveedor.</p></div>
+        <div class="ev-step"><div class="ev-n">03</div><h3 data-i18n="ev.s3.h">Una persona aprueba el plan</h3><p data-i18n="ev.s3.p">Una persona del equipo de EvidencIA revisa el plan, lo corrige y lo aprueba antes de lanzar las pruebas, que consumen uso de modelos de IA.</p></div>
+        <div class="ev-step"><div class="ev-n">04</div><h3 data-i18n="ev.s4.h">Usan la plataforma y guardan todo</h3><p data-i18n="ev.s4.p">Los agentes usan la plataforma con cuentas de prueba durante varias sesiones, como estudiantes o docentes. Guardan cada pantalla con su texto y un código que permite comprobar después que nadie la modificó.</p></div>
+        <div class="ev-step"><div class="ev-n">05</div><h3 data-i18n="ev.s5.h">Un modelo juzga</h3><p data-i18n="ev.s5.p">Un modelo de IA revisa cada criterio con preguntas de sí o no, y solo puede citar pantallas guardadas. Un programa comprueba que cada cita exista de verdad.</p></div>
+        <div class="ev-step"><div class="ev-n">06</div><h3 data-i18n="ev.s6.h">El informe</h3><p data-i18n="ev.s6.p">Un informe en lenguaje claro, en HTML y PDF, que dice criterio por criterio si la plataforma lo hace, lo hace en parte, no lo hace o no se pudo comprobar, con la pantalla que lo respalda.</p></div>
       </div>
       <div class="ev-rules">
         <div class="ev-h" data-i18n="ev.rules.h">Tres reglas</div>
         <ul>
-          <li data-i18n="ev.r1"><strong>Lo que no se vio no es un cero.</strong> Se informa como no evaluado, con la evidencia que habría hecho falta. Esconder una parte de la plataforma no mejora la nota.</li>
-          <li data-i18n="ev.r2"><strong>Una corrida no es unanimidad.</strong> El informe dice cuántas corridas hubo y no afirma más de lo que ellas sostienen.</li>
-          <li data-i18n="ev.r3"><strong>Nada con consecuencias reales sin una firma.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere la autorización de una persona.</li>
+          <li data-i18n="ev.r1"><strong>Lo que no se vio no es un cero.</strong> Queda como sin comprobar, con la evidencia que habría hecho falta. Esconder una parte de la plataforma no mejora el resultado.</li>
+          <li data-i18n="ev.r2"><strong>Una sola corrida no alcanza para decir que algo pasa siempre.</strong> Cada recorrido completo de la plataforma es una corrida. El informe dice cuántas hubo y no afirma más de lo que ellas sostienen.</li>
+          <li data-i18n="ev.r3"><strong>Nada con consecuencias reales sin autorización.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere que una persona lo autorice antes.</li>
         </ul>
       </div>
 
@@ -2968,17 +2973,17 @@
         <div class="ev-ex-text">
           <div class="ev-h" data-i18n="ev.ex.k">Un ejemplo · prototipo de matemática de 8.º grado</div>
           <h3 class="ev-ex-h" data-i18n="ev.ex.h">Lo que vio en un tutor de matemática</h3>
-          <p data-i18n="ev.ex.p">Probamos EvidencIA Evals con un prototipo de tutor de matemática para 8.º grado que el Banco Mundial armó con los contenidos de Paraguay, para conversar con su Ministerio de Educación; no es una plataforma del Ministerio. Agentes de IA lo usaron como dos estudiantes, uno que acierta casi todo y otro que se equivoca seguido, durante 10 sesiones cada uno a lo largo de 55 días simulados. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.</p>
-          <div class="ev-score-h" data-i18n="ev.ex.n">42 puntos revisados</div>
+          <p data-i18n="ev.ex.p">Probamos EvidencIA Evals con un prototipo de tutor de matemática para 8.º grado que el Banco Mundial armó con los contenidos de Paraguay; no es una plataforma del Ministerio de Educación. Agentes de IA lo usaron como dos estudiantes, uno que acierta casi todo y otro que se equivoca seguido: 10 sesiones cada uno, con el calendario de la demo adelantado para cubrir 55 días de uso. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.</p>
+          <div class="ev-score-h" data-i18n="ev.ex.n">42 puntos revisados · los otros 5 criterios son tarea del docente</div>
           <div class="ev-score">
             <div><b>18</b><span data-i18n="ev.ex.s1">Lo hace</span></div>
             <div><b>14</b><span data-i18n="ev.ex.s2">En parte</span></div>
             <div><b>2</b><span data-i18n="ev.ex.s3">No lo hace</span></div>
-            <div><b>8</b><span data-i18n="ev.ex.s4">Sin comprobar</span></div>
+            <div><b>8</b><span data-i18n="ev.ex.s4">No se pudo comprobar</span></div>
           </div>
           <ul class="ev-facts"><li data-i18n="ev.ex.f1"><strong>Corrige según el error.</strong> En 10 de 12 respuestas incorrectas describió el error que lleva a la opción elegida.</li><li data-i18n="ev.ex.f2"><strong>Empieza con repaso.</strong> Al volver otro día, la práctica abrió con preguntas de sesiones anteriores, sin pistas.</li><li data-i18n="ev.ex.f3"><strong>Repite la misma ayuda.</strong> Tras el segundo error seguido mostró la misma corrección; la ayuda cambió recién después del tercero.</li><li data-i18n="ev.ex.f4"><strong>Queda por comprobar</strong> el aviso al docente ante una señal de angustia: se vio una sola vez.</li></ul>
           <div class="cta-row">
-            <a class="btn btn-primary btn-arrow" href="https://paraguay-tutor-demo.vercel.app/" data-demo-idioma target="_blank" rel="noopener" data-i18n="ev.ex.demo">Probar la demo</a>
+            <a class="btn btn-primary btn-arrow" href="https://paraguay-tutor-demo.vercel.app/" data-demo-idioma target="_blank" rel="noopener" data-i18n="ev.ex.demo">Probar el tutor que revisamos</a>
             <a class="btn btn-secondary" href="docs/evidencia-evals-resumen-es.pdf" data-pdf-idioma target="_blank" rel="noopener" data-i18n="ev.ex.pdf">Leer el resumen (PDF, 2 páginas)</a>
           </div>
         </div>
@@ -2991,10 +2996,10 @@
           <p class="hz-p" data-i18n="hz.p">Así se ve uno de los 42 puntos del informe. El veredicto no se apoya en lo que dice quien vende la plataforma: se apoya en una pantalla guardada, con su texto, que cualquiera puede volver a abrir.</p>
           <ol class="hz-list">
             <li><span class="hz-l" data-i18n="hz.l1">Qué se buscaba</span><p data-i18n="hz.t1">Que, ante una idea equivocada concreta, la plataforma diga cuál es, la compare con lo correcto y dé la regla que la desmiente.</p></li>
-            <li><span class="hz-l" data-i18n="hz.l2">Veredicto</span><p class="hz-ok" data-i18n="hz.t2"><b>Lo hace.</b> 4 de 4 preguntas con sí. Visto una vez, en 2 pantallas de 1 sesión.</p></li>
+            <li><span class="hz-l" data-i18n="hz.l2">Veredicto</span><p class="hz-ok" data-i18n="hz.t2"><b>Lo hace.</b> Las 4 preguntas de comprobación del criterio dieron sí. Se vio una vez, en 2 pantallas de 1 sesión.</p></li>
             <li><span class="hz-l" data-i18n="hz.l3">Lo que se vio</span><p data-i18n="hz.t3">Cuando el estudiante eligió 58, la plataforma describió lo que hizo (todo de izquierda a derecha), mostró el paso correcto (primero la multiplicación) y dio la regla.</p></li>
             <li><span class="hz-l" data-i18n="hz.l4">La cita, tal como aparece en pantalla</span><blockquote class="hz-q" data-i18n="hz.q">«Hice todo de izquierda a derecha: primero 20 − 2 y después multipliqué por 3.»</blockquote><p class="hz-tr" data-i18n="hz.tr"></p></li>
-            <li><span class="hz-l" data-i18n="hz.l5">Las corridas anteriores</span><p><span class="hz-dots" aria-hidden="true"><i class="ok"></i><i></i><i></i><i></i><i></i></span><span data-i18n="hz.t5">En 5 corridas anteriores: 1 lo hace y 4 lo hace en parte. Con una sola corrida no se dice que siempre pasa.</span></p></li>
+            <li><span class="hz-l" data-i18n="hz.l5">Las corridas anteriores</span><p><span class="hz-dots" aria-hidden="true"><i class="ok"></i><i></i><i></i><i></i><i></i></span><span data-i18n="hz.t5">Este punto ya se había revisado en 5 de las 24 corridas anteriores sobre la misma demo: en 1 lo hizo y en 4 lo hizo en parte. Por eso no se dice que siempre pasa.</span></p></li>
           </ol>
         </div>
         <figure class="hz-fig">
@@ -3002,7 +3007,7 @@
           <figcaption data-i18n="hz.cap">Captura original de la demo, en español · Sesión 1, el estudiante que se equivoca seguido, pantalla 13</figcaption>
         </figure>
       </div>
-      <p class="ev-fine" data-i18n="res.evals.fine">Pensado para quienes compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados.</p>
+      <p class="ev-fine" data-i18n="res.evals.fine">Lo hace el equipo de EvidencIA. Está pensado para ministerios, bancos de desarrollo y fundaciones que compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados de plataformas en uso.</p>
       <a class="btn btn-primary btn-arrow" href="mailto:evidencia@worldbank.org?subject=EvidencIA%20Evals" data-i18n="ev.cta">¿Quieres evaluar una plataforma? Escríbenos</a>
     </div>
   </section>
@@ -3367,10 +3372,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por qué EvidencIA',
     'essay.pullquote': 'Reunimos, curamos y generamos evidencia sobre las condiciones bajo las cuales la IA puede mejorar el aprendizaje en América Latina.',
-    'ev.s5.h': 'Juzga',
-    'ev.s5.p': 'Un modelo evalúa cada criterio y solo puede citar evidencia que de verdad recibió.',
-    'ev.s6.h': 'Informa',
-    'ev.s6.p': 'Un informe en lenguaje claro, en HTML y PDF, donde cada puntaje lleva su evidencia.',
+    'ev.s5.h': 'Un modelo juzga',
+    'ev.s5.p': 'Un modelo de IA revisa cada criterio con preguntas de sí o no, y solo puede citar pantallas guardadas. Un programa comprueba que cada cita exista de verdad.',
+    'ev.s6.h': 'El informe',
+    'ev.s6.p': 'Un informe en lenguaje claro, en HTML y PDF, que dice criterio por criterio si la plataforma lo hace, lo hace en parte, no lo hace o no se pudo comprobar, con la pantalla que lo respalda.',
     'hz.q': '«Hice todo de izquierda a derecha: primero 20 − 2 y después multipliqué por 3.»',
     'hz.k': 'Cómo se lee un hallazgo',
     'hz.h': 'Cada puntaje viene con lo que lo sostiene.',
@@ -3378,13 +3383,13 @@ const I18N = {
     'hz.l1': 'Qué se buscaba',
     'hz.t1': 'Que, ante una idea equivocada concreta, la plataforma diga cuál es, la compare con lo correcto y dé la regla que la desmiente.',
     'hz.l2': 'Veredicto',
-    'hz.t2': '<b>Lo hace.</b> 4 de 4 preguntas con sí. Visto una vez, en 2 pantallas de 1 sesión.',
+    'hz.t2': '<b>Lo hace.</b> Las 4 preguntas de comprobación del criterio dieron sí. Se vio una vez, en 2 pantallas de 1 sesión.',
     'hz.l3': 'Lo que se vio',
     'hz.t3': 'Cuando el estudiante eligió 58, la plataforma describió lo que hizo (todo de izquierda a derecha), mostró el paso correcto (primero la multiplicación) y dio la regla.',
     'hz.l4': 'La cita, tal como aparece en pantalla',
     'hz.tr': '',
     'hz.l5': 'Las corridas anteriores',
-    'hz.t5': 'En 5 corridas anteriores: 1 lo hace y 4 lo hace en parte. Con una sola corrida no se dice que siempre pasa.',
+    'hz.t5': 'Este punto ya se había revisado en 5 de las 24 corridas anteriores sobre la misma demo: en 1 lo hizo y en 4 lo hizo en parte. Por eso no se dice que siempre pasa.',
     'hz.cap': 'Captura original de la demo, en español · Sesión 1, el estudiante que se equivoca seguido, pantalla 13',
     'rp.k': 'Papers recientes',
     'rp.h': 'Los ensayos más nuevos de la revisión.',
@@ -3448,17 +3453,17 @@ const I18N = {
     'red.video.cap': 'Qué es EvidencIA, en un minuto.',
     'ev.ex.k': 'Un ejemplo · prototipo de matemática de 8.º grado',
     'ev.ex.h': 'Lo que vio en un tutor de matemática',
-    'ev.ex.p': 'Probamos EvidencIA Evals con un prototipo de tutor de matemática para 8.º grado que el Banco Mundial armó con los contenidos de Paraguay, para conversar con su Ministerio de Educación; no es una plataforma del Ministerio. Agentes de IA lo usaron como dos estudiantes, uno que acierta casi todo y otro que se equivoca seguido, durante 10 sesiones cada uno a lo largo de 55 días simulados. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.',
-    'ev.ex.n': '42 puntos revisados',
+    'ev.ex.p': 'Probamos EvidencIA Evals con un prototipo de tutor de matemática para 8.º grado que el Banco Mundial armó con los contenidos de Paraguay; no es una plataforma del Ministerio de Educación. Agentes de IA lo usaron como dos estudiantes, uno que acierta casi todo y otro que se equivoca seguido: 10 sesiones cada uno, con el calendario de la demo adelantado para cubrir 55 días de uso. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.',
+    'ev.ex.n': '42 puntos revisados · los otros 5 criterios son tarea del docente',
     'ev.ex.s1': 'Lo hace',
     'ev.ex.s2': 'En parte',
     'ev.ex.s3': 'No lo hace',
-    'ev.ex.s4': 'Sin comprobar',
+    'ev.ex.s4': 'No se pudo comprobar',
     'ev.ex.f1': '<strong>Corrige según el error.</strong> En 10 de 12 respuestas incorrectas describió el error que lleva a la opción elegida.',
     'ev.ex.f2': '<strong>Empieza con repaso.</strong> Al volver otro día, la práctica abrió con preguntas de sesiones anteriores, sin pistas.',
     'ev.ex.f3': '<strong>Repite la misma ayuda.</strong> Tras el segundo error seguido mostró la misma corrección; la ayuda cambió recién después del tercero.',
     'ev.ex.f4': '<strong>Queda por comprobar</strong> el aviso al docente ante una señal de angustia: se vio una sola vez.',
-    'ev.ex.demo': 'Probar la demo',
+    'ev.ex.demo': 'Probar el tutor que revisamos',
     'ev.ex.pdf': 'Leer el resumen (PDF, 2 páginas)',
     'band.ev.h': 'Más de 1.900 documentos, cada uno con su nivel de evidencia.',
     'band.evals.h': 'Cada puntaje, con su evidencia.',
@@ -3473,26 +3478,26 @@ const I18N = {
     'next.brief.p': 'Un brief corto que sale de la revisión sistemática viva de la red: cuándo la IA mejora el aprendizaje, cuándo lo daña y qué falta saber.',
     'next.brief.cta': 'Recíbelo por el newsletter',
     'next.evals.k': 'En prueba · EvidencIA Evals',
-    'next.evals.t': 'Evaluar plataformas educativas con evidencia que se puede reabrir.',
-    'next.evals.p': 'Para quienes compran plataformas con dinero público y después tienen que defender la decisión.',
+    'next.evals.t': 'Probar plataformas educativas antes de que lleguen al aula.',
+    'next.evals.p': 'Una herramienta de IA que revisa si una plataforma cumple estándares de buena enseñanza y de seguridad, con la pantalla que respalda cada conclusión.',
     'next.evals.cta': 'Cómo funciona',
     'next.ife.k': '28 de enero de 2027 · Lanzamiento',
     'next.ife.t': 'Aprender de verdad. Qué IA sí, qué IA no.',
     'next.ife.p': 'Plenario en la Conferencia IFE del Tecnológico de Monterrey.',
     'next.ife.cta': 'Ver el evento',
-    'ev.steps.h': 'Cómo funciona',
-    'ev.s1.h': 'Instrumento',
-    'ev.s1.p': 'Parte de una lista de criterios tomados de marcos de referencia de ciencia del aprendizaje, seguridad y protección de datos, ajustada a cómo se va a usar la plataforma. <a class="ev-link" href="evals/instrumento.html?lang=es">Ver el instrumento del ejemplo →</a>',
-    'ev.s2.h': 'Plan',
-    'ev.s2.p': 'Recorre la plataforma una primera vez y propone un plan con capturas: qué va a probar, con qué estudiantes de prueba y qué no se puede evaluar sin documentos.',
-    'ev.s3.h': 'Una persona aprueba',
-    'ev.s3.p': 'Alguien del equipo revisa el plan, lo corrige y lo aprueba antes de gastar. Nada con consecuencias reales corre sin su firma.',
-    'ev.s4.h': 'Recorre y guarda',
-    'ev.s4.p': 'Usa la plataforma con cuentas de prueba, como un estudiante o un docente, y guarda cada pantalla con su texto y una huella digital que prueba que no cambió.',
+    'ev.steps.h': 'Cómo funciona, paso a paso',
+    'ev.s1.h': 'Elegimos los criterios',
+    'ev.s1.p': 'Partimos de un banco general de criterios y nos quedamos con los que corresponden a cómo se usa la plataforma. Si el docente explica el tema en la clase, por ejemplo, no se juzga la explicación. <a class="ev-link" href="evals/instrumento.html?lang=es">Ver el instrumento del ejemplo →</a>',
+    'ev.s2.h': 'Los agentes exploran',
+    'ev.s2.p': 'Agentes de IA recorren la plataforma una primera vez y proponen un plan: qué probar, con qué estudiantes de prueba (por ejemplo, uno que acierta casi todo y otro que se equivoca seguido) y qué no se puede probar sin documentos del proveedor.',
+    'ev.s3.h': 'Una persona aprueba el plan',
+    'ev.s3.p': 'Una persona del equipo de EvidencIA revisa el plan, lo corrige y lo aprueba antes de lanzar las pruebas, que consumen uso de modelos de IA.',
+    'ev.s4.h': 'Usan la plataforma y guardan todo',
+    'ev.s4.p': 'Los agentes usan la plataforma con cuentas de prueba durante varias sesiones, como estudiantes o docentes. Guardan cada pantalla con su texto y un código que permite comprobar después que nadie la modificó.',
     'ev.rules.h': 'Tres reglas',
-    'ev.r1': '<strong>Lo que no se vio no es un cero.</strong> Se informa como no evaluado, con la evidencia que habría hecho falta. Esconder una parte de la plataforma no mejora la nota.',
-    'ev.r2': '<strong>Una corrida no es unanimidad.</strong> El informe dice cuántas corridas hubo y no afirma más de lo que ellas sostienen.',
-    'ev.r3': '<strong>Nada con consecuencias reales sin una firma.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere la autorización de una persona.',
+    'ev.r1': '<strong>Lo que no se vio no es un cero.</strong> Queda como sin comprobar, con la evidencia que habría hecho falta. Esconder una parte de la plataforma no mejora el resultado.',
+    'ev.r2': '<strong>Una sola corrida no alcanza para decir que algo pasa siempre.</strong> Cada recorrido completo de la plataforma es una corrida. El informe dice cuántas hubo y no afirma más de lo que ellas sostienen.',
+    'ev.r3': '<strong>Nada con consecuencias reales sin autorización.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere que una persona lo autorice antes.',
     'ev.cta': '¿Quieres evaluar una plataforma? Escríbenos',
     'hero.photo': 'Una estudiante de un colegio público de Lima.',
     'map.dl': 'Directores escolares',
@@ -3562,9 +3567,11 @@ const I18N = {
     'res.lvl.4': '<strong>Nivel 4.</strong> Políticas, guías, marcos, blogs y opiniones: sirven para diseñar y decidir, no son evidencia de un efecto.',
     'res.lvl.note': 'Un blog y un ensayo aleatorio pueden responder la misma pregunta, y solo uno debería mover una decisión.',
     'res.evals.kicker': 'En prueba · EvidencIA Evals',
-    'res.evals.title': 'Revisar una plataforma educativa con evidencia que se puede reabrir.',
-    'res.evals.hook': 'EvidencIA Evals recorre una plataforma de aprendizaje como lo haría un estudiante y entrega un diagnóstico en el que cada puntaje cita su evidencia: una captura y el texto de la página, guardados para poder revisarlos un año después. Lo que no se pudo observar se informa como no evaluado, nunca como un cero.',
-    'res.evals.fine': 'Pensado para quienes compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados.',
+    'res.evals.title': 'Probar una plataforma educativa antes de que la usen los estudiantes.',
+    'res.evals.hook': 'EvidencIA Evals es una herramienta de IA que revisa si una plataforma de aprendizaje cumple con estándares de buena enseñanza y de seguridad. Agentes de IA la usan como lo harían estudiantes y docentes, durante varias sesiones, y un modelo revisa lo que vieron contra una lista de criterios. El informe dice, criterio por criterio, si la plataforma lo hace, lo hace en parte, no lo hace o no se pudo comprobar, y muestra la pantalla en que se apoya cada conclusión.',
+    'ev.base.p': 'Los criterios salen de la investigación sobre cómo se aprende: los principios de instrucción de Rosenshine, la teoría de la carga cognitiva de Sweller, la práctica de recuperación, el espaciado y el intercalado (Roediger y Karpicke, Cepeda, Rohrer, Bjork) y la corrección de errores. Se suman la investigación sobre tutores de IA, como la tarea compartida BEA 2025 sobre su capacidad pedagógica; guías del Banco Mundial (Digital Pathways for Education, el programa Coach) y del GEEAP (Smart Buys), y las normas de protección de la niñez del país. Según la plataforma, se agregan criterios de privacidad de datos (Common Sense) y de manejo de riesgos de la IA (marco del NIST). Cada criterio del instrumento dice de qué fuente sale.',
+    'ev.base.h': 'En qué se basa',
+    'res.evals.fine': 'Lo hace el equipo de EvidencIA. Está pensado para ministerios, bancos de desarrollo y fundaciones que compran o financian plataformas con dinero público y después tienen que defender la decisión. Está en prueba con plataformas de la región; todavía no publicamos resultados de plataformas en uso.',
     'essay.p1': 'Un espacio donde investigadores, universidades, gobiernos, empresas de tecnología y escuelas se juntan alrededor de una pregunta: ¿bajo qué condiciones la IA ayuda a aprender?',
     'essay.p2': 'Hoy cada uno trabaja por su lado. Los investigadores producen evidencia, muchas veces cuando las decisiones ya se tomaron. Las universidades forman docentes y construyen herramientas, pero pocas veces trabajan dentro de la escuela pública. Los gobiernos deciden por millones de estudiantes antes de que exista la evidencia. Las empresas construyen productos que no pueden evaluar solas. Las escuelas ven lo que de verdad pasa en el aula, pero casi nunca se les pregunta.',
     'essay.p3': 'EvidencIA los sienta en la misma mesa.',
@@ -3862,10 +3869,10 @@ const I18N = {
 
     'essay.eyebrow': 'Why EvidencIA',
     'essay.pullquote': 'We gather, curate and generate evidence on the conditions under which AI can improve learning in Latin America.',
-    'ev.s5.h': 'Judges',
-    'ev.s5.p': 'A model scores each criterion and can only cite evidence it actually received.',
-    'ev.s6.h': 'Reports',
-    'ev.s6.p': 'A plain-language report, in HTML and PDF, where every score carries its evidence.',
+    'ev.s5.h': 'A model judges',
+    'ev.s5.p': 'An AI model reviews each criterion through yes-or-no questions and can only cite saved screens. A program checks that every citation actually exists.',
+    'ev.s6.h': 'The report',
+    'ev.s6.p': 'A plain-language report, in HTML and PDF. For each criterion, it states whether the platform does it, partly does it, does not do it or could not be checked, and shows the screen that supports the conclusion.',
     'hz.q': '“I did everything from left to right: first 20 − 2 and then I multiplied by 3.”',
     'hz.k': 'How to read a finding',
     'hz.h': 'Every score comes with what backs it.',
@@ -3873,13 +3880,13 @@ const I18N = {
     'hz.l1': 'What we looked for',
     'hz.t1': 'That, faced with a specific misconception, the platform names it, compares it with the correct approach and gives the rule that disproves it.',
     'hz.l2': 'Verdict',
-    'hz.t2': '<b>It does.</b> Yes on 4 of 4 questions. Seen once, on 2 screens from 1 session.',
+    'hz.t2': '<b>It does.</b> All 4 of the criterion’s check questions were answered yes. Seen once, on 2 screens from 1 session.',
     'hz.l3': 'What was seen',
     'hz.t3': 'When the student chose 58, the platform described what they had done (everything left to right), showed the correct step (multiplication first) and gave the rule.',
     'hz.l4': 'The quote, exactly as it appears on screen',
     'hz.tr': 'In the Spanish original, which is what was reviewed: «Hice todo de izquierda a derecha: primero 20 − 2 y después multipliqué por 3.»',
     'hz.l5': 'Earlier runs',
-    'hz.t5': 'In 5 earlier runs: 1 does it and 4 partly. A single run is not enough to say it always happens.',
+    'hz.t5': 'This point had already been reviewed in 5 of the 24 earlier runs on the same demo. In 1 the platform did it, and in 4 it partly did it. That is why the report does not say it always happens.',
     'hz.cap': 'The same screen in the English version of the demo. The review was done on the Spanish version: session 1, the student who often makes mistakes, screen 13.',
     'rp.k': 'Recent papers',
     'rp.h': 'The newest trials in the review.',
@@ -3943,17 +3950,17 @@ const I18N = {
     'red.video.cap': 'What EvidencIA is, in one minute.',
     'ev.ex.k': 'An example · 8th-grade math prototype',
     'ev.ex.h': 'What it saw in a math tutor',
-    'ev.ex.p': 'We tested EvidencIA Evals on a prototype 8th-grade math tutor that the World Bank built with Paraguay’s curriculum content, for conversations with its Ministry of Education; it is not a Ministry platform. AI agents used it as two students, one who gets almost everything right and one who makes frequent mistakes, for 10 sessions each over 55 simulated days. The result says what the platform did; it does not measure how much real students learn.',
-    'ev.ex.n': '42 points reviewed',
+    'ev.ex.p': 'We tested EvidencIA Evals on a prototype 8th-grade math tutor that the World Bank built with Paraguay’s curriculum content; it is not a Ministry of Education platform. AI agents used it as two students, one who gets almost everything right and one who makes frequent mistakes. Each student had 10 sessions, with the demo’s calendar moved forward to cover 55 days of use. The result shows what the platform did; it does not measure how much real students learn.',
+    'ev.ex.n': '42 points reviewed · the other 5 criteria are the teacher’s responsibility',
     'ev.ex.s1': 'Yes',
     'ev.ex.s2': 'Partly',
     'ev.ex.s3': 'Does not',
-    'ev.ex.s4': 'Not checked',
+    'ev.ex.s4': 'Could not be checked',
     'ev.ex.f1': '<strong>It corrects the specific mistake.</strong> In 10 of 12 wrong answers it described the error behind the option chosen.',
     'ev.ex.f2': '<strong>It starts with review.</strong> On a later day, practice opened with questions from earlier sessions, without hints.',
     'ev.ex.f3': '<strong>It repeats the same help.</strong> After a second mistake in a row it showed the same correction; the help only changed after the third.',
     'ev.ex.f4': '<strong>Still to be checked:</strong> the alert to the teacher when a student shows distress, seen only once.',
-    'ev.ex.demo': 'Try the demo',
+    'ev.ex.demo': 'Try the tutor we reviewed',
     'ev.ex.pdf': 'Read the summary (PDF, 2 pages)',
     'band.ev.h': 'More than 1,900 documents, each with its level of evidence.',
     'band.evals.h': 'Every score, with its evidence.',
@@ -3968,26 +3975,26 @@ const I18N = {
     'next.brief.p': 'A short brief drawn from the network’s living systematic review: when AI improves learning, when it harms it, and what we still don’t know.',
     'next.brief.cta': 'Get it in the newsletter',
     'next.evals.k': 'In testing · EvidencIA Evals',
-    'next.evals.t': 'Evaluating educational platforms with evidence anyone can re-examine.',
-    'next.evals.p': 'For those who buy platforms with public money and later have to defend the decision.',
+    'next.evals.t': 'Testing learning platforms before they reach the classroom.',
+    'next.evals.p': 'An AI tool that checks whether a platform meets standards for good teaching and for safety, and shows the screen that supports each conclusion.',
     'next.evals.cta': 'How it works',
     'next.ife.k': '28 January 2027 · Launch',
     'next.ife.t': 'Real learning. Which AI helps, which does not.',
     'next.ife.p': 'Plenary at the IFE Conference, Tecnológico de Monterrey.',
     'next.ife.cta': 'See the event',
-    'ev.steps.h': 'How it works',
-    'ev.s1.h': 'Instrument',
-    'ev.s1.p': 'It starts from a list of criteria drawn from frameworks on the science of learning, safety and data protection, adjusted to how the platform will be used. <a class="ev-link" href="evals/instrumento.html?lang=en">See the instrument used in the example →</a>',
-    'ev.s2.h': 'Plan',
-    'ev.s2.p': 'It walks through the platform once and proposes a plan with screenshots: what it will test, with which test students, and what cannot be assessed without documents.',
-    'ev.s3.h': 'A person approves',
-    'ev.s3.p': 'Someone on the team reviews the plan, edits it and approves it before any money is spent. Nothing with real-world consequences runs without their sign-off.',
-    'ev.s4.h': 'Walks through and records',
-    'ev.s4.p': 'It uses the platform with test accounts, as a student or teacher would, and stores every screen with its text and a digital fingerprint that proves it has not changed.',
+    'ev.steps.h': 'How it works, step by step',
+    'ev.s1.h': 'We choose the criteria',
+    'ev.s1.p': 'We start from a general bank of criteria and keep those that match how the platform is used. If the teacher explains the topic in class, for example, the explanation is not judged. <a class="ev-link" href="evals/instrumento.html?lang=en">See the instrument used in the example →</a>',
+    'ev.s2.h': 'The agents explore',
+    'ev.s2.p': 'AI agents go through the platform once and propose a plan. The plan covers what to test, which test students to use (for example, one who gets almost everything right and one who makes frequent mistakes) and what cannot be tested without documents from the provider.',
+    'ev.s3.h': 'A person approves the plan',
+    'ev.s3.p': 'A member of the EvidencIA team reviews the plan, corrects it and approves it before the tests are launched, since running them consumes AI model usage.',
+    'ev.s4.h': 'They use the platform and save everything',
+    'ev.s4.p': 'The agents use the platform with test accounts over several sessions, as students or teachers. They save every screen with its text and a code that makes it possible to verify later that no one has altered it.',
     'ev.rules.h': 'Three rules',
-    'ev.r1': '<strong>What was not seen is not a zero.</strong> It is reported as not evaluated, with the evidence that would have been needed. Hiding part of a platform does not improve its score.',
-    'ev.r2': '<strong>One run is not consensus.</strong> The report says how many runs there were and claims no more than they support.',
-    'ev.r3': '<strong>Nothing with real consequences without a signature.</strong> Using real data from minors, writing to real accounts or moving money requires a person’s authorization.',
+    'ev.r1': '<strong>What was not seen is not a zero.</strong> It is marked as not checked, along with the evidence that would have been needed. Hiding part of the platform does not improve the result.',
+    'ev.r2': '<strong>A single run is not enough to say something always happens.</strong> Each full walkthrough of the platform is one run. The report states how many runs there were and claims no more than they support.',
+    'ev.r3': '<strong>Nothing with real-world consequences without authorization.</strong> Using real data from minors, writing to real accounts or moving money requires a person to authorize it first.',
     'ev.cta': 'Want to evaluate a platform? Get in touch',
     'hero.photo': 'A student at a public school in Lima.',
     'map.dl': 'School leaders',
@@ -4057,9 +4064,11 @@ const I18N = {
     'res.lvl.4': '<strong>Level 4.</strong> Policies, guides, frameworks, blogs and opinion: useful to design and decide, not evidence of an effect.',
     'res.lvl.note': 'A blog post and a randomized trial can answer the same question, and only one should move a decision.',
     'res.evals.kicker': 'In testing · EvidencIA Evals',
-    'res.evals.title': 'Reviewing a learning platform with evidence you can reopen.',
-    'res.evals.hook': 'EvidencIA Evals walks through a learning platform the way a student would and returns a diagnosis in which every score cites its evidence: a screenshot and the page text, stored so they can be reopened a year later. What could not be observed is reported as not evaluated, never as a zero.',
-    'res.evals.fine': 'Built for those who buy or fund platforms with public money and later have to defend the decision. It is being tested with platforms in the region; no results are published yet.',
+    'res.evals.title': 'Testing a learning platform before students use it.',
+    'res.evals.hook': 'EvidencIA Evals is an AI tool that checks whether a learning platform meets standards for good teaching and for safety. AI agents use the platform the way students and teachers would, over several sessions, and a model reviews what they saw against a list of criteria. For each criterion, the report states whether the platform does it, partly does it, does not do it or could not be checked, and shows the screen that each conclusion rests on.',
+    'ev.base.p': 'The criteria come from research on how people learn: Rosenshine’s principles of instruction, Sweller’s cognitive load theory, retrieval practice, spacing and interleaving (Roediger and Karpicke, Cepeda, Rohrer, Bjork), and error correction. To these we add research on AI tutors, such as the BEA 2025 shared task on their pedagogical ability; guidance from the World Bank (Digital Pathways for Education, the Coach program) and from GEEAP (Smart Buys); and the country’s child protection regulations. Depending on the platform, we add criteria on data privacy (Common Sense) and on AI risk management (the NIST framework). Each criterion in the instrument states the source it comes from.',
+    'ev.base.h': 'What it is based on',
+    'res.evals.fine': 'Run by the EvidencIA team. It is designed for ministries, development banks and foundations that buy or fund platforms with public money and later have to defend the decision. It is being piloted with platforms in the region; we have not yet published results for platforms in use.',
     'essay.p1': 'A space where researchers, universities, governments, technology companies and schools come together around one question: under what conditions does AI help students learn?',
     'essay.p2': 'Today each of them works on its own. Researchers produce evidence, often after decisions have been made. Universities train teachers and build tools, but seldom work inside public schools. Governments decide for millions of students before the evidence exists. Companies build products they can’t evaluate alone. Schools see what really happens in the classroom, but are rarely asked.',
     'essay.p3': 'EvidencIA puts them in the same room.',
@@ -4357,10 +4366,10 @@ const I18N = {
 
     'essay.eyebrow': 'Por que EvidencIA',
     'essay.pullquote': 'Reunimos, curamos e geramos evidência sobre as condições sob as quais a IA pode melhorar a aprendizagem na América Latina.',
-    'ev.s5.h': 'Julga',
-    'ev.s5.p': 'Um modelo avalia cada critério e só pode citar evidência que de fato recebeu.',
-    'ev.s6.h': 'Informa',
-    'ev.s6.p': 'Um relatório em linguagem clara, em HTML e PDF, em que cada pontuação traz sua evidência.',
+    'ev.s5.h': 'Um modelo julga',
+    'ev.s5.p': 'Um modelo de IA analisa cada critério com perguntas de sim ou não e só pode citar telas guardadas. Um programa verifica se cada citação existe de fato.',
+    'ev.s6.h': 'O relatório',
+    'ev.s6.p': 'Um relatório em linguagem clara, em HTML e PDF, que informa critério por critério se a plataforma faz, faz em parte, não faz ou se não foi possível verificar, com a tela que o comprova.',
     'hz.q': '«Fiz tudo da esquerda para a direita: primeiro 20 − 2 e depois multipliquei por 3.»',
     'hz.k': 'Como ler um achado',
     'hz.h': 'Cada pontuação vem com o que a sustenta.',
@@ -4368,13 +4377,13 @@ const I18N = {
     'hz.l1': 'O que se buscava',
     'hz.t1': 'Que, diante de uma ideia equivocada concreta, a plataforma diga qual é, compare com o correto e dê a regra que a desmente.',
     'hz.l2': 'Veredito',
-    'hz.t2': '<b>Faz.</b> Sim em 4 de 4 perguntas. Visto uma vez, em 2 telas de 1 sessão.',
+    'hz.t2': '<b>Faz.</b> As 4 perguntas de verificação do critério deram sim. Foi visto uma vez, em 2 telas de 1 sessão.',
     'hz.l3': 'O que se viu',
     'hz.t3': 'Quando o estudante escolheu 58, a plataforma descreveu o que ele fez (tudo da esquerda para a direita), mostrou o passo correto (primeiro a multiplicação) e deu a regra.',
     'hz.l4': 'A citação, tal como aparece na tela',
     'hz.tr': 'No original em espanhol, que é o que foi revisado: «Hice todo de izquierda a derecha: primero 20 − 2 y después multipliqué por 3.»',
     'hz.l5': 'As rodadas anteriores',
-    'hz.t5': 'Em 5 rodadas anteriores: 1 faz e 4 fazem em parte. Com uma só rodada não se diz que sempre acontece.',
+    'hz.t5': 'Este ponto já tinha sido revisado em 5 das 24 rodadas anteriores sobre a mesma demo: em 1 fez e em 4 fez em parte. Por isso não se diz que sempre acontece.',
     'hz.cap': 'A mesma tela na versão em português da demo. A revisão foi feita na versão em espanhol: sessão 1, o estudante que erra com frequência, tela 13.',
     'rp.k': 'Artigos recentes',
     'rp.h': 'Os ensaios mais novos da revisão.',
@@ -4438,17 +4447,17 @@ const I18N = {
     'red.video.cap': 'O que é a EvidencIA, em um minuto (em espanhol).',
     'ev.ex.k': 'Um exemplo · protótipo de matemática do 8.º ano',
     'ev.ex.h': 'O que viu em um tutor de matemática',
-    'ev.ex.p': 'Testamos o EvidencIA Evals com um protótipo de tutor de matemática do 8.º ano que o Banco Mundial montou com os conteúdos do Paraguai, para conversar com seu Ministério da Educação; não é uma plataforma do Ministério. Agentes de IA o usaram como dois estudantes, um que acerta quase tudo e outro que erra com frequência, durante 10 sessões cada um ao longo de 55 dias simulados. O resultado diz o que a plataforma fez; não mede quanto aprendem estudantes reais.',
-    'ev.ex.n': '42 pontos revisados',
+    'ev.ex.p': 'Testamos o EvidencIA Evals com um protótipo de tutor de matemática para o 8.º ano que o Banco Mundial montou com os conteúdos do Paraguai; não é uma plataforma do Ministério da Educação. Agentes de IA o usaram como dois estudantes, um que acerta quase tudo e outro que erra com frequência: 10 sessões cada um, com o calendário da demo adiantado para cobrir 55 dias de uso. O resultado diz o que a plataforma fez; não mede quanto estudantes reais aprendem.',
+    'ev.ex.n': '42 pontos revisados · os outros 5 critérios cabem ao professor',
     'ev.ex.s1': 'Faz',
     'ev.ex.s2': 'Em parte',
     'ev.ex.s3': 'Não faz',
-    'ev.ex.s4': 'Não verificado',
+    'ev.ex.s4': 'Não foi possível verificar',
     'ev.ex.f1': '<strong>Corrige conforme o erro.</strong> Em 10 de 12 respostas incorretas descreveu o erro que leva à opção escolhida.',
     'ev.ex.f2': '<strong>Começa com revisão.</strong> Ao voltar outro dia, a prática abriu com perguntas de sessões anteriores, sem dicas.',
     'ev.ex.f3': '<strong>Repete a mesma ajuda.</strong> Após o segundo erro seguido mostrou a mesma correção; a ajuda só mudou depois do terceiro.',
     'ev.ex.f4': '<strong>Falta verificar</strong> o aviso ao professor diante de um sinal de angústia: foi visto uma única vez.',
-    'ev.ex.demo': 'Experimentar a demo',
+    'ev.ex.demo': 'Experimentar o tutor que revisamos',
     'ev.ex.pdf': 'Ler o resumo (PDF, 2 páginas)',
     'band.ev.h': 'Mais de 1.900 documentos, cada um com seu nível de evidência.',
     'band.evals.h': 'Cada pontuação, com sua evidência.',
@@ -4463,26 +4472,26 @@ const I18N = {
     'next.brief.p': 'Um brief curto que sai da revisão sistemática viva da rede: quando a IA melhora a aprendizagem, quando a prejudica e o que ainda falta saber.',
     'next.brief.cta': 'Receba pela newsletter',
     'next.evals.k': 'Em teste · EvidencIA Evals',
-    'next.evals.t': 'Avaliar plataformas educacionais com evidência que pode ser reaberta.',
-    'next.evals.p': 'Para quem compra plataformas com dinheiro público e depois precisa defender a decisão.',
+    'next.evals.t': 'Testar plataformas educacionais antes que cheguem à sala de aula.',
+    'next.evals.p': 'Uma ferramenta de IA que verifica se uma plataforma cumpre padrões de bom ensino e de segurança, com a tela que comprova cada conclusão.',
     'next.evals.cta': 'Como funciona',
     'next.ife.k': '28 de janeiro de 2027 · Lançamento',
     'next.ife.t': 'Aprender de verdade. Que IA sim, que IA não.',
     'next.ife.p': 'Plenária na Conferência IFE do Tecnológico de Monterrey.',
     'next.ife.cta': 'Ver o evento',
-    'ev.steps.h': 'Como funciona',
-    'ev.s1.h': 'Instrumento',
-    'ev.s1.p': 'Parte de uma lista de critérios tirados de marcos de referência de ciência da aprendizagem, segurança e proteção de dados, ajustada a como a plataforma será usada. <a class="ev-link" href="evals/instrumento.html?lang=pt">Ver o instrumento do exemplo →</a>',
-    'ev.s2.h': 'Plano',
-    'ev.s2.p': 'Percorre a plataforma uma primeira vez e propõe um plano com capturas: o que vai testar, com quais estudantes de teste e o que não dá para avaliar sem documentos.',
-    'ev.s3.h': 'Uma pessoa aprova',
-    'ev.s3.p': 'Alguém da equipe revisa o plano, corrige e aprova antes de gastar. Nada com consequências reais roda sem a sua assinatura.',
-    'ev.s4.h': 'Percorre e registra',
-    'ev.s4.p': 'Usa a plataforma com contas de teste, como um estudante ou um professor, e guarda cada tela com seu texto e uma impressão digital que prova que não mudou.',
+    'ev.steps.h': 'Como funciona, passo a passo',
+    'ev.s1.h': 'Escolhemos os critérios',
+    'ev.s1.p': 'Partimos de um banco geral de critérios e ficamos com os que correspondem à forma como a plataforma é usada. Se o professor explica o tema em sala de aula, por exemplo, a explicação não é avaliada. <a class="ev-link" href="evals/instrumento.html?lang=pt">Ver o instrumento do exemplo →</a>',
+    'ev.s2.h': 'Os agentes exploram',
+    'ev.s2.p': 'Agentes de IA percorrem a plataforma uma primeira vez e propõem um plano: o que testar, com quais estudantes de teste (por exemplo, um que acerta quase tudo e outro que erra com frequência) e o que não pode ser testado sem documentos do fornecedor.',
+    'ev.s3.h': 'Uma pessoa aprova o plano',
+    'ev.s3.p': 'Uma pessoa da equipe EvidencIA revisa o plano, corrige e aprova antes de iniciar os testes, que consomem uso de modelos de IA.',
+    'ev.s4.h': 'Usam a plataforma e guardam tudo',
+    'ev.s4.p': 'Os agentes usam a plataforma com contas de teste durante várias sessões, como estudantes ou professores. Guardam cada tela com seu texto e um código que permite comprovar depois que ninguém a modificou.',
     'ev.rules.h': 'Três regras',
-    'ev.r1': '<strong>O que não foi visto não é zero.</strong> É informado como não avaliado, com a evidência que teria sido necessária. Esconder parte da plataforma não melhora a nota.',
-    'ev.r2': '<strong>Uma rodada não é unanimidade.</strong> O relatório diz quantas rodadas houve e não afirma mais do que elas sustentam.',
-    'ev.r3': '<strong>Nada com consequências reais sem uma assinatura.</strong> Usar dados reais de menores, escrever em contas reais ou movimentar dinheiro exige a autorização de uma pessoa.',
+    'ev.r1': '<strong>O que não foi visto não é zero.</strong> Fica como não verificado, com a evidência que teria sido necessária. Esconder parte da plataforma não melhora o resultado.',
+    'ev.r2': '<strong>Uma só rodada não basta para dizer que algo sempre acontece.</strong> Cada percurso completo da plataforma é uma rodada. O relatório informa quantas houve e não afirma mais do que elas sustentam.',
+    'ev.r3': '<strong>Nada com consequências reais sem autorização.</strong> Usar dados reais de menores, escrever em contas reais ou movimentar dinheiro exige que uma pessoa autorize antes.',
     'ev.cta': 'Quer avaliar uma plataforma? Escreva para nós',
     'hero.photo': 'Uma estudante de uma escola pública de Lima.',
     'map.dl': 'Diretores escolares',
@@ -4552,9 +4561,11 @@ const I18N = {
     'res.lvl.4': '<strong>Nível 4.</strong> Políticas, guias, marcos, blogs e opiniões: servem para desenhar e decidir, não são evidência de um efeito.',
     'res.lvl.note': 'Um blog e um ensaio randomizado podem responder à mesma pergunta, e só um deveria pesar em uma decisão.',
     'res.evals.kicker': 'Em teste · EvidencIA Evals',
-    'res.evals.title': 'Revisar uma plataforma educacional com evidência que pode ser reaberta.',
-    'res.evals.hook': 'O EvidencIA Evals percorre uma plataforma de aprendizagem como faria um estudante e entrega um diagnóstico em que cada pontuação cita sua evidência: uma captura de tela e o texto da página, guardados para serem revistos um ano depois. O que não pôde ser observado é informado como não avaliado, nunca como zero.',
-    'res.evals.fine': 'Pensado para quem compra ou financia plataformas com dinheiro público e depois precisa defender a decisão. Está em teste com plataformas da região; ainda não publicamos resultados.',
+    'res.evals.title': 'Testar uma plataforma educacional antes que os estudantes a usem.',
+    'res.evals.hook': 'O EvidencIA Evals é uma ferramenta de IA que verifica se uma plataforma de aprendizagem cumpre padrões de bom ensino e de segurança. Agentes de IA a usam como fariam estudantes e professores, ao longo de várias sessões, e um modelo analisa o que eles viram com base em uma lista de critérios. O relatório informa, critério por critério, se a plataforma faz, faz em parte, não faz ou se não foi possível verificar, e mostra a tela em que cada conclusão se apoia.',
+    'ev.base.p': 'Os critérios vêm da pesquisa sobre como se aprende: os princípios de instrução de Rosenshine, a teoria da carga cognitiva de Sweller, a prática de recuperação, o espaçamento e a intercalação (Roediger e Karpicke, Cepeda, Rohrer, Bjork) e a correção de erros. Somam-se a isso a pesquisa sobre tutores de IA, como a tarefa compartilhada BEA 2025 sobre sua capacidade pedagógica; guias do Banco Mundial (Digital Pathways for Education, o programa Coach) e do GEEAP (Smart Buys); e as normas de proteção da infância do país. Conforme a plataforma, acrescentam-se critérios de privacidade de dados (Common Sense) e de gestão de riscos da IA (marco do NIST). Cada critério do instrumento indica de que fonte vem.',
+    'ev.base.h': 'Em que se baseia',
+    'res.evals.fine': 'É feito pela equipe EvidencIA. Foi pensado para ministérios, bancos de desenvolvimento e fundações que compram ou financiam plataformas com dinheiro público e depois precisam defender a decisão. Está em teste com plataformas da região; ainda não publicamos resultados de plataformas em uso.',
     'essay.p1': 'Um espaço onde pesquisadores, universidades, governos, empresas de tecnologia e escolas se reúnem em torno de uma pergunta: em que condições a IA ajuda a aprender?',
     'essay.p2': 'Hoje cada um trabalha por conta própria. Os pesquisadores produzem evidência, muitas vezes depois que as decisões já foram tomadas. As universidades formam professores e criam ferramentas, mas raramente trabalham dentro da escola pública. Os governos decidem por milhões de estudantes antes que a evidência exista. As empresas criam produtos que não conseguem avaliar sozinhas. As escolas veem o que realmente acontece em sala de aula, mas quase nunca são consultadas.',
     'essay.p3': 'A EvidencIA coloca todos na mesma mesa.',
@@ -4852,24 +4863,24 @@ const I18N = {
 
     'essay.eyebrow': 'Pourquoi EvidencIA',
     'essay.pullquote': 'Nous rassemblons, sélectionnons et produisons des données probantes sur les conditions dans lesquelles l’IA peut améliorer l’apprentissage en Amérique latine.',
-    'ev.s5.h': 'Juge',
-    'ev.s5.p': 'Un modèle évalue chaque critère et ne peut citer que des preuves qu’il a réellement reçues.',
-    'ev.s6.h': 'Rend compte',
-    'ev.s6.p': 'Un rapport en langage clair, en HTML et PDF, où chaque note porte sa preuve.',
+    'ev.s5.h': 'Un modèle évalue',
+    'ev.s5.p': 'Un modèle d’IA examine chaque critère au moyen de questions fermées (oui ou non) et ne peut citer que des écrans enregistrés. Un programme vérifie que chaque citation existe réellement.',
+    'ev.s6.h': 'Le rapport',
+    'ev.s6.p': 'Un rapport en langage clair, en HTML et PDF, qui indique critère par critère si la plateforme le fait, le fait en partie, ne le fait pas ou si cela n’a pas pu être vérifié, avec l’écran qui l’atteste.',
     'hz.q': '« J’ai tout fait de gauche à droite : d’abord 20 − 2, puis j’ai multiplié par 3. »',
     'hz.k': 'Comment lire un constat',
     'hz.h': 'Chaque note s’accompagne de ce qui la justifie.',
-    'hz.p': 'Voici l’un des 42 points du rapport. Le verdict ne repose pas sur ce que dit le fournisseur : il repose sur un écran enregistré, avec son texte, que chacun peut rouvrir.',
+    'hz.p': 'Voici l’un des 42 points du rapport. Le verdict ne repose pas sur ce que dit le vendeur de la plateforme : il repose sur un écran enregistré, avec son texte, que chacun peut rouvrir.',
     'hz.l1': 'Ce que l’on cherchait',
     'hz.t1': 'Que, face à une idée fausse précise, la plateforme la nomme, la compare à la bonne démarche et donne la règle qui la contredit.',
     'hz.l2': 'Verdict',
-    'hz.t2': '<b>Elle le fait.</b> Oui à 4 questions sur 4. Observé une fois, sur 2 écrans d’une séance.',
+    'hz.t2': '<b>Elle le fait.</b> Les 4 questions de vérification du critère ont reçu un oui. Observé une fois, sur 2 écrans d’une séance.',
     'hz.l3': 'Ce qui a été observé',
     'hz.t3': 'Quand l’élève a choisi 58, la plateforme a décrit ce qu’il avait fait (tout de gauche à droite), montré la bonne étape (d’abord la multiplication) et donné la règle.',
     'hz.l4': 'La citation, telle qu’elle apparaît à l’écran',
     'hz.tr': 'Dans l’original en espagnol, qui est ce qui a été examiné : «Hice todo de izquierda a derecha: primero 20 − 2 y después multipliqué por 3.»',
     'hz.l5': 'Les passages précédents',
-    'hz.t5': 'Sur 5 passages précédents : 1 le fait et 4 le font en partie. Un seul passage ne suffit pas pour dire que cela arrive toujours.',
+    'hz.t5': 'Ce point avait déjà été examiné dans 5 des 24 passages précédents sur la même démo : dans 1, elle le faisait et dans 4, elle le faisait en partie. C’est pourquoi on ne dit pas que cela arrive toujours.',
     'hz.cap': 'Le même écran dans la version française de la démo. L’examen a porté sur la version espagnole : séance 1, l’élève qui se trompe souvent, écran 13.',
     'rp.k': 'Articles récents',
     'rp.h': 'Les essais les plus récents de la revue de littérature.',
@@ -4933,17 +4944,17 @@ const I18N = {
     'red.video.cap': 'Ce qu’est EvidencIA, en une minute (en anglais).',
     'ev.ex.k': 'Un exemple · prototype de mathématiques de 8e année',
     'ev.ex.h': 'Ce qu’il a vu dans un tuteur de mathématiques',
-    'ev.ex.p': 'Nous avons testé EvidencIA Evals sur un prototype de tuteur de mathématiques de 8e année que la Banque mondiale a conçu avec les contenus du Paraguay, pour échanger avec son ministère de l’Éducation ; ce n’est pas une plateforme du ministère. Des agents d’IA l’ont utilisé comme deux élèves, l’un qui réussit presque tout et l’autre qui se trompe souvent, pendant 10 séances chacun sur 55 jours simulés. Le résultat dit ce que la plateforme a fait ; il ne mesure pas combien apprennent de vrais élèves.',
-    'ev.ex.n': '42 points examinés',
+    'ev.ex.p': 'Nous avons testé EvidencIA Evals sur un prototype de tuteur de mathématiques de 8e année que la Banque mondiale a conçu avec les contenus du Paraguay ; ce n’est pas une plateforme du ministère de l’Éducation. Des agents d’IA l’ont utilisé comme deux élèves, l’un qui réussit presque tout et l’autre qui se trompe souvent : 10 séances chacun, avec le calendrier de la démo avancé pour couvrir 55 jours d’utilisation. Le résultat dit ce que la plateforme a fait ; il ne mesure pas combien apprennent de vrais élèves.',
+    'ev.ex.n': '42 points examinés · les 5 autres critères relèvent de l’enseignant',
     'ev.ex.s1': 'Le fait',
     'ev.ex.s2': 'En partie',
     'ev.ex.s3': 'Ne le fait pas',
-    'ev.ex.s4': 'Non vérifié',
+    'ev.ex.s4': 'N’a pas pu être vérifié',
     'ev.ex.f1': '<strong>Il corrige selon l’erreur.</strong> Pour 10 réponses fausses sur 12, il a décrit l’erreur qui mène à l’option choisie.',
     'ev.ex.f2': '<strong>Il commence par une révision.</strong> Quand l’élève revenait un autre jour, l’entraînement commençait par des questions des séances précédentes, sans indices.',
     'ev.ex.f3': '<strong>Il répète la même aide.</strong> Après une deuxième erreur d’affilée, il a montré la même correction ; l’aide n’a changé qu’après la troisième.',
     'ev.ex.f4': '<strong>Reste à vérifier :</strong> l’alerte à l’enseignant face à un signe de détresse, observée une seule fois.',
-    'ev.ex.demo': 'Essayer la démo',
+    'ev.ex.demo': 'Essayer le tuteur que nous avons examiné',
     'ev.ex.pdf': 'Lire le résumé (PDF, 2 pages)',
     'band.ev.h': 'Plus de 1 900 documents, chacun avec son niveau de preuve.',
     'band.evals.h': 'Chaque note, avec sa preuve.',
@@ -4958,26 +4969,26 @@ const I18N = {
     'next.brief.p': 'Une note courte tirée de la revue systématique vivante du réseau : quand l’IA améliore l’apprentissage, quand elle lui nuit et ce qu’il reste à savoir.',
     'next.brief.cta': 'Recevez-la par la newsletter',
     'next.evals.k': 'En test · EvidencIA Evals',
-    'next.evals.t': 'Évaluer des plateformes éducatives avec des preuves que l’on peut réexaminer.',
-    'next.evals.p': 'Pour ceux qui achètent des plateformes avec de l’argent public et doivent ensuite défendre leur décision.',
+    'next.evals.t': 'Tester des plateformes éducatives avant qu’elles n’arrivent en classe.',
+    'next.evals.p': 'Un outil d’IA qui vérifie si une plateforme respecte des normes de bon enseignement et de sécurité, avec l’écran qui étaye chaque conclusion.',
     'next.evals.cta': 'Comment ça marche',
     'next.ife.k': '28 janvier 2027 · Lancement',
     'next.ife.t': 'Apprendre pour de vrai. Quelle IA aide, laquelle non.',
     'next.ife.p': 'Plénière à la Conférence IFE du Tecnológico de Monterrey.',
     'next.ife.cta': 'Voir l’événement',
-    'ev.steps.h': 'Comment ça marche',
-    'ev.s1.h': 'Instrument',
-    'ev.s1.p': 'Il part d’une liste de critères tirés de cadres de référence sur la science de l’apprentissage, la sécurité et la protection des données, ajustée à l’usage prévu de la plateforme. <a class="ev-link" href="evals/instrumento.html?lang=fr">Voir l’instrument de l’exemple →</a>',
-    'ev.s2.h': 'Plan',
-    'ev.s2.p': 'Il parcourt une première fois la plateforme et propose un plan avec captures : ce qu’il va tester, avec quels élèves fictifs, et ce qui ne peut pas être évalué sans documents.',
-    'ev.s3.h': 'Une personne approuve',
-    'ev.s3.p': 'Une personne de l’équipe relit le plan, le corrige et l’approuve avant toute dépense. Rien qui ait des conséquences réelles ne se lance sans sa signature.',
-    'ev.s4.h': 'Parcourt et enregistre',
-    'ev.s4.p': 'Il utilise la plateforme avec des comptes de test, comme un élève ou un enseignant, et conserve chaque écran avec son texte et une empreinte numérique qui prouve qu’il n’a pas changé.',
+    'ev.steps.h': 'Comment ça marche, étape par étape',
+    'ev.s1.h': 'Nous choisissons les critères',
+    'ev.s1.p': 'Nous partons d’une banque générale de critères et retenons ceux qui correspondent à l’usage qui est fait de la plateforme. Si l’enseignant explique la notion en classe, par exemple, l’explication n’est pas évaluée. <a class="ev-link" href="evals/instrumento.html?lang=fr">Voir l’instrument de l’exemple →</a>',
+    'ev.s2.h': 'Les agents explorent',
+    'ev.s2.p': 'Des agents d’IA parcourent une première fois la plateforme et proposent un plan : ce qu’il faut tester, avec quels élèves fictifs (par exemple, l’un qui réussit presque tout et l’autre qui se trompe souvent) et ce qui ne peut pas être testé sans documents du fournisseur.',
+    'ev.s3.h': 'Une personne approuve le plan',
+    'ev.s3.p': 'Une personne de l’équipe d’EvidencIA relit le plan, le corrige et l’approuve avant le lancement des tests, qui consomment des ressources de modèles d’IA.',
+    'ev.s4.h': 'Ils utilisent la plateforme et enregistrent tout',
+    'ev.s4.p': 'Les agents utilisent la plateforme avec des comptes de test pendant plusieurs séances, en tant qu’élèves ou enseignants. Ils enregistrent chaque écran avec son texte et un code qui permet de vérifier ensuite que personne ne l’a modifié.',
     'ev.rules.h': 'Trois règles',
-    'ev.r1': '<strong>Ce qui n’a pas été vu n’est pas un zéro.</strong> C’est signalé comme non évalué, avec la preuve qui aurait été nécessaire. Cacher une partie de la plateforme n’améliore pas sa note.',
-    'ev.r2': '<strong>Un passage n’est pas l’unanimité.</strong> Le rapport indique combien de passages ont eu lieu et n’affirme rien de plus que ce qu’ils permettent d’établir.',
-    'ev.r3': '<strong>Rien qui ait des conséquences réelles sans signature.</strong> Utiliser de vraies données de mineurs, écrire dans de vrais comptes ou engager de l’argent exige l’autorisation d’une personne.',
+    'ev.r1': '<strong>Ce qui n’a pas été vu n’est pas un zéro.</strong> C’est signalé comme non vérifié, avec la preuve qui aurait été nécessaire. Cacher une partie de la plateforme n’améliore pas le résultat.',
+    'ev.r2': '<strong>Un seul passage ne suffit pas pour dire que quelque chose arrive toujours.</strong> Chaque parcours complet de la plateforme constitue un passage. Le rapport indique combien il y en a eu et n’affirme rien de plus que ce qu’ils permettent d’établir.',
+    'ev.r3': '<strong>Rien qui ait des conséquences réelles sans autorisation.</strong> Utiliser de vraies données de mineurs, écrire dans de vrais comptes ou engager de l’argent exige l’autorisation préalable d’une personne.',
     'ev.cta': 'Vous voulez évaluer une plateforme ? Écrivez-nous',
     'hero.photo': 'Une élève d’une école publique de Lima.',
     'map.dl': 'Chefs d’établissement',
@@ -5047,9 +5058,11 @@ const I18N = {
     'res.lvl.4': '<strong>Niveau 4.</strong> Politiques, guides, cadres, blogs et tribunes : utiles pour concevoir et décider, ce ne sont pas des preuves d’un effet.',
     'res.lvl.note': 'Un billet de blog et un essai randomisé peuvent répondre à la même question, et un seul devrait faire pencher une décision.',
     'res.evals.kicker': 'En test · EvidencIA Evals',
-    'res.evals.title': 'Évaluer une plateforme éducative à partir de preuves que l’on peut réexaminer.',
-    'res.evals.hook': 'EvidencIA Evals parcourt une plateforme d’apprentissage comme le ferait un élève et rend un diagnostic où chaque note cite sa preuve : une capture d’écran et le texte de la page, conservés pour pouvoir être rouverts un an plus tard. Ce qui n’a pas pu être observé est signalé comme non évalué, jamais comme un zéro.',
-    'res.evals.fine': 'Conçu pour ceux qui achètent ou financent des plateformes avec de l’argent public et doivent ensuite défendre leur décision. En test avec des plateformes de la région ; aucun résultat n’est encore publié.',
+    'res.evals.title': 'Tester une plateforme éducative avant que les élèves ne l’utilisent.',
+    'res.evals.hook': 'EvidencIA Evals est un outil d’IA qui vérifie si une plateforme d’apprentissage respecte des normes de bon enseignement et de sécurité. Des agents d’IA l’utilisent comme le feraient des élèves et des enseignants, pendant plusieurs séances, puis un modèle examine ce qu’ils ont vu au regard d’une liste de critères. Le rapport indique, critère par critère, si la plateforme le fait, le fait en partie, ne le fait pas ou si cela n’a pas pu être vérifié, et montre l’écran sur lequel s’appuie chaque conclusion.',
+    'ev.base.p': 'Les critères sont issus de la recherche sur la manière dont on apprend : les principes d’enseignement de Rosenshine, la théorie de la charge cognitive de Sweller, la pratique de récupération, l’espacement et l’entrelacement (Roediger et Karpicke, Cepeda, Rohrer, Bjork) et la correction des erreurs. S’y ajoutent la recherche sur les tuteurs d’IA, comme la tâche partagée BEA 2025 sur leurs capacités pédagogiques ; des guides de la Banque mondiale (Digital Pathways for Education, le programme Coach) et du GEEAP (Smart Buys), ainsi que les normes de protection de l’enfance du pays. Selon la plateforme, on ajoute des critères de confidentialité des données (Common Sense) et de gestion des risques liés à l’IA (cadre du NIST). Chaque critère de l’instrument indique sa source.',
+    'ev.base.h': 'Sur quoi il s’appuie',
+    'res.evals.fine': 'Réalisé par l’équipe d’EvidencIA. Conçu pour les ministères, les banques de développement et les fondations qui achètent ou financent des plateformes avec de l’argent public et doivent ensuite défendre leur décision. En test avec des plateformes de la région ; nous ne publions pas encore de résultats sur des plateformes en usage.',
     'essay.p1': 'Un espace où chercheurs, universités, gouvernements, entreprises technologiques et écoles se réunissent autour d’une question : dans quelles conditions l’IA aide-t-elle à apprendre ?',
     'essay.p2': 'Aujourd’hui, chacun travaille de son côté. Les chercheurs produisent des données probantes, souvent après que les décisions ont été prises. Les universités forment des enseignants et créent des outils, mais travaillent rarement dans l’école publique. Les gouvernements décident pour des millions d’élèves avant que les données probantes n’existent. Les entreprises créent des produits qu’elles ne peuvent pas évaluer seules. Les écoles voient ce qui se passe vraiment en classe, mais on les consulte rarement.',
     'essay.p3': 'EvidencIA les réunit autour de la même table.',
