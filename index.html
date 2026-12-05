@@ -1182,7 +1182,7 @@
   .al-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 22px 40px; }
   .al-logos img { display: block; width: auto; max-width: 100%; }
   .al-text { margin: 0; font-family: var(--display); font-size: 18px; line-height: 1.5; max-width: 640px; }
-  .lg-wbg { height: 40px; }
+  .lg-wbg { height: 56px; }
   .wbg-en { display: none !important; }
   html[lang="en"] .wbg-es, html[lang="fr"] .wbg-es { display: none !important; }
   html[lang="en"] .wbg-en, html[lang="fr"] .wbg-en { display: block !important; }
@@ -2213,7 +2213,9 @@
   .pic-socios img { height: clamp(16px, 2.1vw, 30px); width: auto; max-width: 40%; object-fit: contain; flex: none; }
   .pic-socios .lg-an, .pic-socios .lg-go { height: clamp(11px, 1.4vw, 20px); }
   .pic-socios .lg-upc, .pic-socios .lg-ulima, .pic-socios .lg-iae { height: clamp(20px, 2.6vw, 38px); }
-  .pic-socios .lg-eedi, .pic-socios .lg-codeai { height: clamp(12px, 1.5vw, 22px); }
+  .pic-socios .lg-eedi, .pic-socios .lg-codeai { height: clamp(10px, 1.15vw, 16px); }
+  /* El Banco Mundial convoca la red: va primero, solo en su fila y más grande (Ezequiel, 5-dic) */
+  .pic-socios .lg-wbg { height: clamp(30px, 3.8vw, 54px); flex-basis: 100%; max-width: 100%; object-fit: contain; margin-bottom: clamp(4px, 0.8vw, 10px); }
   .tabmap.duo.solo .pic.pic-socios { aspect-ratio: auto !important; padding: clamp(26px, 4vw, 56px) clamp(20px, 12vw, 200px); }
   @media (max-width: 700px) { .tabmap.duo.solo .pic.pic-socios { padding: 26px 20px; } }
   /* Tarjetas del inicio en el orden de las pestañas: la red, revisión viva, conector, Evals, iniciativas (5-dic) */
