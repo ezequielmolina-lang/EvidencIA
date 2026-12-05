@@ -2207,6 +2207,14 @@
   .bridge { display: inline-block; margin-top: clamp(40px, 4vw, 64px); font-family: var(--display); font-size: clamp(20px, 1.8vw, 26px); color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--acento); padding-bottom: 4px; }
   .bridge::after { content: " \2192"; color: var(--acento); }
   @media (max-width: 700px) { .tabmap.duo, .tabmap.trio { grid-template-columns: 1fr !important; } }
+  /* La red, con los logos de los socios (5-dic) */
+  .hero-after .map .pic.pic-socios { background: #fff !important; border: 1px solid var(--rule, #e5e0d5); display: flex !important; flex-wrap: wrap; align-items: center; justify-content: center; align-content: center; gap: clamp(14px, 2.2vw, 30px) clamp(20px, 3.4vw, 52px); padding: 5% 6%; }
+  .pic-socios img { height: clamp(16px, 2.1vw, 30px); width: auto; max-width: 40%; object-fit: contain; flex: none; }
+  .pic-socios .lg-an, .pic-socios .lg-go { height: clamp(11px, 1.4vw, 20px); }
+  .pic-socios .lg-upc, .pic-socios .lg-ulima, .pic-socios .lg-iae { height: clamp(20px, 2.6vw, 38px); }
+  .pic-socios .lg-eedi, .pic-socios .lg-codeai { height: clamp(12px, 1.5vw, 22px); }
+  .tabmap.duo.solo .pic.pic-socios { aspect-ratio: auto !important; padding: clamp(26px, 4vw, 56px) clamp(20px, 12vw, 200px); }
+  @media (max-width: 700px) { .tabmap.duo.solo .pic.pic-socios { padding: 26px 20px; } }
   /* Tarjetas del inicio en el orden de las pestañas: la red, revisión viva, conector, Evals, iniciativas (5-dic) */
   .tabmap.duo.solo { margin-bottom: clamp(40px, 4vw, 64px) !important; }
   .tabmap.duo.mas { margin-top: clamp(40px, 4vw, 64px) !important; }
@@ -2442,7 +2450,7 @@
     <div class="container">
       <p class="tm-lead" data-i18n="tm.lead">Qué hacemos: reunimos la evidencia sobre IA y aprendizaje, la ponemos al alcance de quienes deciden, probamos plataformas antes de que lleguen a los estudiantes y la llevamos a las aulas.</p>
       <nav class="map tabmap duo solo" aria-label="La red">
-        <a href="#red"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
+        <a href="#red"><div class="pic pic-socios" role="img" aria-label="Socios de EvidencIA"><img src="img/partners/grupo-banco-mundial-es.png" alt="Grupo Banco Mundial" class="lg-wbg wbg-es" width="832" height="140"><img src="img/partners/world-bank-group-en.png" alt="World Bank Group" class="lg-wbg wbg-en" width="713" height="140"><img src="img/partners/unesco.png" alt="UNESCO" class="lg-unesco" width="752" height="160"><img src="img/partners/unicef.png" alt="UNICEF" class="lg-unicef" width="752" height="188"><img src="img/partners/anthropic.svg" alt="Anthropic" class="lg-an" width="1024" height="115"><img src="img/partners/google-for-education.png" alt="Google for Education" class="lg-go" width="720" height="76"><img src="img/partners/microsoft.svg" alt="Microsoft" class="lg-ms" width="338" height="72"><img src="img/partners/eedi.png" alt="Eedi" class="lg-eedi"><img src="img/partners/udocz.png" alt="uDocz" class="lg-udocz"><img src="img/partners/codeai.svg" alt="CodeAI" class="lg-codeai" width="591" height="100"><img src="img/partners/ia-edu-brasil.svg" alt="IA.Edu Brasil" class="lg-iae" width="544" height="278"><img src="img/partners/tec-de-monterrey.png" alt="Tecnológico de Monterrey" class="lg-tec" width="472" height="126"><img src="img/partners/upc.png" alt="Universidad Peruana de Ciencias Aplicadas (UPC)" class="lg-upc" width="136" height="140"><img src="img/partners/universidad-de-lima.png" alt="Universidad de Lima" class="lg-ulima" width="146" height="140"><img src="img/partners/universidad-de-san-andres.svg" alt="Universidad de San Andrés" class="lg-udesa" width="265" height="60"><img src="img/partners/isil.png" alt="ISIL, Instituto San Ignacio de Loyola" class="lg-isil" width="428" height="160"><img src="img/partners/metared-tic.png" alt="MetaRed TIC" class="lg-mr" width="543" height="117"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
       </nav>
       <nav class="map tabmap duo" aria-label="La evidencia">
         <a href="#evidencia"><div class="pic" style="background-image:url(img/fotos/papers-neutro.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="nav.research">Revisión viva</div><div class="name" data-i18n="evh.h">Qué encontraron los ensayos sobre IA y aprendizaje.</div></div></a>
