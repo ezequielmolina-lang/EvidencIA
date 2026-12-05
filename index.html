@@ -2207,6 +2207,10 @@
   .bridge { display: inline-block; margin-top: clamp(40px, 4vw, 64px); font-family: var(--display); font-size: clamp(20px, 1.8vw, 26px); color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--acento); padding-bottom: 4px; }
   .bridge::after { content: " \2192"; color: var(--acento); }
   @media (max-width: 700px) { .tabmap.duo, .tabmap.trio { grid-template-columns: 1fr !important; } }
+  /* Tarjetas del inicio en el orden de las pestañas: la red, revisión viva, conector, Evals, iniciativas (5-dic) */
+  .tabmap.duo.solo { margin-bottom: clamp(40px, 4vw, 64px) !important; }
+  .tabmap.duo.mas { margin-top: clamp(40px, 4vw, 64px) !important; }
+  @media (min-width: 701px) { .tabmap.duo.solo { grid-template-columns: 1fr !important; } .tabmap.duo.solo .pic { aspect-ratio: 21 / 8 !important; } }
 
   /* Acento azul (30-nov): el dorado con la serif seguía recordando a Claude; el logo queda dorado */
   :root { --gold: #1D4ED8; --gold-deep: #1E3A8A; --acento: #1D4ED8; --acento-osc: #1E3A8A; }
@@ -2436,13 +2440,15 @@
   </section>
   <section data-view="inicio" class="hero-after">
     <div class="container">
+      <nav class="map tabmap duo solo" aria-label="La red">
+        <a href="#red"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
+      </nav>
       <p class="tm-lead" data-i18n="tm.lead">Una base de evidencia, dos maneras de usarla: lee lo que encontraron los ensayos o pregúntale a tu IA.</p>
       <nav class="map tabmap duo" aria-label="Dos maneras de usar la evidencia">
         <a href="#evidencia"><div class="pic" style="background-image:url(img/fotos/papers-neutro.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="nav.research">Revisión viva</div><div class="name" data-i18n="evh.h">Qué encontraron los ensayos sobre IA y aprendizaje.</div></div></a>
         <a href="#conector"><div class="pic" data-conector-idioma style="background-image:url(img/fotos/conector-es.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="cx.name">Conector de EvidencIA</div><div class="name" data-i18n="tc.cx.t">Pregúntale a tu IA y recibe la evidencia con su fuente</div></div></a>
       </nav>
-      <nav class="map tabmap trio" aria-label="Más de la red">
-        <a href="#red"><div class="pic" style="background-image:url(img/fotos/card-docentes.jpg);background-position:center 30%"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
+      <nav class="map tabmap duo mas" aria-label="Más de la red">
         <a href="#evals"><div class="pic" style="background-image:url(img/fotos/cover-tutor.jpg);background-position:center 50%"></div><div class="txt"><div class="who">EvidencIA Evals</div><div class="name" data-i18n="tc.evals.t">Probar plataformas antes de que lleguen al aula</div></div></a>
         <a href="#iniciativas"><div class="pic" style="background-image:url(img/fotos/ori-docente.jpg);background-position:center 35%"></div><div class="txt"><div class="who" data-i18n="nav.initiatives">Iniciativas</div><div class="name" data-i18n="band.init.h">Programas que ya están en las aulas.</div></div></a>
       </nav>
