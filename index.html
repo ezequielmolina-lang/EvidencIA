@@ -1841,9 +1841,6 @@
   .ev-n { font-family: var(--mono); color: var(--gold); font-size: 13px; margin-bottom: 14px; }
   .ev-step h3 { font-family: var(--display); font-weight: 700; font-size: 24px; letter-spacing: -0.02em; margin-bottom: 8px; }
   .ev-step p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; }
-  .ev-rules ul { list-style: none; padding: 0; margin: 0; max-width: 860px; }
-  .ev-rules li { padding: 18px 0; border-top: 1px solid var(--rule); font-size: 17px; line-height: 1.65; color: var(--ink-soft); }
-  .ev-rules li strong { color: var(--ink); }
   .ev-fine { color: var(--ink-mute); font-size: 15px; max-width: 70ch; margin: 36px 0 24px; }
   .brief-card { border-style: dashed; }
   @media (max-width: 900px) {
@@ -2009,7 +2006,6 @@
   .ev-step, .ev-step + .ev-step { padding: 14px 0 0; border-left: 0; border-top: 1px solid rgba(20,23,31,.5); }
   .ev-n { font: 500 clamp(30px, 2.8vw, 42px)/1 var(--display); color: var(--acento); margin-bottom: 10px; }
   .ev-step h3 { font-size: clamp(22px, 1.9vw, 28px); }
-  .ev-rules li { font-size: 18px; }
   .init-scroll .init-name { font-size: clamp(32px, 3.6vw, 54px) !important; line-height: 1.1; }
   .init-stage { background: var(--crema); border-radius: var(--radio); }
   .init-scroll .initiative { border-top: 1px solid var(--rule); }
@@ -2967,14 +2963,6 @@
         <div class="ev-step"><div class="ev-n">05</div><h3 data-i18n="ev.s5.h">Un modelo juzga</h3><p data-i18n="ev.s5.p">Un modelo de IA revisa cada criterio con preguntas de sí o no, y solo puede citar pantallas guardadas. Un programa comprueba que cada cita exista de verdad. Mientras la herramienta está en prueba, esas preguntas las redacta un modelo y una persona todavía no las revisa una por una.</p></div>
         <div class="ev-step"><div class="ev-n">06</div><h3 data-i18n="ev.s6.h">El informe</h3><p data-i18n="ev.s6.p">Un informe en lenguaje claro, en HTML y PDF, que dice criterio por criterio si la plataforma lo hace, lo hace en parte, no lo hace o no se pudo comprobar, con la pantalla que lo respalda, y propone qué corregir primero.</p></div>
       </div>
-      <div class="ev-rules">
-        <div class="ev-h" data-i18n="ev.rules.h">Tres reglas</div>
-        <ul>
-          <li data-i18n="ev.r1"><strong>Lo que no se vio no es un cero.</strong> Se informa que no se pudo comprobar, con la evidencia que habría hecho falta. Esconder una parte de la plataforma no mejora el resultado.</li>
-          <li data-i18n="ev.r2"><strong>Una sola corrida no alcanza para decir que algo pasa siempre.</strong> Cada recorrido completo de la plataforma es una corrida. El informe dice cuántas hubo y no afirma más de lo que ellas sostienen.</li>
-          <li data-i18n="ev.r3"><strong>Nada con consecuencias reales sin autorización.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere que una persona lo autorice antes.</li>
-        </ul>
-      </div>
 
       <div class="ev-example">
         <div class="ev-ex-text">
@@ -3501,10 +3489,6 @@ const I18N = {
     'ev.s3.p': 'Una persona del equipo de EvidencIA revisa el plan, lo corrige y lo aprueba antes de lanzar las pruebas, que consumen uso de modelos de IA.',
     'ev.s4.h': 'Usan la plataforma y guardan todo',
     'ev.s4.p': 'Los agentes usan la plataforma con cuentas de prueba durante varias sesiones, como estudiantes o docentes. Guardan cada pantalla con su texto y un código que permite comprobar después que nadie la modificó.',
-    'ev.rules.h': 'Tres reglas',
-    'ev.r1': '<strong>Lo que no se vio no es un cero.</strong> Se informa que no se pudo comprobar, con la evidencia que habría hecho falta. Esconder una parte de la plataforma no mejora el resultado.',
-    'ev.r2': '<strong>Una sola corrida no alcanza para decir que algo pasa siempre.</strong> Cada recorrido completo de la plataforma es una corrida. El informe dice cuántas hubo y no afirma más de lo que ellas sostienen.',
-    'ev.r3': '<strong>Nada con consecuencias reales sin autorización.</strong> Usar datos reales de menores, escribir en cuentas reales o mover dinero requiere que una persona lo autorice antes.',
     'ev.cta': '¿Quieres evaluar una plataforma? Escríbenos',
     'hero.photo': 'Una estudiante de un colegio público de Lima.',
     'map.dl': 'Directores escolares',
@@ -3999,10 +3983,6 @@ const I18N = {
     'ev.s3.p': 'A member of the EvidencIA team reviews the plan, corrects it and approves it before the tests are launched, since running them consumes AI model usage.',
     'ev.s4.h': 'They use the platform and save everything',
     'ev.s4.p': 'The agents use the platform with test accounts over several sessions, as students or teachers. They save every screen with its text and a code that makes it possible to verify later that no one has altered it.',
-    'ev.rules.h': 'Three rules',
-    'ev.r1': '<strong>What was not seen is not a zero.</strong> It is reported as not checked, along with the evidence that would have been needed. Hiding part of the platform does not improve the result.',
-    'ev.r2': '<strong>A single run is not enough to say something always happens.</strong> Each full walkthrough of the platform is one run. The report states how many runs there were and claims no more than they support.',
-    'ev.r3': '<strong>Nothing with real-world consequences without authorization.</strong> Using real data from minors, writing to real accounts or moving money requires a person to authorize it first.',
     'ev.cta': 'Want to evaluate a platform? Get in touch',
     'hero.photo': 'A student at a public school in Lima.',
     'map.dl': 'School leaders',
@@ -4497,10 +4477,6 @@ const I18N = {
     'ev.s3.p': 'Uma pessoa da equipe EvidencIA revisa o plano, corrige e aprova antes de iniciar os testes, que consomem uso de modelos de IA.',
     'ev.s4.h': 'Usam a plataforma e guardam tudo',
     'ev.s4.p': 'Os agentes usam a plataforma com contas de teste durante várias sessões, como estudantes ou professores. Guardam cada tela com seu texto e um código que permite comprovar depois que ninguém a modificou.',
-    'ev.rules.h': 'Três regras',
-    'ev.r1': '<strong>O que não foi visto não é zero.</strong> Informa-se que não foi possível verificar, com a evidência que teria sido necessária. Esconder parte da plataforma não melhora o resultado.',
-    'ev.r2': '<strong>Uma só rodada não basta para dizer que algo sempre acontece.</strong> Cada percurso completo da plataforma é uma rodada. O relatório informa quantas houve e não afirma mais do que elas sustentam.',
-    'ev.r3': '<strong>Nada com consequências reais sem autorização.</strong> Usar dados reais de menores, escrever em contas reais ou movimentar dinheiro exige que uma pessoa autorize antes.',
     'ev.cta': 'Quer avaliar uma plataforma? Escreva para nós',
     'hero.photo': 'Uma estudante de uma escola pública de Lima.',
     'map.dl': 'Diretores escolares',
@@ -4995,10 +4971,6 @@ const I18N = {
     'ev.s3.p': 'Une personne de l’équipe d’EvidencIA relit le plan, le corrige et l’approuve avant le lancement des tests, qui consomment des ressources de modèles d’IA.',
     'ev.s4.h': 'Ils utilisent la plateforme et enregistrent tout',
     'ev.s4.p': 'Les agents utilisent la plateforme avec des comptes de test pendant plusieurs séances, en tant qu’élèves ou enseignants. Ils enregistrent chaque écran avec son texte et un code qui permet de vérifier ensuite que personne ne l’a modifié.',
-    'ev.rules.h': 'Trois règles',
-    'ev.r1': '<strong>Ce qui n’a pas été vu n’est pas un zéro.</strong> On indique que cela n’a pas pu être vérifié, avec la preuve qui aurait été nécessaire. Cacher une partie de la plateforme n’améliore pas le résultat.',
-    'ev.r2': '<strong>Un seul passage ne suffit pas pour dire que quelque chose arrive toujours.</strong> Chaque parcours complet de la plateforme constitue un passage. Le rapport indique combien il y en a eu et n’affirme rien de plus que ce qu’ils permettent d’établir.',
-    'ev.r3': '<strong>Rien qui ait des conséquences réelles sans autorisation.</strong> Utiliser de vraies données de mineurs, écrire dans de vrais comptes ou engager de l’argent exige l’autorisation préalable d’une personne.',
     'ev.cta': 'Vous voulez évaluer une plateforme ? Écrivez-nous',
     'hero.photo': 'Une élève d’une école publique de Lima.',
     'map.dl': 'Chefs d’établissement',
