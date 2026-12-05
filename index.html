@@ -2253,10 +2253,12 @@
   .lg-eedi { height: 30px; } .lg-udocz { height: 34px; }
   /* Gráfico del inicio con los colores de los puntos de la revisión viva (30-nov) */
   #problema .row:has([data-i18n="know.r1"]) .bar i { background: #E4572E !important; }
-  #problema .row:has([data-i18n="know.r5"]) .bar i { background: #1D4ED8 !important; }
-  #problema .grp[data-i18n="know.g1"]::before, #problema .grp[data-i18n="know.g3"]::before, #problema .grp[data-i18n="know.g0"]::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 10px; vertical-align: 1px; }
+  #problema .row:has([data-i18n="know.r2"]) .bar i { background: #0E9F8E !important; }
+  #problema .row:has([data-i18n="know.r3"]) .bar i { background: #1D4ED8 !important; }
+  #problema .grp[data-i18n="know.g1"]::before, #problema .grp[data-i18n="know.g2"]::before, #problema .grp[data-i18n="know.g3"]::before, #problema .grp[data-i18n="know.g0"]::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 10px; vertical-align: 1px; }
   #problema .grp[data-i18n="know.g1"]::before { background: #E4572E; }
-  #problema .grp[data-i18n="know.g3"]::before { background: linear-gradient(90deg, #1D4ED8 50%, #0E9F8E 50%); }
+  #problema .grp[data-i18n="know.g2"]::before { background: #0E9F8E; }
+  #problema .grp[data-i18n="know.g3"]::before { background: #1D4ED8; }
   #problema .grp[data-i18n="know.g0"]::before { background: var(--ink); }
 
   .lg-unesco { height: 38px; } .lg-unicef { height: 38px; } .lg-codeai { height: 26px; } .lg-isil { height: 28px; }
@@ -2506,14 +2508,16 @@
         </div>
         <div class="chart" role="img" aria-label="Efecto promedio en el aprendizaje, según el diseño (DE)">
           <div class="chart-h" data-i18n="know.chart.h">Efecto promedio en el aprendizaje, según el diseño (DE)</div>
-          <div class="grp" data-i18n="know.g0">Promedio de todos los resultados</div>
-          <div class="row avg"><span class="lab" data-i18n="know.r0">38 resultados de 33 estudios</span><span class="bar"><i class="pos" style="--v:0.14"></i></span><span class="val" data-i18n="know.v0">+0,14</span></div>
+          <div class="grp" data-i18n="know.g0">IA generativa</div>
+          <div class="row avg"><span class="lab" data-i18n="know.r0">36 estudios</span><span class="bar"><i class="pos" style="--v:0.14"></i></span><span class="val" data-i18n="know.v0">+0,14</span></div>
           <p class="know-hide" data-i18n="know.hide">Ese promedio esconde dos historias: cuando la IA piensa por el estudiante, el aprendizaje no mejora; cuando lo guía, mejora.</p>
-          <div class="grp" data-i18n="know.g1">Uso libre de un chatbot general</div>
-          <div class="row"><span class="lab" data-i18n="know.r1">11 resultados</span><span class="bar"><i class="neg" style="--v:-0.04"></i></span><span class="val" data-i18n="know.v1">−0,04</span></div>
-          <div class="grp" data-i18n="know.g3">Estructura que enseña: un tutor de IA hecho para enseñar o un chatbot general con pautas de uso</div>
-          <div class="row"><span class="lab" data-i18n="know.r5">23 resultados de 20 estudios</span><span class="bar"><i class="pos" style="--v:0.23"></i></span><span class="val" data-i18n="know.v5">+0,23</span></div>
-          <p class="chart-note" data-i18n="know.chart.note">Los mismos resultados que la pestaña Revisión viva: ensayos de IA generativa con aprendizaje medido sin IA, promedio de efectos aleatorios; 4 de diciembre de 2026. El uso libre tiene pocos resultados y un rango amplio: un patrón, todavía por confirmar.</p>
+          <div class="grp" data-i18n="know.g1">Chatbot general de uso libre, sin guía</div>
+          <div class="row"><span class="lab" data-i18n="know.r1">11 estudios</span><span class="bar"><i class="neg" style="--v:-0.04"></i></span><span class="val" data-i18n="know.v1">−0,04</span></div>
+          <div class="grp" data-i18n="know.g2">Chatbot general con guía de uso</div>
+          <div class="row"><span class="lab" data-i18n="know.r2">8 estudios</span><span class="bar"><i class="pos" style="--v:0.15"></i></span><span class="val" data-i18n="know.v2">+0,15</span></div>
+          <div class="grp" data-i18n="know.g3">Tutor de IA diseñado para enseñar</div>
+          <div class="row"><span class="lab" data-i18n="know.r3">15 estudios</span><span class="bar"><i class="pos" style="--v:0.27"></i></span><span class="val" data-i18n="know.v3">+0,27</span></div>
+          <p class="chart-note" data-i18n="know.chart.note">Las mismas cifras que la vista Por grupos de la Revisión viva: ensayos de IA generativa con aprendizaje medido sin IA, promedio de efectos aleatorios; 4 de diciembre de 2026.</p>
         </div>
       </div>
     </div>
@@ -2534,7 +2538,7 @@
           <p data-i18n="next.evals.p">Una herramienta de IA que pone a prueba una plataforma antes de que llegue a cualquier estudiante, para ver si funciona y resolver sus problemas a tiempo.</p>
           <span class="next-cta" data-i18n="next.evals.cta">Cómo funciona</span>
         </a>
-        <a class="next-item" href="#conversaciones">
+        <a class="next-item" href="https://ifeconference.tec.mx/" target="_blank" rel="noopener">
           <div class="next-k" data-i18n="next.ife.k">28 de enero de 2027 · Lanzamiento</div>
           <h3 data-i18n="next.ife.t">Aprender de verdad. Qué IA sí, qué IA no.</h3>
           <p data-i18n="next.ife.p">Plenario en la Conferencia IFE del Tecnológico de Monterrey.</p>
@@ -3423,8 +3427,8 @@ const I18N = {
     'rp.open': 'Leer el paper',
     'part.g.intl': 'Organismos internacionales',
     'part.g.edtech': 'EdTech',
-    'know.g0': 'Promedio de todos los resultados',
-    'know.r0': '38 resultados de 33 estudios',
+    'know.g0': 'IA generativa',
+    'know.r0': '36 estudios',
     'know.v0': '+0,14',
     'know.hide': 'Ese promedio esconde dos historias: cuando la IA piensa por el estudiante, el aprendizaje no mejora; cuando lo guía, mejora.',
     'fx.k': 'Reportes destacados',
@@ -3540,22 +3544,16 @@ const I18N = {
     'know.p1': 'En Turquía, estudiantes de secundaria con acceso libre a GPT-4 sacaron 17 % menos en un examen hecho sin la herramienta; una versión con salvaguardas eliminó el daño, pero no produjo ganancias. Cuando la guía viene incorporada, los resultados se vuelven positivos: universitarios de Chile a quienes se les explicó cómo usar la IA como tutor ganaron 0,22 desviaciones estándar (DE) en el examen final, y estudiantes de secundaria baja en Sierra Leona ganaron 0,26 DE en matemática con lecciones en el modo guiado de Gemini.',
     'know.p2': 'En promedio, nuestro documento de referencia para el Informe sobre el Desarrollo Mundial 2026 encuentra que las herramientas adaptativas y con IA mejoran el aprendizaje en 0,125 DE en 14 ensayos aleatorios, y que, por ahora, los ensayos no muestran que la IA generativa supere al software adaptativo que vino antes.',
     'know.chart.h': 'Efecto promedio en el aprendizaje, según el diseño (DE)',
-    'know.g1': 'Uso libre de un chatbot general',
-    'know.g2': 'Un chatbot que solo se niega a dar la respuesta',
-    'know.g3': 'Estructura que enseña: un tutor de IA hecho para enseñar o un chatbot general con pautas de uso',
-    'know.r1': '11 resultados',
-    'know.r2': 'Universidades · 14 ensayos',
-    'know.r3': 'Escuelas · 1 ensayo',
-    'know.r4': 'Universidades · 1 ensayo',
-    'know.r5': '23 resultados de 20 estudios',
-    'know.r6': 'Universidades · 12 ensayos',
+    'know.g1': 'Chatbot general de uso libre, sin guía',
+    'know.g2': 'Chatbot general con guía de uso',
+    'know.g3': 'Tutor de IA diseñado para enseñar',
+    'know.r1': '11 estudios',
+    'know.r2': '8 estudios',
+    'know.r3': '15 estudios',
     'know.v1': '−0,04',
-    'know.v2': '+0,16',
-    'know.v3': '−0,01',
-    'know.v4': '−0,07',
-    'know.v5': '+0,23',
-    'know.v6': '+0,37',
-    'know.chart.note': 'Los mismos resultados que la pestaña Revisión viva: ensayos de IA generativa con aprendizaje medido sin IA, promedio de efectos aleatorios; 4 de diciembre de 2026. El uso libre tiene pocos resultados y un rango amplio: un patrón, todavía por confirmar.',
+    'know.v2': '+0,15',
+    'know.v3': '+0,27',
+    'know.chart.note': 'Las mismas cifras que la vista Por grupos de la Revisión viva: ensayos de IA generativa con aprendizaje medido sin IA, promedio de efectos aleatorios; 4 de diciembre de 2026.',
     'know.bad': 'Librada a sí misma',
     'know.good': 'Con la guía incorporada',
     'know.c1.b': '−17%',
@@ -3928,8 +3926,8 @@ const I18N = {
     'rp.open': 'Read the paper',
     'part.g.intl': 'International organizations',
     'part.g.edtech': 'EdTech',
-    'know.g0': 'Average across all results',
-    'know.r0': '38 results from 33 studies',
+    'know.g0': 'Generative AI',
+    'know.r0': '36 studies',
     'know.v0': '+0.14',
     'know.hide': 'That average hides two stories: when AI does the thinking for the student, learning does not improve; when it guides them, it does.',
     'fx.k': 'Featured reports',
@@ -4045,22 +4043,16 @@ const I18N = {
     'know.p1': 'In Turkey, high school students given unrestricted access to GPT-4 scored 17 percent lower on an exam taken without it; a version with guardrails removed the harm but produced no gain. When guidance is built in, results turn positive: university students in Chile told how to use AI as a tutor gained 0.22 standard deviations (SD) on the final exam, and lower secondary students in Sierra Leone gained 0.26 SD in math with lessons in Gemini’s guided mode.',
     'know.p2': 'On average, our background paper for the World Development Report 2026 finds that adaptive and AI-enabled tools raise learning by 0.125 SD across 14 randomized trials, and that, so far, the trials do not show generative AI doing better than the adaptive software that came before it.',
     'know.chart.h': 'Average effect on learning, by design (SD)',
-    'know.g1': 'Unrestricted use of a general chatbot',
-    'know.g2': 'A chatbot that only withholds the answer',
-    'know.g3': 'Structure that teaches: an AI tutor built to teach, or a general chatbot with guidance',
-    'know.r1': '11 results',
-    'know.r2': 'Universities · 14 trials',
-    'know.r3': 'Schools · 1 trial',
-    'know.r4': 'Universities · 1 trial',
-    'know.r5': '23 results from 20 studies',
-    'know.r6': 'Universities · 12 trials',
+    'know.g1': 'General chatbot, free use, no guidance',
+    'know.g2': 'General chatbot with guidance on how to use it',
+    'know.g3': 'AI tutor designed to teach',
+    'know.r1': '11 studies',
+    'know.r2': '8 studies',
+    'know.r3': '15 studies',
     'know.v1': '−0.04',
-    'know.v2': '+0.16',
-    'know.v3': '−0.01',
-    'know.v4': '−0.07',
-    'know.v5': '+0.23',
-    'know.v6': '+0.37',
-    'know.chart.note': 'The same results as the Living review tab: generative AI trials with learning tested without AI, random-effects average; 4 December 2026. Unrestricted use has few results and a wide range: a pattern, still to be confirmed.',
+    'know.v2': '+0.15',
+    'know.v3': '+0.27',
+    'know.chart.note': 'The same figures as the By group view of the Living review: generative AI trials with learning tested without AI, random-effects average; 4 December 2026.',
     'know.bad': 'Left to itself',
     'know.good': 'Guidance designed in',
     'know.c1.b': '−17%',
@@ -4433,8 +4425,8 @@ const I18N = {
     'rp.open': 'Ler o artigo',
     'part.g.intl': 'Organismos internacionais',
     'part.g.edtech': 'EdTech',
-    'know.g0': 'Média de todos os resultados',
-    'know.r0': '38 resultados de 33 estudos',
+    'know.g0': 'IA generativa',
+    'know.r0': '36 estudos',
     'know.v0': '+0,14',
     'know.hide': 'Essa média esconde duas histórias: quando a IA pensa pelo estudante, a aprendizagem não melhora; quando o orienta, melhora.',
     'fx.k': 'Relatórios em destaque',
@@ -4550,22 +4542,16 @@ const I18N = {
     'know.p1': 'Na Turquia, estudantes do ensino médio com acesso livre ao GPT-4 tiraram notas 17 % menores em uma prova feita sem a ferramenta; uma versão com salvaguardas eliminou o dano, mas não trouxe ganhos. Quando a orientação vem incorporada, os resultados ficam positivos: universitários no Chile orientados a usar a IA como tutor ganharam 0,22 desvio padrão (DP) na prova final, e estudantes dos anos finais do fundamental em Serra Leoa ganharam 0,26 DP em matemática com aulas no modo guiado do Gemini.',
     'know.p2': 'Em média, nosso documento de referência para o Relatório sobre o Desenvolvimento Mundial 2026 conclui que as ferramentas adaptativas e com IA melhoram a aprendizagem em 0,125 DP em 14 ensaios randomizados e que, até agora, os ensaios não mostram a IA generativa superando o software adaptativo que veio antes.',
     'know.chart.h': 'Efeito médio na aprendizagem, segundo o desenho (DP)',
-    'know.g1': 'Uso livre de um chatbot geral',
-    'know.g2': 'Um chatbot que apenas se recusa a dar a resposta',
-    'know.g3': 'Estrutura que ensina: um tutor de IA feito para ensinar ou um chatbot geral com orientações de uso',
-    'know.r1': '11 resultados',
-    'know.r2': 'Universidades · 14 ensaios',
-    'know.r3': 'Escolas · 1 ensaio',
-    'know.r4': 'Universidades · 1 ensaio',
-    'know.r5': '23 resultados de 20 estudos',
-    'know.r6': 'Universidades · 12 ensaios',
+    'know.g1': 'Chatbot geral de uso livre, sem orientação',
+    'know.g2': 'Chatbot geral com guia de uso',
+    'know.g3': 'Tutor de IA projetado para ensinar',
+    'know.r1': '11 estudos',
+    'know.r2': '8 estudos',
+    'know.r3': '15 estudos',
     'know.v1': '−0,04',
-    'know.v2': '+0,16',
-    'know.v3': '−0,01',
-    'know.v4': '−0,07',
-    'know.v5': '+0,23',
-    'know.v6': '+0,37',
-    'know.chart.note': 'Os mesmos resultados da aba Revisão viva: ensaios de IA generativa com aprendizagem medida sem IA, média de efeitos aleatórios; 4 de dezembro de 2026. O uso livre tem poucos resultados e uma faixa ampla: um padrão, ainda a confirmar.',
+    'know.v2': '+0,15',
+    'know.v3': '+0,27',
+    'know.chart.note': 'Os mesmos números da visão Por grupos da Revisão viva: ensaios de IA generativa com aprendizagem medida sem IA, média de efeitos aleatórios; 4 de dezembro de 2026.',
     'know.bad': 'Sem orientação',
     'know.good': 'Com orientação incorporada',
     'know.c1.b': '−17%',
@@ -4938,8 +4924,8 @@ const I18N = {
     'rp.open': 'Lire l’article',
     'part.g.intl': 'Organisations internationales',
     'part.g.edtech': 'EdTech',
-    'know.g0': 'Moyenne de tous les résultats',
-    'know.r0': '38 résultats de 33 études',
+    'know.g0': 'IA générative',
+    'know.r0': '36 études',
     'know.v0': '+0,14',
     'know.hide': 'Cette moyenne cache deux histoires : quand l’IA pense à la place de l’élève, l’apprentissage ne progresse pas ; quand elle le guide, il progresse.',
     'fx.k': 'Rapports à la une',
@@ -5055,22 +5041,16 @@ const I18N = {
     'know.p1': 'En Turquie, des lycéens ayant un accès libre à GPT-4 ont obtenu 17 % de moins à un examen passé sans l’outil ; une version avec garde-fous a supprimé le préjudice, sans produire de gain. Quand l’accompagnement est intégré, les résultats deviennent positifs : des étudiants au Chili à qui l’on a expliqué comment utiliser l’IA comme tuteur ont gagné 0,22 écart type (ET) à l’examen final, et des collégiens en Sierra Leone ont gagné 0,26 ET en mathématiques avec des leçons en mode guidé de Gemini.',
     'know.p2': 'En moyenne, notre document de référence pour le Rapport sur le développement dans le monde 2026 constate que les outils adaptatifs et dotés d’IA améliorent l’apprentissage de 0,125 ET sur 14 essais randomisés et que, pour l’instant, les essais ne montrent pas que l’IA générative fasse mieux que les logiciels adaptatifs qui l’ont précédée.',
     'know.chart.h': 'Effet moyen sur l’apprentissage, selon la conception (ET)',
-    'know.g1': 'Usage libre d’un chatbot généraliste',
-    'know.g2': 'Un chatbot qui se contente de refuser la réponse',
-    'know.g3': 'Une structure qui enseigne : un tuteur IA conçu pour enseigner ou un chatbot généraliste avec consignes d’usage',
-    'know.r1': '11 résultats',
-    'know.r2': 'Universités · 14 essais',
-    'know.r3': 'Écoles · 1 essai',
-    'know.r4': 'Universités · 1 essai',
-    'know.r5': '23 résultats de 20 études',
-    'know.r6': 'Universités · 12 essais',
+    'know.g1': 'Chatbot généraliste en usage libre, sans guide',
+    'know.g2': 'Chatbot généraliste avec guide d’utilisation',
+    'know.g3': 'Tuteur IA conçu pour enseigner',
+    'know.r1': '11 études',
+    'know.r2': '8 études',
+    'know.r3': '15 études',
     'know.v1': '−0,04',
-    'know.v2': '+0,16',
-    'know.v3': '−0,01',
-    'know.v4': '−0,07',
-    'know.v5': '+0,23',
-    'know.v6': '+0,37',
-    'know.chart.note': 'Les mêmes résultats que l’onglet Revue vivante : essais d’IA générative avec apprentissage mesuré sans IA, moyenne à effets aléatoires ; 4 décembre 2026. L’usage libre compte peu de résultats et une large fourchette : une tendance, encore à confirmer.',
+    'know.v2': '+0,15',
+    'know.v3': '+0,27',
+    'know.chart.note': 'Les mêmes chiffres que la vue Par groupes de la Revue vivante : essais d’IA générative avec apprentissage mesuré sans IA, moyenne à effets aléatoires ; 4 décembre 2026.',
     'know.bad': 'Livrée à elle-même',
     'know.good': 'Avec un accompagnement intégré',
     'know.c1.b': '−17%',
