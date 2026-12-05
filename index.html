@@ -1186,9 +1186,9 @@
   .wbg-en { display: none !important; }
   html[lang="en"] .wbg-es, html[lang="fr"] .wbg-es { display: none !important; }
   html[lang="en"] .wbg-en, html[lang="fr"] .wbg-en { display: block !important; }
-  .lg-an { height: 17px; }
-  .lg-go { height: 24px; }
-  .lg-ms { height: 30px; }
+  .lg-an { height: 19px; }
+  .lg-go { height: 18px; }
+  .lg-ms { height: 36px; }
   .lg-iae { height: 44px; }
   .lg-tec { height: 36px; }
   .lg-upc { height: 40px; }
@@ -1666,7 +1666,7 @@
     .pub-cta { text-align: center; justify-content: center; }
   }
   /* Comentarios 18-nov-2026: red, evento sin imagen, niveles, Evals */
-  .lg-udesa { height: 34px; }
+  .lg-udesa { height: 44px; }
   .essay-net { margin-top: 40px; font-size: 18px; color: var(--ink-soft); }
   .essay-net p { line-height: 1.7; margin: 0; }
   .essay-net h3 { font-size: 18px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
@@ -2209,15 +2209,23 @@
   @media (max-width: 700px) { .tabmap.duo, .tabmap.trio { grid-template-columns: 1fr !important; } }
   [data-i18n="know.p2"] a, [data-i18n="know.p3"] a { color: inherit; text-decoration: underline; text-decoration-color: var(--acento, #1D4ED8); text-underline-offset: 3px; }
   /* La red, con los logos de los socios (5-dic) */
-  .hero-after .map .pic.pic-socios { background: #fff !important; border: 1px solid var(--rule, #e5e0d5); display: flex !important; flex-wrap: wrap; align-items: center; justify-content: center; align-content: center; gap: clamp(14px, 2.2vw, 30px) clamp(20px, 3.4vw, 52px); padding: 5% 6%; }
-  .pic-socios img { height: clamp(16px, 2.1vw, 30px); width: auto; max-width: 40%; object-fit: contain; flex: none; }
-  .pic-socios .lg-an, .pic-socios .lg-go { height: clamp(11px, 1.4vw, 20px); }
-  .pic-socios .lg-upc, .pic-socios .lg-ulima, .pic-socios .lg-iae { height: clamp(20px, 2.6vw, 38px); }
-  .pic-socios .lg-eedi, .pic-socios .lg-codeai { height: clamp(10px, 1.15vw, 16px); }
-  /* El Banco Mundial convoca la red: va primero, solo en su fila y más grande (Ezequiel, 5-dic) */
-  .pic-socios .lg-wbg { height: clamp(30px, 3.8vw, 54px); flex-basis: 100%; max-width: 100%; object-fit: contain; margin-bottom: clamp(4px, 0.8vw, 10px); }
-  .tabmap.duo.solo .pic.pic-socios { aspect-ratio: auto !important; padding: clamp(26px, 4vw, 56px) clamp(20px, 12vw, 200px); }
-  @media (max-width: 700px) { .tabmap.duo.solo .pic.pic-socios { padding: 26px 20px; } }
+  .hero-after .map .pic.pic-socios { --u: clamp(15px, 1.9vw, 27px); background: #fff !important; border: 1px solid var(--rule, #e5e0d5); display: flex !important; flex-direction: column; justify-content: center; gap: calc(var(--u) * 0.95); aspect-ratio: auto !important; padding: clamp(26px, 4vw, 56px) clamp(18px, 6vw, 120px) !important; }
+  .pic-socios .fila { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: calc(var(--u) * 0.8) calc(var(--u) * 1.6); }
+  .pic-socios img { width: auto; max-width: 100%; flex: none; }
+  .pic-socios .lg-unesco, .pic-socios .lg-unicef { height: calc(var(--u) * 1.25); }
+  /* Anthropic, Google y Microsoft: alturas elegidas para que los tres midan lo mismo de ancho */
+  .pic-socios .lg-an { height: calc(var(--u) * 0.62); } .pic-socios .lg-go { height: calc(var(--u) * 0.63); } .pic-socios .lg-ms { height: calc(var(--u) * 1.17); }
+  .pic-socios .lg-eedi { height: calc(var(--u) * 0.6); } .pic-socios .lg-codeai { height: calc(var(--u) * 0.55); } .pic-socios .lg-udocz { height: calc(var(--u) * 0.95); }
+  .pic-socios .lg-iae { height: calc(var(--u) * 1.3); } .pic-socios .lg-tec { height: calc(var(--u) * 1.15); } .pic-socios .lg-upc { height: calc(var(--u) * 1.2); }
+  .pic-socios .lg-ulima { height: calc(var(--u) * 1.35); } .pic-socios .lg-udesa { height: calc(var(--u) * 1.35); } .pic-socios .lg-isil { height: calc(var(--u) * 0.72); } .pic-socios .lg-mr { height: calc(var(--u) * 1.0); }
+  /* El Banco Mundial convoca la red: abajo, con su leyenda, un poco más grande (Ezequiel, 5-dic) */
+  .pic-socios .fila.conv { gap: calc(var(--u) * 0.6); margin-top: calc(var(--u) * 0.5); padding-top: calc(var(--u) * 1.1); border-top: 1px solid var(--rule, #e5e0d5); }
+  .pic-socios .fila.conv span { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-mute); }
+  .pic-socios .lg-wbg { height: calc(var(--u) * 1.9); }
+  /* Tarjetas del inicio: el título arriba de la imagen (5-dic) */
+  .hero-after .map .txt { order: -1; padding: 0 0 14px !important; }
+  .hero-after .map a .pic { margin-top: auto; }
+  @media (max-width: 700px) { .hero-after .map .pic.pic-socios { --u: 16.5px; padding: 24px 12px !important; } .pic-socios .fila { column-gap: calc(var(--u) * 0.85); } }
   /* Tarjetas del inicio en el orden de las pestañas: la red, revisión viva, conector, Evals, iniciativas (5-dic) */
   .tabmap.duo.solo { margin-bottom: clamp(40px, 4vw, 64px) !important; }
   .tabmap.duo.mas { margin-top: clamp(40px, 4vw, 64px) !important; }
@@ -2277,7 +2285,7 @@
   #problema .grp[data-i18n="know.g3"]::before { background: #1D4ED8; }
   #problema .grp[data-i18n="know.g0"]::before { background: var(--ink); }
 
-  .lg-unesco { height: 38px; } .lg-unicef { height: 38px; } .lg-codeai { height: 20px; } .lg-isil { height: 28px; }
+  .lg-unesco { height: 38px; } .lg-unicef { height: 38px; } .lg-codeai { height: 20px; } .lg-isil { height: 20px; }
 
   /* Teléfono (30-nov): idiomas visibles arriba a la derecha, pestañas con borde que avisa que se deslizan,
      tarjetas apiladas, sin alturas fijas, títulos visibles en las cajas oscuras, toques de al menos 40 px. */
@@ -2453,7 +2461,7 @@
     <div class="container">
       <p class="tm-lead" data-i18n="tm.lead">Qué hacemos: reunimos la evidencia sobre IA y aprendizaje, la ponemos al alcance de quienes deciden, probamos plataformas antes de que lleguen a los estudiantes y aprendemos de los programas que ya están en las aulas.</p>
       <nav class="map tabmap duo solo" aria-label="La red">
-        <a href="#red"><div class="pic pic-socios" role="img" aria-label="Socios de EvidencIA"><img src="img/partners/grupo-banco-mundial-es.png" alt="Grupo Banco Mundial" class="lg-wbg wbg-es" width="832" height="140"><img src="img/partners/world-bank-group-en.png" alt="World Bank Group" class="lg-wbg wbg-en" width="713" height="140"><img src="img/partners/unesco.png" alt="UNESCO" class="lg-unesco" width="752" height="160"><img src="img/partners/unicef.png" alt="UNICEF" class="lg-unicef" width="752" height="188"><img src="img/partners/anthropic.svg" alt="Anthropic" class="lg-an" width="1024" height="115"><img src="img/partners/google-for-education.png" alt="Google for Education" class="lg-go" width="720" height="76"><img src="img/partners/microsoft.svg" alt="Microsoft" class="lg-ms" width="338" height="72"><img src="img/partners/eedi.png" alt="Eedi" class="lg-eedi"><img src="img/partners/udocz.png" alt="uDocz" class="lg-udocz"><img src="img/partners/codeai.svg" alt="CodeAI" class="lg-codeai" width="591" height="100"><img src="img/partners/ia-edu-brasil.svg" alt="IA.Edu Brasil" class="lg-iae" width="544" height="278"><img src="img/partners/tec-de-monterrey.png" alt="Tecnológico de Monterrey" class="lg-tec" width="472" height="126"><img src="img/partners/upc.png" alt="Universidad Peruana de Ciencias Aplicadas (UPC)" class="lg-upc" width="136" height="140"><img src="img/partners/universidad-de-lima.png" alt="Universidad de Lima" class="lg-ulima" width="146" height="140"><img src="img/partners/universidad-de-san-andres.svg" alt="Universidad de San Andrés" class="lg-udesa" width="265" height="60"><img src="img/partners/isil.png" alt="ISIL, Instituto San Ignacio de Loyola" class="lg-isil" width="428" height="160"><img src="img/partners/metared-tic.png" alt="MetaRed TIC" class="lg-mr" width="543" height="117"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
+        <a href="#red"><div class="pic pic-socios" role="img" aria-label="Socios de EvidencIA"><div class="fila"><img src="img/partners/unesco.png" alt="UNESCO" class="lg-unesco" width="752" height="160"><img src="img/partners/unicef.png" alt="UNICEF" class="lg-unicef" width="752" height="188"></div><div class="fila"><img src="img/partners/anthropic.svg" alt="Anthropic" class="lg-an" width="1024" height="115"><img src="img/partners/google-for-education.png" alt="Google for Education" class="lg-go" width="720" height="76"><img src="img/partners/microsoft.svg" alt="Microsoft" class="lg-ms" width="338" height="72"></div><div class="fila"><img src="img/partners/eedi.png" alt="Eedi" class="lg-eedi"><img src="img/partners/udocz.png" alt="uDocz" class="lg-udocz"><img src="img/partners/codeai.svg" alt="CodeAI" class="lg-codeai" width="591" height="100"></div><div class="fila"><img src="img/partners/ia-edu-brasil.svg" alt="IA.Edu Brasil" class="lg-iae" width="544" height="278"><img src="img/partners/tec-de-monterrey.png" alt="Tecnológico de Monterrey" class="lg-tec" width="472" height="126"><img src="img/partners/upc.png" alt="Universidad Peruana de Ciencias Aplicadas (UPC)" class="lg-upc" width="136" height="140"><img src="img/partners/universidad-de-lima.png" alt="Universidad de Lima" class="lg-ulima" width="146" height="140"><img src="img/partners/universidad-de-san-andres.svg" alt="Universidad de San Andrés" class="lg-udesa" width="265" height="60"><img src="img/partners/isil.png" alt="ISIL, Instituto San Ignacio de Loyola" class="lg-isil" width="428" height="160"><img src="img/partners/metared-tic.png" alt="MetaRed TIC" class="lg-mr" width="543" height="117"></div><div class="fila conv"><span data-i18n="soc.conv">Convocada por</span><img src="img/partners/grupo-banco-mundial-es.png" alt="Grupo Banco Mundial" class="lg-wbg wbg-es" width="832" height="140"><img src="img/partners/world-bank-group-en.png" alt="World Bank Group" class="lg-wbg wbg-en" width="713" height="140"></div></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
       </nav>
       <nav class="map tabmap duo" aria-label="La evidencia">
         <a href="#evidencia"><div class="pic" style="background-image:url(img/fotos/papers-neutro.jpg);background-position:center top"></div><div class="txt"><div class="who" data-i18n="nav.research">Revisión viva</div><div class="name" data-i18n="evh.h">Qué encontraron los ensayos sobre IA y aprendizaje.</div></div></a>
@@ -3485,6 +3493,7 @@ const I18N = {
     'evh.axis': 'Efecto en el aprendizaje (DE del grupo de control)',
     'evh.link': 'Abrir la revisión sistemática viva',
     'tc.red.t': 'Quiénes somos y cómo trabajamos',
+    'soc.conv': 'Convocada por',
     'tc.ev.t': 'Más de 1.900 documentos, cada uno con su nivel',
     'tc.evals.t': 'Probar plataformas antes de que lleguen al aula',
     'cta.red.h': '¿Quieres saber más de la red?',
@@ -3985,6 +3994,7 @@ const I18N = {
     'evh.axis': 'Effect on learning (SD of the control group)',
     'evh.link': 'Open the living systematic review',
     'tc.red.t': 'Who we are and how we work',
+    'soc.conv': 'Convened by',
     'tc.ev.t': 'More than 1,900 documents, each with its level',
     'tc.evals.t': 'Testing platforms before they reach the classroom',
     'cta.red.h': 'Want to know more about the network?',
@@ -4485,6 +4495,7 @@ const I18N = {
     'evh.axis': 'Efeito na aprendizagem (DP do grupo de controle)',
     'evh.link': 'Abrir a revisão sistemática viva',
     'tc.red.t': 'Quem somos e como trabalhamos',
+    'soc.conv': 'Convocada por',
     'tc.ev.t': 'Mais de 1.900 documentos, cada um com seu nível',
     'tc.evals.t': 'Testar plataformas antes que cheguem à sala de aula',
     'cta.red.h': 'Quer saber mais sobre a rede?',
@@ -4985,6 +4996,7 @@ const I18N = {
     'evh.axis': 'Effet sur l’apprentissage (ET du groupe témoin)',
     'evh.link': 'Ouvrir la revue systématique vivante',
     'tc.red.t': 'Qui nous sommes et comment nous travaillons',
+    'soc.conv': 'Convoqué par',
     'tc.ev.t': 'Plus de 1 900 documents, chacun avec son niveau',
     'tc.evals.t': 'Tester les plateformes avant qu’elles n’arrivent en classe',
     'cta.red.h': 'Vous voulez en savoir plus sur le réseau ?',
