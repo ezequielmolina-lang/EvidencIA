@@ -5395,13 +5395,16 @@ function pintarRecientes(lang) {
   const ini = (sem * n) % RP.pool.length;
   const lista = Array.from({length: n}, (_, i) => RP.pool[(ini + i) % RP.pool.length]);
   const num = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2).replace('.', l === 'en' ? '.' : ',');
-  const pais = e => e.pais.map(p => (l === 'en' || l === 'fr') ? (RP.dic[p] || p) : p).filter(p => !/^(no|not) /i.test(p)).join(', ');
+  const pais = e => e.pais.map(p => l === 'en' ? (RP.dic[p] || p) : l === 'es' ? p : ((RP.dicx[l] || {})[p] || (RP.D[l] || {})[p] || p)).filter(p => !/^(no|not|não|non|pas) /i.test(p)).join(', ');
+  // Título y cita en el idioma de la página: la revisión viva trae titulo_pt y titulo_fr desde el 4-dic-2026.
+  const tit = e => l === 'en' ? e.titulo : (e['titulo_' + l] || e.titulo);
+  const cita = e => l === 'es' ? e.cita : e.cita.replace(/ y /g, {en: ' and ', pt: ' e ', fr: ' et '}[l]);
   const esc = x => String(x || '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   g.innerHTML = lista.map(e => '<a class="rp-card" href="' + esc(e.url) + '" target="_blank" rel="noopener">'
     + '<div class="rp-pic">' + (RP_IMG.has(e.id) ? '<img src="img/papers/' + e.id + '.jpg" alt="" loading="lazy">' : '<div class="rp-page">' + esc(e.titulo) + '</div>') + '</div>'
     + '<div class="rp-k">' + t(e.clase_diseno === 'lab' ? 'rp.lab' : 'rp.campo') + (pais(e) ? ' · ' + esc(pais(e)) : '') + '</div>'
-    + '<h4 class="rp-t">' + esc(l === 'es' && e.titulo_es ? e.titulo_es : e.titulo) + '</h4>'
-    + '<div class="rp-c">' + esc(e.cita) + '</div>'
+    + '<h4 class="rp-t">' + esc(tit(e)) + '</h4>'
+    + '<div class="rp-c">' + esc(cita(e)) + '</div>'
     + '<div class="rp-ef"><b class="' + (e.g < 0 ? 'neg' : '') + '">' + num(e.g) + '</b>' + t('rp.ef') + '</div>'
     + '<span class="rp-open">' + t('rp.open') + ' ↗</span></a>').join('');
   box.hidden = false;
@@ -5410,7 +5413,8 @@ fetch('estudios/').then(r => r.ok ? r.text() : Promise.reject()).then(html => {
   const a = html.indexOf('<script id="datos"'); if (a < 0) return;
   const ini = html.indexOf('>', a) + 1, fin = html.indexOf('<\/script>', ini);
   const D = JSON.parse(html.slice(ini, fin));
-  let dic = {}; const m = html.match(/pais:\s*(\{[^}]*\})/); if (m) { try { dic = JSON.parse(m[1]); } catch (_) {} }
+  let dic = {}, dicx = {}; const m = html.match(/pais:\s*(\{[^}]*\})/); if (m) { try { dic = JSON.parse(m[1]); } catch (_) {} }
+  const mx = html.match(/const DICX = (\{.*?\}), FALX = /); if (mx) { try { const x = JSON.parse(mx[1]); dicx = {pt: x.pt.pais, fr: x.fr.pais}; } catch (_) {} }
   const ppal = {};
   D.filas.forEach(f => { if (f.principal && !f.con_ia && !(f.estudio in ppal)) ppal[f.estudio] = f.g; });
   const ok = D.estudios.filter(e => e.nivel1 && e.generativa && !e.fuera_del_promedio && e.url && (e.id in ppal));
@@ -5418,7 +5422,7 @@ fetch('estudios/').then(r => r.ok ? r.text() : Promise.reject()).then(html => {
   const pool = ok.filter(e => e.anio >= tope).map(e => Object.assign({}, e, {g: ppal[e.id]}))
     .sort((x, y) => x.id.localeCompare(y.id));
   if (!pool.length) return;
-  RP = {pool, dic}; pintarRecientes(document.documentElement.lang || 'es');
+  RP = {pool, dic, dicx, D: {pt: D.pt || {}, fr: D.fr || {}}}; pintarRecientes(document.documentElement.lang || 'es');
 }).catch(() => {});
 
 const PAPERS = [
@@ -6077,6 +6081,7 @@ function applyLang(lang) {
   if (typeof resumenEnIdioma === 'function') resumenEnIdioma(lang);
   if (typeof pintarRecientes === 'function') pintarRecientes(lang);
   if (typeof renderForest === 'function') renderForest(lang);
+  try { const rv = document.getElementById('rv-frame'); if (rv && rv.contentWindow && rv.contentWindow.idiomaRV) rv.contentWindow.idiomaRV(lang); } catch (_) {}
   document.querySelectorAll('video[data-src-es]').forEach(v => { const l = (lang === 'en' || lang === 'fr') ? 'en' : 'es'; if (!v.src.endsWith(v.dataset['src' + l[0].toUpperCase() + l.slice(1)])) { v.pause(); v.src = v.dataset['src' + l[0].toUpperCase() + l.slice(1)]; v.poster = v.dataset['poster' + l[0].toUpperCase() + l.slice(1)]; } });
   try { localStorage.setItem('evidencia-lang', lang); } catch (_) {}
 }
