@@ -70,8 +70,12 @@
     details.c summary { grid-template-columns: 1fr; gap: 4px; }
     .cid { order: -1; }
     .nav-right { gap: 10px; }
-    .back-link span { display: none; }
+    .back-link { display: none; }
   }
+  .volver { padding-top: 22px; font-size: 14.5px; font-weight: 500; }
+  .volver a { color: var(--ink-soft); text-decoration: none; }
+  .volver a:hover { color: var(--ink); }
+  .nav-right .back-link { display: none; }
 </style>
 <link rel="stylesheet" href="../css/sistema.css">
 </head>
@@ -90,6 +94,7 @@
     </div>
   </div>
 </header>
+<nav class="container volver"><a href="../#evals">← <span data-ui="back">EvidencIA Evals</span></a></nav>
 <main class="container" id="contenido"></main>
 <footer class="site">
   <div class="container foot">
