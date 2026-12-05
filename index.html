@@ -2098,8 +2098,9 @@
   .forest figcaption { margin-top: 16px; font-size: 14px; color: var(--ink-mute); }
   @media (prefers-reduced-motion: reduce) { .forest-roll { animation: none; } .forest-win { overflow-y: auto; } }
   .essay-grid { display: block; }
-  .conn-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(28px, 4vw, 56px); align-items: start; margin-top: 8px; }
+  .conn-grid { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(28px, 4vw, 56px); align-items: start; margin-top: 8px; }
   .conn-grid .red-video { position: sticky; top: 100px; }
+  .conn-grid > .connector-card { margin-top: 0 !important; }
   .conn-grid:has(> figure[hidden]) { grid-template-columns: minmax(0, 1fr); max-width: 860px; }
   @media (max-width: 900px) {
     .ev-live-grid, .conn-grid { grid-template-columns: 1fr; }
@@ -2837,6 +2838,12 @@
     <div class="container">
       <div class="section-eyebrow cx-name" data-i18n="cx.name">Conector de EvidencIA</div>
       <div class="conn-grid">
+      <figure class="red-video">
+        <video controls playsinline preload="none" poster="img/video/evidencia-es.jpg" src="img/video/evidencia-es.mp4"
+          data-src-es="img/video/evidencia-es.mp4" data-src-en="img/video/evidencia-en.mp4"
+          data-poster-es="img/video/evidencia-es.jpg" data-poster-en="img/video/evidencia-en.jpg"></video>
+        <figcaption data-i18n="red.video.cap">El Conector de EvidencIA, en un minuto.</figcaption>
+      </figure>
       <article class="publication-card connector-card" id="conector">
         <div class="pub-kicker" data-i18n="res.mcp.kicker">Nuevo · Conector para asistentes de IA</div>
         <h3 class="pub-title" data-i18n="res.mcp.title">Pregúntale a la evidencia desde Claude, ChatGPT o Gemini.</h3>
@@ -2855,12 +2862,6 @@
 
         <p class="pub-fineprint" data-i18n="res.mcp.fine">Funciona en Claude, ChatGPT, Gemini y editores como VS Code o Cursor. Si tu institución no permite conectores, hay un paquete descargable con la misma evidencia.</p>
       </article>
-      <figure class="red-video">
-        <video controls playsinline preload="none" poster="img/video/evidencia-es.jpg" src="img/video/evidencia-es.mp4"
-          data-src-es="img/video/evidencia-es.mp4" data-src-en="img/video/evidencia-en.mp4"
-          data-poster-es="img/video/evidencia-es.jpg" data-poster-en="img/video/evidencia-en.jpg"></video>
-        <figcaption data-i18n="red.video.cap">El Conector de EvidencIA, en un minuto.</figcaption>
-      </figure>
       </div>
       <a class="bridge" href="#evidencia" data-i18n="br.cx">¿Quieres el panorama de lo que encontraron los ensayos? Mira la revisión sistemática viva</a>
     </div>
