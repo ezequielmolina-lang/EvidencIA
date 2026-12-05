@@ -1672,6 +1672,7 @@
   .essay-net h3 { font-size: 18px; font-weight: 600; color: var(--ink); margin: 32px 0 12px; }
   .essay-net ul { list-style: none; padding: 0; margin: 0; }
   .essay-net li { padding: 14px 0; border-top: 1px solid var(--line, #e5e0d5); line-height: 1.7; }
+  .essay-net li a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--acento, #1D4ED8); text-underline-offset: 3px; }
   .essay-net li:last-child { border-bottom: 1px solid var(--line, #e5e0d5); }
   .conv-event.no-media { grid-template-columns: 1fr; }
   .conv-past-h { margin: 56px 0 0; font-size: 1.1rem; font-weight: 600; }
@@ -2487,7 +2488,7 @@
           <li data-i18n="essay.net.1"><strong>Curamos la evidencia.</strong> Más de 1.900 documentos, clasificados según cuánto pueden sostener: ensayos rigurosos, estudios descriptivos y documentos de política.</li>
           <li data-i18n="essay.net.2"><strong>Generamos evidencia juntos.</strong> Los socios hacen ensayos con escuelas y ministerios. En Lima, Eligiendo Mi Camino llega a más de 100 escuelas públicas y 6.000 estudiantes; unos 4.700 tienen un tutor de matemática con IA, evaluado con un ensayo aleatorio.</li>
           <li data-i18n="essay.net.3"><strong>Llevamos la evidencia a quienes deciden</strong>, con un newsletter, seminarios abiertos y conversaciones públicas.</li>
-          <li data-i18n="essay.net.4"><strong>Construimos bienes públicos:</strong> el Conector de EvidencIA, que lleva toda la base de evidencia a Claude, ChatGPT o Gemini, y EvidencIA Evals, que revisa plataformas educativas con evidencia que cualquiera puede verificar.</li>
+          <li data-i18n="essay.net.4"><strong>Construimos bienes públicos:</strong> el <a href="#conector">Conector de EvidencIA</a>, que lleva toda la base de evidencia a Claude, ChatGPT o Gemini, y <a href="#evals">EvidencIA Evals</a>, que revisa plataformas educativas con evidencia que cualquiera puede verificar.</li>
         </ul>
         <h3 data-i18n="essay.how.h">Cómo funciona</h3>
         <p data-i18n="essay.how.p">Sumarse es gratis y abierto, sin convenios que firmar. Los socios cuentan lo que están haciendo y participan en las conversaciones que les importan. Las colaboraciones más valiosas nacen de los propios socios.</p>
@@ -3577,7 +3578,7 @@ const I18N = {
     'essay.net.1': '<strong>Curamos la evidencia.</strong> Más de 1.900 documentos, clasificados según cuánto pueden sostener: ensayos rigurosos, estudios descriptivos y documentos de política.',
     'essay.net.2': '<strong>Generamos evidencia juntos.</strong> Los socios hacen ensayos con escuelas y ministerios. En Lima, Eligiendo Mi Camino llega a más de 100 escuelas públicas y 6.000 estudiantes; unos 4.700 tienen un tutor de matemática con IA, evaluado con un ensayo aleatorio.',
     'essay.net.3': '<strong>Llevamos la evidencia a quienes deciden</strong>, con un newsletter, seminarios abiertos y conversaciones públicas.',
-    'essay.net.4': '<strong>Construimos bienes públicos:</strong> el Conector de EvidencIA, que lleva toda la base de evidencia a Claude, ChatGPT o Gemini, y EvidencIA Evals, que revisa plataformas educativas con evidencia que cualquiera puede verificar.',
+    'essay.net.4': '<strong>Construimos bienes públicos:</strong> el <a href="#conector">Conector de EvidencIA</a>, que lleva toda la base de evidencia a Claude, ChatGPT o Gemini, y <a href="#evals">EvidencIA Evals</a>, que revisa plataformas educativas con evidencia que cualquiera puede verificar.',
     'essay.how.h': 'Cómo funciona',
     'essay.how.p': 'Sumarse es gratis y abierto, sin convenios que firmar. Los socios cuentan lo que están haciendo y participan en las conversaciones que les importan. Las colaboraciones más valiosas nacen de los propios socios.',
     'conv.ife.kicker': 'Próximo · Lanzamiento regional',
@@ -4076,7 +4077,7 @@ const I18N = {
     'essay.net.1': '<strong>We curate the evidence.</strong> More than 1,900 resources, classified by how much weight they can bear: rigorous trials, descriptive studies and policy documents.',
     'essay.net.2': '<strong>We generate evidence together.</strong> Members run trials with schools and ministries. In Lima, Eligiendo Mi Camino reaches more than 100 public schools and 6,000 students; about 4,700 of them have an AI math tutor, evaluated with a randomized trial.',
     'essay.net.3': '<strong>We bring the evidence to decision-makers</strong>, through a newsletter, open seminars and public conversations.',
-    'essay.net.4': '<strong>We build public goods:</strong> the EvidencIA Connector, which brings the whole evidence base into Claude, ChatGPT or Gemini, and EvidencIA Evals, which reviews learning platforms with evidence anyone can check.',
+    'essay.net.4': '<strong>We build public goods:</strong> the <a href="#conector">EvidencIA Connector</a>, which brings the whole evidence base into Claude, ChatGPT or Gemini, and <a href="#evals">EvidencIA Evals</a>, which reviews learning platforms with evidence anyone can check.',
     'essay.how.h': 'How it works',
     'essay.how.p': 'Membership is free and open, with no agreements to sign. Members share what they’re doing and join the conversations that matter to them. The most valuable collaborations come from the members themselves.',
     'conv.ife.kicker': 'Coming up · Regional launch',
@@ -4575,7 +4576,7 @@ const I18N = {
     'essay.net.1': '<strong>Fazemos a curadoria da evidência.</strong> Mais de 1.900 documentos, classificados pelo peso que podem sustentar: ensaios rigorosos, estudos descritivos e documentos de política.',
     'essay.net.2': '<strong>Geramos evidência juntos.</strong> Os membros fazem ensaios com escolas e ministérios. Em Lima, o Eligiendo Mi Camino chega a mais de 100 escolas públicas e 6.000 estudantes; cerca de 4.700 deles têm um tutor de matemática com IA, avaliado com um ensaio randomizado.',
     'essay.net.3': '<strong>Levamos a evidência a quem decide</strong>, com uma newsletter, seminários abertos e conversas públicas.',
-    'essay.net.4': '<strong>Construímos bens públicos:</strong> o Conector da EvidencIA, que leva toda a base de evidência ao Claude, ChatGPT ou Gemini, e o EvidencIA Evals, que revisa plataformas educacionais com evidência que qualquer pessoa pode verificar.',
+    'essay.net.4': '<strong>Construímos bens públicos:</strong> o <a href="#conector">Conector da EvidencIA</a>, que leva toda a base de evidência ao Claude, ChatGPT ou Gemini, e o <a href="#evals">EvidencIA Evals</a>, que revisa plataformas educacionais com evidência que qualquer pessoa pode verificar.',
     'essay.how.h': 'Como funciona',
     'essay.how.p': 'Participar é gratuito e aberto, sem acordos para assinar. Os membros contam o que estão fazendo e participam das conversas que lhes interessam. As colaborações mais valiosas nascem dos próprios membros.',
     'conv.ife.kicker': 'Em breve · Lançamento regional',
@@ -5074,7 +5075,7 @@ const I18N = {
     'essay.net.1': '<strong>Nous sélectionnons les données probantes.</strong> Plus de 1 900 documents, classés selon le poids qu’ils peuvent porter : études rigoureuses, travaux descriptifs et documents de politique.',
     'essay.net.2': '<strong>Nous produisons des données probantes ensemble.</strong> Les membres mènent des essais avec des écoles et des ministères. À Lima, Eligiendo Mi Camino touche plus de 100 écoles publiques et 6 000 élèves ; environ 4 700 d’entre eux ont un tuteur de mathématiques avec IA, évalué par un essai randomisé.',
     'essay.net.3': '<strong>Nous portons les données probantes auprès des décideurs</strong>, avec une newsletter, des séminaires ouverts et des débats publics.',
-    'essay.net.4': '<strong>Nous construisons des biens publics :</strong> le Connecteur EvidencIA, qui apporte toute la base de données probantes dans Claude, ChatGPT ou Gemini, et EvidencIA Evals, qui examine les plateformes éducatives avec des preuves que chacun peut vérifier.',
+    'essay.net.4': '<strong>Nous construisons des biens publics :</strong> le <a href="#conector">Connecteur EvidencIA</a>, qui apporte toute la base de données probantes dans Claude, ChatGPT ou Gemini, et <a href="#evals">EvidencIA Evals</a>, qui examine les plateformes éducatives avec des preuves que chacun peut vérifier.',
     'essay.how.h': 'Comment ça marche',
     'essay.how.p': 'L’adhésion est gratuite et ouverte, sans convention à signer. Les membres partagent ce qu’ils font et rejoignent les conversations qui les intéressent. Les collaborations les plus précieuses naissent des membres eux-mêmes.',
     'conv.ife.kicker': 'À venir · Lancement régional',
