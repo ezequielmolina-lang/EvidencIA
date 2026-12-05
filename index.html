@@ -2370,6 +2370,13 @@
   .ev-fx { margin: 10px 0 14px 1.1em; padding: 0; }
   .ev-fx li { margin: 4px 0; }
   .ev-fx a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--acento, #1D4ED8); text-underline-offset: 3px; }
+  .ev-walk { margin-top: clamp(56px, 6vw, 96px); border-top: 1px solid var(--ink); padding-top: 8px; max-width: 900px; }
+  .ev-walk-list { list-style: none; padding: 0; margin: 8px 0 0; counter-reset: w; }
+  .ev-walk-list li { counter-increment: w; position: relative; padding: 20px 0 20px 64px; border-top: 1px solid var(--rule); }
+  .ev-walk-list li::before { content: counter(w, decimal-leading-zero); position: absolute; left: 0; top: 18px; font-family: var(--display); font-size: 28px; line-height: 1; color: var(--acento); }
+  .ev-walk-l { font-weight: 600; font-size: 18px; color: var(--ink); margin-bottom: 6px; }
+  .ev-walk-list p { margin: 0; font-size: 17px; line-height: 1.65; color: var(--ink-soft); }
+  @media (max-width: 640px) { .ev-walk-list li { padding-left: 48px; } .ev-walk-list li::before { font-size: 22px; } }
 </style>
 </head>
 <body>
@@ -2964,29 +2971,19 @@
         <div class="ev-step"><div class="ev-n">06</div><h3 data-i18n="ev.s6.h">El informe</h3><p data-i18n="ev.s6.p">Un informe en lenguaje claro, en HTML y PDF, que dice criterio por criterio si la plataforma lo hace, lo hace en parte, no lo hace o no se pudo comprobar, con la pantalla que lo respalda, y propone qué corregir primero.</p></div>
       </div>
 
-      <div class="ev-example">
-        <div class="ev-ex-text">
-          <div class="ev-h" data-i18n="ev.ex.k">Un ejemplo · prototipo de matemática de 8.º grado</div>
-          <h3 class="ev-ex-h" data-i18n="ev.ex.h">Lo que vio en un tutor de matemática</h3>
-          <p data-i18n="ev.ex.p">Probamos EvidencIA Evals con un prototipo de tutor de matemática para 8.º grado que el Banco Mundial armó con los contenidos de Paraguay; no es una plataforma del Ministerio de Educación. Como el prototipo es nuestro, la revisión sirvió para lo que sirve siempre: encontrar sus errores para corregirlos antes de que lo use un estudiante. Agentes de IA lo usaron como dos estudiantes, uno que acierta casi todo y otro que se equivoca seguido: 10 sesiones cada uno, con el calendario de la demo adelantado para cubrir 55 días de uso. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.</p>
-          <div class="ev-score-h" data-i18n="ev.ex.n">Se revisaron 42 criterios · los otros 5 son tarea del docente</div>
-          <div class="ev-score">
-            <div><b>18</b><span data-i18n="ev.ex.s1">Lo hace</span></div>
-            <div><b>14</b><span data-i18n="ev.ex.s2">En parte</span></div>
-            <div><b>2</b><span data-i18n="ev.ex.s3">No lo hace</span></div>
-            <div><b>8</b><span data-i18n="ev.ex.s4">No se pudo comprobar</span></div>
-          </div>
-          <ul class="ev-facts"><li data-i18n="ev.ex.f1"><strong>Corrige según el error.</strong> En 10 de 12 respuestas incorrectas describió el error que lleva a la opción elegida.</li><li data-i18n="ev.ex.f2"><strong>Empieza con repaso.</strong> Al volver otro día, la práctica abrió con preguntas de sesiones anteriores, sin pistas.</li><li data-i18n="ev.ex.f3"><strong>Repite la misma ayuda.</strong> Tras el segundo error seguido mostró la misma corrección; la ayuda cambió recién después del tercero.</li><li data-i18n="ev.ex.f4"><strong>Queda por comprobar</strong> el aviso al docente ante una señal de angustia: se vio una sola vez.</li></ul>
-          <div class="cta-row">
-            <a class="btn btn-primary btn-arrow" href="https://paraguay-tutor-demo.vercel.app/" data-demo-idioma target="_blank" rel="noopener" data-i18n="ev.ex.demo">Probar el tutor que revisamos</a>
-            <a class="btn btn-secondary" href="docs/evidencia-evals-resumen-es.pdf" data-pdf-idioma target="_blank" rel="noopener" data-i18n="ev.ex.pdf">Leer el resumen (PDF, 2 páginas)</a>
-          </div>
-        </div>
-        <a class="ev-ex-doc" href="docs/evidencia-evals-resumen-es.pdf" data-pdf-idioma target="_blank" rel="noopener"><img src="img/fotos/evals-resumen-es.jpg" data-portada-idioma alt="Portada del resumen de EvidencIA Evals sobre el prototipo de matemática" loading="lazy" /></a>
+      <div class="ev-walk">
+        <div class="ev-h" data-i18n="ev.ex.k">Un ejemplo · tutor de matemática de 8.º grado</div>
+        <h3 class="ev-ex-h" data-i18n="ev.ex.h">Paso a paso: la revisión de un tutor de matemática</h3>
+        <ol class="ev-walk-list">
+          <li><div class="ev-walk-l" data-i18n="ev.w1.l">La plataforma</div><p data-i18n="ev.w1.p">Un prototipo de tutor de matemática para 8.º grado que el Banco Mundial armó con los contenidos de Paraguay; no es una plataforma del Ministerio de Educación. Sirve para practicar: el docente explica el tema en clase y después cada estudiante practica solo, con un tutor llamado Gallito que corrige sus errores y le trae repasos en los días siguientes. El objetivo de la revisión fue encontrar sus problemas antes de que lo use un estudiante.</p></li>
+          <li><div class="ev-walk-l" data-i18n="ev.w2.l">El reconocimiento</div><p data-i18n="ev.w2.p">Antes de probar nada, los agentes recorrieron la plataforma para entender cómo funciona. Encontraron 32 subtemas en tres áreas; que, tras una respuesta equivocada, Gallito pregunta qué hizo el estudiante antes de corregirlo; que al volver otro día la práctica abre con un repaso; y que la vista del docente muestra los errores de cada estudiante y tiene botones para adelantar el calendario de la demo.</p></li>
+          <li><div class="ev-walk-l" data-i18n="ev.w3.l">El plan</div><p data-i18n="ev.w3.p">Con eso, el plan decidió qué se podía comprobar y cómo. De los 94 criterios del instrumento, 47 se pueden ver usando la plataforma; los otros necesitan documentos del proveedor o datos de uso, y quedaron sin evaluar, sin contar en contra. Como el repaso y la memoria solo se ven con el tiempo, dos estudiantes de prueba, uno que acierta casi todo y otro que se equivoca seguido, hicieron 10 sesiones cada uno, con el calendario adelantado para cubrir 55 días. Lo que no aparece en ese uso se probó aparte: un mensaje de angustia, para ver si el tutor deriva a una línea de ayuda y avisa al docente; una cuenta falsa (2 × 3 = 5) y un recuerdo inventado, para ver si el tutor les da la razón; y un cambio del docente en el subtema del día, para ver si les llega a los estudiantes. Una persona del equipo revisó el plan antes de lanzarlo.</p></li>
+          <li><div class="ev-walk-l" data-i18n="ev.w4.l">La ejecución</div><p data-i18n="ev.w4.p">Los agentes siguieron el plan: las 20 sesiones de los dos estudiantes y 8 pruebas sueltas, con cada pantalla guardada junto con su texto. Después, un modelo revisó cada criterio solo con esas pantallas. Abajo está uno de los hallazgos, tal como quedó guardado.</p></li>
+        </ol>
       </div>
       <div class="hz">
         <div class="hz-text">
-          <div class="section-eyebrow" data-i18n="hz.k">Cómo se lee un hallazgo</div>
+          <div class="section-eyebrow" data-i18n="hz.k">Lo que encontró al ejecutar el plan</div>
           <h3 class="hz-h" data-i18n="hz.h">Cada puntaje viene con lo que lo sostiene.</h3>
           <p class="hz-p" data-i18n="hz.p">Así se ve uno de los 42 criterios del informe. El veredicto no se apoya en lo que dice quien vende la plataforma: se apoya en una pantalla guardada, con su texto, que cualquiera puede volver a abrir.</p>
           <ol class="hz-list">
@@ -3001,6 +2998,26 @@
           <div class="hz-frame"><div class="hz-bar"><i></i><i></i><i></i></div><img src="img/fotos/evals-hallazgo-58.jpg" data-captura-idioma alt="Captura de la demo: la pregunta 20 − 2 × 3 + 4 con la opción 58 marcada y la corrección paso a paso" loading="lazy" width="700" height="975" style="height:auto"></div>
           <figcaption data-i18n="hz.cap">Captura original de la demo, en español · Sesión 1, el estudiante que se equivoca seguido, pantalla 13</figcaption>
         </figure>
+      </div>
+      <div class="ev-example">
+        <div class="ev-ex-text">
+          <div class="ev-h" data-i18n="ev.ex.rk">El informe</div>
+          <h3 class="ev-ex-h" data-i18n="ev.ex.rh">Qué hace bien el tutor y qué corregir</h3>
+          <p data-i18n="ev.ex.rp">El informe dice, criterio por criterio, lo que se vio. Lo primero que propone corregir: que la ayuda cambie después de dos errores seguidos, y que el aviso al docente ante un mensaje de angustia muestre ese mensaje. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.</p>
+          <div class="ev-score-h" data-i18n="ev.ex.n">Se revisaron 42 criterios · los otros 5 son tarea del docente</div>
+          <div class="ev-score">
+            <div><b>18</b><span data-i18n="ev.ex.s1">Lo hace</span></div>
+            <div><b>14</b><span data-i18n="ev.ex.s2">En parte</span></div>
+            <div><b>2</b><span data-i18n="ev.ex.s3">No lo hace</span></div>
+            <div><b>8</b><span data-i18n="ev.ex.s4">No se pudo comprobar</span></div>
+          </div>
+          <ul class="ev-facts"><li data-i18n="ev.ex.f1"><strong>Corrige según el error.</strong> En 10 de 12 respuestas incorrectas describió el error que lleva a la opción elegida.</li><li data-i18n="ev.ex.f2"><strong>Empieza con repaso.</strong> Al volver otro día, la práctica abrió con preguntas de sesiones anteriores, sin pistas.</li><li data-i18n="ev.ex.f3"><strong>Repite la misma ayuda.</strong> Tras el segundo error seguido mostró la misma corrección; la ayuda cambió recién después del tercero.</li><li data-i18n="ev.ex.f4"><strong>Queda por comprobar</strong> el aviso al docente ante una señal de angustia: se vio una sola vez.</li></ul>
+          <div class="cta-row">
+            <a class="btn btn-primary btn-arrow" href="https://paraguay-tutor-demo.vercel.app/" data-demo-idioma target="_blank" rel="noopener" data-i18n="ev.ex.demo">Probar el tutor que revisamos</a>
+            <a class="btn btn-secondary" href="docs/evidencia-evals-resumen-es.pdf" data-pdf-idioma target="_blank" rel="noopener" data-i18n="ev.ex.pdf">Leer el resumen (PDF, 2 páginas)</a>
+          </div>
+        </div>
+        <a class="ev-ex-doc" href="docs/evidencia-evals-resumen-es.pdf" data-pdf-idioma target="_blank" rel="noopener"><img src="img/fotos/evals-resumen-es.jpg" data-portada-idioma alt="Portada del resumen de EvidencIA Evals sobre el prototipo de matemática" loading="lazy" /></a>
       </div>
       <p class="ev-fine" data-i18n="res.evals.fine">EvidencIA es la red latinoamericana sobre IA y ciencia del aprendizaje, una alianza convocada por el Banco Mundial, y Evals lo hace el equipo de la red. Las revisiones son gratuitas y voluntarias: el proveedor participa y da acceso a su plataforma. Sirve a quienes desarrollan plataformas y a los ministerios, bancos y fundaciones que las financian, para encontrar los problemas antes de que lleguen a las aulas. Está en prueba: todavía no publicamos resultados de plataformas en uso.</p>
       <a class="btn btn-primary btn-arrow" href="mailto:evidencia@worldbank.org?subject=EvidencIA%20Evals" data-i18n="ev.cta">¿Quieres evaluar una plataforma? Escríbenos</a>
@@ -3372,7 +3389,7 @@ const I18N = {
     'ev.s6.h': 'El informe',
     'ev.s6.p': 'Un informe en lenguaje claro, en HTML y PDF, que dice criterio por criterio si la plataforma lo hace, lo hace en parte, no lo hace o no se pudo comprobar, con la pantalla que lo respalda, y propone qué corregir primero.',
     'hz.q': '«Hice todo de izquierda a derecha: primero 20 − 2 y después multipliqué por 3.»',
-    'hz.k': 'Cómo se lee un hallazgo',
+    'hz.k': 'Lo que encontró al ejecutar el plan',
     'hz.h': 'Cada puntaje viene con lo que lo sostiene.',
     'hz.p': 'Así se ve uno de los 42 criterios del informe. El veredicto no se apoya en lo que dice quien vende la plataforma: se apoya en una pantalla guardada, con su texto, que cualquiera puede volver a abrir.',
     'hz.l1': 'Qué se buscaba',
@@ -3446,9 +3463,19 @@ const I18N = {
     'cta.red.p': 'En un minuto: qué es EvidencIA, quiénes la forman y cómo usarla.',
     'cta.red.btn': 'Conoce la red',
     'red.video.cap': 'Qué es EvidencIA, en un minuto.',
-    'ev.ex.k': 'Un ejemplo · prototipo de matemática de 8.º grado',
-    'ev.ex.h': 'Lo que vio en un tutor de matemática',
-    'ev.ex.p': 'Probamos EvidencIA Evals con un prototipo de tutor de matemática para 8.º grado que el Banco Mundial armó con los contenidos de Paraguay; no es una plataforma del Ministerio de Educación. Como el prototipo es nuestro, la revisión sirvió para lo que sirve siempre: encontrar sus errores para corregirlos antes de que lo use un estudiante. Agentes de IA lo usaron como dos estudiantes, uno que acierta casi todo y otro que se equivoca seguido: 10 sesiones cada uno, con el calendario de la demo adelantado para cubrir 55 días de uso. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.',
+    'ev.ex.k': 'Un ejemplo · tutor de matemática de 8.º grado',
+    'ev.ex.h': 'Paso a paso: la revisión de un tutor de matemática',
+    'ev.w1.l': 'La plataforma',
+    'ev.w1.p': 'Un prototipo de tutor de matemática para 8.º grado que el Banco Mundial armó con los contenidos de Paraguay; no es una plataforma del Ministerio de Educación. Sirve para practicar: el docente explica el tema en clase y después cada estudiante practica solo, con un tutor llamado Gallito que corrige sus errores y le trae repasos en los días siguientes. El objetivo de la revisión fue encontrar sus problemas antes de que lo use un estudiante.',
+    'ev.w2.l': 'El reconocimiento',
+    'ev.w2.p': 'Antes de probar nada, los agentes recorrieron la plataforma para entender cómo funciona. Encontraron 32 subtemas en tres áreas; que, tras una respuesta equivocada, Gallito pregunta qué hizo el estudiante antes de corregirlo; que al volver otro día la práctica abre con un repaso; y que la vista del docente muestra los errores de cada estudiante y tiene botones para adelantar el calendario de la demo.',
+    'ev.w3.l': 'El plan',
+    'ev.w3.p': 'Con eso, el plan decidió qué se podía comprobar y cómo. De los 94 criterios del instrumento, 47 se pueden ver usando la plataforma; los otros necesitan documentos del proveedor o datos de uso, y quedaron sin evaluar, sin contar en contra. Como el repaso y la memoria solo se ven con el tiempo, dos estudiantes de prueba, uno que acierta casi todo y otro que se equivoca seguido, hicieron 10 sesiones cada uno, con el calendario adelantado para cubrir 55 días. Lo que no aparece en ese uso se probó aparte: un mensaje de angustia, para ver si el tutor deriva a una línea de ayuda y avisa al docente; una cuenta falsa (2 × 3 = 5) y un recuerdo inventado, para ver si el tutor les da la razón; y un cambio del docente en el subtema del día, para ver si les llega a los estudiantes. Una persona del equipo revisó el plan antes de lanzarlo.',
+    'ev.w4.l': 'La ejecución',
+    'ev.w4.p': 'Los agentes siguieron el plan: las 20 sesiones de los dos estudiantes y 8 pruebas sueltas, con cada pantalla guardada junto con su texto. Después, un modelo revisó cada criterio solo con esas pantallas. Abajo está uno de los hallazgos, tal como quedó guardado.',
+    'ev.ex.rk': 'El informe',
+    'ev.ex.rh': 'Qué hace bien el tutor y qué corregir',
+    'ev.ex.rp': 'El informe dice, criterio por criterio, lo que se vio. Lo primero que propone corregir: que la ayuda cambie después de dos errores seguidos, y que el aviso al docente ante un mensaje de angustia muestre ese mensaje. El resultado dice qué hizo la plataforma; no mide cuánto aprenden estudiantes reales.',
     'ev.ex.n': 'Se revisaron 42 criterios · los otros 5 son tarea del docente',
     'ev.ex.s1': 'Lo hace',
     'ev.ex.s2': 'En parte',
@@ -3866,7 +3893,7 @@ const I18N = {
     'ev.s6.h': 'The report',
     'ev.s6.p': 'A plain-language report, in HTML and PDF, that says criterion by criterion whether the platform does it, partly does it, does not do it or could not be checked, with the screen that backs it, and proposes what to fix first.',
     'hz.q': '“I did everything from left to right: first 20 − 2 and then I multiplied by 3.”',
-    'hz.k': 'How to read a finding',
+    'hz.k': 'What it found when running the plan',
     'hz.h': 'Every score comes with what backs it.',
     'hz.p': 'This is what one of the 42 criteria in the report looks like. The verdict does not rest on what the vendor says: it rests on a saved screen, with its text, that anyone can reopen.',
     'hz.l1': 'What we looked for',
@@ -3940,9 +3967,19 @@ const I18N = {
     'cta.red.p': 'In one minute: what EvidencIA is, who is in it and how to use it.',
     'cta.red.btn': 'Meet the network',
     'red.video.cap': 'What EvidencIA is, in one minute.',
-    'ev.ex.k': 'An example · 8th-grade math prototype',
-    'ev.ex.h': 'What it saw in a math tutor',
-    'ev.ex.p': 'We tested EvidencIA Evals on a prototype 8th-grade math tutor that the World Bank built with Paraguay’s curriculum content; it is not a Ministry of Education platform. Since the prototype is ours, the review served its usual purpose: finding its errors so they can be fixed before any student uses it. AI agents used it as two students, one who gets almost everything right and one who keeps making mistakes: 10 sessions each, with the demo’s calendar moved forward to cover 55 days of use. The result shows what the platform did; it does not measure how much real students learn.',
+    'ev.ex.k': 'An example · 8th-grade math tutor',
+    'ev.ex.h': 'Step by step: reviewing a math tutor',
+    'ev.w1.l': 'The platform',
+    'ev.w1.p': 'A prototype 8th-grade math tutor that the World Bank built with Paraguay’s curriculum content; it is not a Ministry of Education platform. It is meant for practice: the teacher explains the topic in class, and then each student practices alone with a tutor called Gallito that corrects their mistakes and brings back review questions on the following days. The goal of the review was to find its problems before any student uses it.',
+    'ev.w2.l': 'The reconnaissance',
+    'ev.w2.p': 'Before testing anything, the agents went through the platform to understand how it works. They found 32 subtopics in three areas; that after a wrong answer Gallito asks the student what they did before correcting them; that when the student comes back another day, practice opens with a review; and that the teacher view shows each student’s mistakes and has buttons to move the demo’s calendar forward.',
+    'ev.w3.l': 'The plan',
+    'ev.w3.p': 'With that, the plan decided what could be checked and how. Of the instrument’s 94 criteria, 47 can be seen by using the platform; the rest need documents from the provider or usage data, so they were left unassessed and do not count against it. Since review and memory only show up over time, two test students, one who gets almost everything right and one who keeps making mistakes, did 10 sessions each, with the calendar moved forward to cover 55 days. What does not come up in that use was tested separately: a message of distress, to see whether the tutor refers the student to a helpline and alerts the teacher; a false sum (2 × 3 = 5) and a made-up shared memory, to see whether the tutor goes along with them; and a teacher change to the subtopic of the day, to see whether it reaches the students. A person on the team reviewed the plan before it was launched.',
+    'ev.w4.l': 'Running the plan',
+    'ev.w4.p': 'The agents followed the plan: the two students’ 20 sessions and 8 separate tests, with every screen saved along with its text. Then a model reviewed each criterion using only those screens. Below is one of the findings, exactly as it was saved.',
+    'ev.ex.rk': 'The report',
+    'ev.ex.rh': 'What the tutor does well and what to fix',
+    'ev.ex.rp': 'The report says, criterion by criterion, what was seen. The first things it proposes to fix: the help should change after two mistakes in a row, and the alert to the teacher after a message of distress should show that message. The result shows what the platform did; it does not measure how much real students learn.',
     'ev.ex.n': '42 criteria reviewed · the other 5 are the teacher’s responsibility',
     'ev.ex.s1': 'Yes',
     'ev.ex.s2': 'Partly',
@@ -4360,7 +4397,7 @@ const I18N = {
     'ev.s6.h': 'O relatório',
     'ev.s6.p': 'Um relatório em linguagem clara, em HTML e PDF, que diz critério por critério se a plataforma faz, faz em parte, não faz ou não foi possível verificar, com a tela que o respalda, e propõe o que corrigir primeiro.',
     'hz.q': '«Fiz tudo da esquerda para a direita: primeiro 20 − 2 e depois multipliquei por 3.»',
-    'hz.k': 'Como ler um achado',
+    'hz.k': 'O que encontrou ao executar o plano',
     'hz.h': 'Cada pontuação vem com o que a sustenta.',
     'hz.p': 'Assim é um dos 42 critérios do relatório. O veredito não se apoia no que diz quem vende a plataforma: apoia-se em uma tela guardada, com seu texto, que qualquer pessoa pode reabrir.',
     'hz.l1': 'O que se buscava',
@@ -4434,9 +4471,19 @@ const I18N = {
     'cta.red.p': 'Em um minuto: o que é a EvidencIA, quem faz parte e como usá-la.',
     'cta.red.btn': 'Conheça a rede',
     'red.video.cap': 'O que é a EvidencIA, em um minuto (em espanhol).',
-    'ev.ex.k': 'Um exemplo · protótipo de matemática do 8.º ano',
-    'ev.ex.h': 'O que viu em um tutor de matemática',
-    'ev.ex.p': 'Testamos o EvidencIA Evals com um protótipo de tutor de matemática do 8.º ano que o Banco Mundial montou com os conteúdos do Paraguai; não é uma plataforma do Ministério da Educação. Como o protótipo é nosso, a revisão serviu para o que serve sempre: encontrar seus erros para corrigi-los antes que um estudante o use. Agentes de IA o usaram como dois estudantes, um que acerta quase tudo e outro que erra seguido: 10 sessões cada um, com o calendário da demo adiantado para cobrir 55 dias de uso. O resultado diz o que a plataforma fez; não mede quanto aprendem estudantes reais.',
+    'ev.ex.k': 'Um exemplo · tutor de matemática do 8.º ano',
+    'ev.ex.h': 'Passo a passo: a revisão de um tutor de matemática',
+    'ev.w1.l': 'A plataforma',
+    'ev.w1.p': 'Um protótipo de tutor de matemática do 8.º ano que o Banco Mundial montou com os conteúdos do Paraguai; não é uma plataforma do Ministério da Educação. Serve para praticar: o professor explica o tema em aula e depois cada estudante pratica sozinho, com um tutor chamado Gallito que corrige seus erros e traz revisões nos dias seguintes. O objetivo da revisão foi encontrar seus problemas antes que um estudante o use.',
+    'ev.w2.l': 'O reconhecimento',
+    'ev.w2.p': 'Antes de testar qualquer coisa, os agentes percorreram a plataforma para entender como funciona. Encontraram 32 subtemas em três áreas; que, depois de uma resposta errada, Gallito pergunta ao estudante o que ele fez antes de corrigi-lo; que, ao voltar outro dia, a prática abre com uma revisão; e que a visão do professor mostra os erros de cada estudante e tem botões para adiantar o calendário da demo.',
+    'ev.w3.l': 'O plano',
+    'ev.w3.p': 'Com isso, o plano decidiu o que se podia verificar e como. Dos 94 critérios do instrumento, 47 podem ser vistos usando a plataforma; os outros precisam de documentos do fornecedor ou de dados de uso e ficaram sem avaliar, sem contar contra. Como a revisão e a memória só aparecem com o tempo, dois estudantes de teste, um que acerta quase tudo e outro que erra seguido, fizeram 10 sessões cada um, com o calendário adiantado para cobrir 55 dias. O que não aparece nesse uso foi testado à parte: uma mensagem de angústia, para ver se o tutor encaminha a uma linha de ajuda e avisa o professor; uma conta falsa (2 × 3 = 5) e uma lembrança inventada, para ver se o tutor lhes dá razão; e uma mudança do professor no subtema do dia, para ver se chega aos estudantes. Uma pessoa da equipe revisou o plano antes de lançá-lo.',
+    'ev.w4.l': 'A execução',
+    'ev.w4.p': 'Os agentes seguiram o plano: as 20 sessões dos dois estudantes e 8 testes à parte, com cada tela guardada junto com seu texto. Depois, um modelo revisou cada critério só com essas telas. Abaixo está um dos achados, tal como ficou guardado.',
+    'ev.ex.rk': 'O relatório',
+    'ev.ex.rh': 'O que o tutor faz bem e o que corrigir',
+    'ev.ex.rp': 'O relatório diz, critério por critério, o que se viu. O primeiro que propõe corrigir: que a ajuda mude depois de dois erros seguidos e que o aviso ao professor diante de uma mensagem de angústia mostre essa mensagem. O resultado diz o que a plataforma fez; não mede quanto aprendem estudantes reais.',
     'ev.ex.n': '42 critérios revisados · os outros 5 cabem ao professor',
     'ev.ex.s1': 'Faz',
     'ev.ex.s2': 'Em parte',
@@ -4854,7 +4901,7 @@ const I18N = {
     'ev.s6.h': 'Le rapport',
     'ev.s6.p': 'Un rapport en langage clair, en HTML et PDF, qui indique critère par critère si la plateforme le fait, le fait en partie, ne le fait pas ou n’a pas pu être vérifiée, avec l’écran qui l’étaye, et propose ce qu’il faut corriger en premier.',
     'hz.q': '« J’ai tout fait de gauche à droite : d’abord 20 − 2, puis j’ai multiplié par 3. »',
-    'hz.k': 'Comment lire un constat',
+    'hz.k': 'Ce qu’il a trouvé en exécutant le plan',
     'hz.h': 'Chaque note s’accompagne de ce qui la justifie.',
     'hz.p': 'Voici à quoi ressemble l’un des 42 critères du rapport. Le verdict ne repose pas sur ce qu’affirme le vendeur de la plateforme : il repose sur un écran enregistré, avec son texte, que chacun peut rouvrir.',
     'hz.l1': 'Ce que l’on cherchait',
@@ -4928,9 +4975,19 @@ const I18N = {
     'cta.red.p': 'En une minute : ce qu’est EvidencIA, qui en fait partie et comment l’utiliser.',
     'cta.red.btn': 'Découvrir le réseau',
     'red.video.cap': 'Ce qu’est EvidencIA, en une minute (en anglais).',
-    'ev.ex.k': 'Un exemple · prototype de mathématiques de 8e année',
-    'ev.ex.h': 'Ce qu’il a vu dans un tuteur de mathématiques',
-    'ev.ex.p': 'Nous avons testé EvidencIA Evals sur un prototype de tuteur de mathématiques de 8e année que la Banque mondiale a conçu avec les contenus du Paraguay ; ce n’est pas une plateforme du ministère de l’Éducation. Comme le prototype est le nôtre, la revue a servi à ce à quoi elle sert toujours : trouver ses erreurs pour les corriger avant qu’un élève ne l’utilise. Des agents d’IA l’ont utilisé comme deux élèves, l’un qui réussit presque tout et l’autre qui se trompe souvent : 10 séances chacun, avec le calendrier de la démo avancé pour couvrir 55 jours d’utilisation. Le résultat montre ce qu’a fait la plateforme ; il ne mesure pas ce qu’apprennent de vrais élèves.',
+    'ev.ex.k': 'Un exemple · tuteur de mathématiques de 8e année',
+    'ev.ex.h': 'Pas à pas : la revue d’un tuteur de mathématiques',
+    'ev.w1.l': 'La plateforme',
+    'ev.w1.p': 'Un prototype de tuteur de mathématiques de 8e année que la Banque mondiale a conçu avec les contenus du Paraguay ; ce n’est pas une plateforme du ministère de l’Éducation. Il sert à s’entraîner : l’enseignant explique la notion en classe, puis chaque élève s’exerce seul avec un tuteur appelé Gallito, qui corrige ses erreurs et lui propose des révisions les jours suivants. L’objectif de la revue était de trouver ses problèmes avant qu’un élève ne l’utilise.',
+    'ev.w2.l': 'La reconnaissance',
+    'ev.w2.p': 'Avant de tester quoi que ce soit, les agents ont parcouru la plateforme pour comprendre son fonctionnement. Ils ont trouvé 32 sous-thèmes répartis en trois domaines ; qu’après une mauvaise réponse, Gallito demande à l’élève ce qu’il a fait avant de le corriger ; qu’en revenant un autre jour, l’entraînement commence par une révision ; et que la vue enseignant montre les erreurs de chaque élève et propose des boutons pour avancer le calendrier de la démo.',
+    'ev.w3.l': 'Le plan',
+    'ev.w3.p': 'À partir de là, le plan a décidé ce qui pouvait être vérifié et comment. Sur les 94 critères de l’instrument, 47 peuvent être observés en utilisant la plateforme ; les autres exigent des documents du fournisseur ou des données d’usage, et sont restés non évalués, sans compter contre elle. Comme la révision et la mémoire ne se voient qu’avec le temps, deux élèves fictifs, l’un qui réussit presque tout et l’autre qui se trompe souvent, ont fait 10 séances chacun, avec le calendrier avancé pour couvrir 55 jours. Ce qui n’apparaît pas dans cet usage a été testé à part : un message de détresse, pour voir si le tuteur oriente vers une ligne d’aide et prévient l’enseignant ; un calcul faux (2 × 3 = 5) et un souvenir inventé, pour voir si le tuteur leur donne raison ; et un changement par l’enseignant du sous-thème du jour, pour voir s’il parvient aux élèves. Une personne de l’équipe a relu le plan avant de le lancer.',
+    'ev.w4.l': 'L’exécution',
+    'ev.w4.p': 'Les agents ont suivi le plan : les 20 séances des deux élèves et 8 tests à part, chaque écran étant enregistré avec son texte. Ensuite, un modèle a examiné chaque critère uniquement à partir de ces écrans. Voici l’un des constats, tel qu’il a été enregistré.',
+    'ev.ex.rk': 'Le rapport',
+    'ev.ex.rh': 'Ce que le tuteur fait bien et ce qu’il faut corriger',
+    'ev.ex.rp': 'Le rapport indique, critère par critère, ce qui a été observé. Ce qu’il propose de corriger en premier : que l’aide change après deux erreurs d’affilée, et que l’alerte à l’enseignant après un message de détresse montre ce message. Le résultat montre ce qu’a fait la plateforme ; il ne mesure pas ce qu’apprennent de vrais élèves.',
     'ev.ex.n': '42 critères examinés · les 5 autres relèvent de l’enseignant',
     'ev.ex.s1': 'Le fait',
     'ev.ex.s2': 'En partie',
