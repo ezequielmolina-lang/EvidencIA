@@ -2207,6 +2207,7 @@
   .bridge { display: inline-block; margin-top: clamp(40px, 4vw, 64px); font-family: var(--display); font-size: clamp(20px, 1.8vw, 26px); color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--acento); padding-bottom: 4px; }
   .bridge::after { content: " \2192"; color: var(--acento); }
   @media (max-width: 700px) { .tabmap.duo, .tabmap.trio { grid-template-columns: 1fr !important; } }
+  [data-i18n="know.p2"] a, [data-i18n="know.p3"] a { color: inherit; text-decoration: underline; text-decoration-color: var(--acento, #1D4ED8); text-underline-offset: 3px; }
   /* La red, con los logos de los socios (5-dic) */
   .hero-after .map .pic.pic-socios { background: #fff !important; border: 1px solid var(--rule, #e5e0d5); display: flex !important; flex-wrap: wrap; align-items: center; justify-content: center; align-content: center; gap: clamp(14px, 2.2vw, 30px) clamp(20px, 3.4vw, 52px); padding: 5% 6%; }
   .pic-socios img { height: clamp(16px, 2.1vw, 30px); width: auto; max-width: 40%; object-fit: contain; flex: none; }
@@ -2448,7 +2449,7 @@
   </section>
   <section data-view="inicio" class="hero-after">
     <div class="container">
-      <p class="tm-lead" data-i18n="tm.lead">Qué hacemos: reunimos la evidencia sobre IA y aprendizaje, la ponemos al alcance de quienes deciden, probamos plataformas antes de que lleguen a los estudiantes y la llevamos a las aulas.</p>
+      <p class="tm-lead" data-i18n="tm.lead">Qué hacemos: reunimos la evidencia sobre IA y aprendizaje, la ponemos al alcance de quienes deciden, probamos plataformas antes de que lleguen a los estudiantes y aprendemos de los programas que ya están en las aulas.</p>
       <nav class="map tabmap duo solo" aria-label="La red">
         <a href="#red"><div class="pic pic-socios" role="img" aria-label="Socios de EvidencIA"><img src="img/partners/grupo-banco-mundial-es.png" alt="Grupo Banco Mundial" class="lg-wbg wbg-es" width="832" height="140"><img src="img/partners/world-bank-group-en.png" alt="World Bank Group" class="lg-wbg wbg-en" width="713" height="140"><img src="img/partners/unesco.png" alt="UNESCO" class="lg-unesco" width="752" height="160"><img src="img/partners/unicef.png" alt="UNICEF" class="lg-unicef" width="752" height="188"><img src="img/partners/anthropic.svg" alt="Anthropic" class="lg-an" width="1024" height="115"><img src="img/partners/google-for-education.png" alt="Google for Education" class="lg-go" width="720" height="76"><img src="img/partners/microsoft.svg" alt="Microsoft" class="lg-ms" width="338" height="72"><img src="img/partners/eedi.png" alt="Eedi" class="lg-eedi"><img src="img/partners/udocz.png" alt="uDocz" class="lg-udocz"><img src="img/partners/codeai.svg" alt="CodeAI" class="lg-codeai" width="591" height="100"><img src="img/partners/ia-edu-brasil.svg" alt="IA.Edu Brasil" class="lg-iae" width="544" height="278"><img src="img/partners/tec-de-monterrey.png" alt="Tecnológico de Monterrey" class="lg-tec" width="472" height="126"><img src="img/partners/upc.png" alt="Universidad Peruana de Ciencias Aplicadas (UPC)" class="lg-upc" width="136" height="140"><img src="img/partners/universidad-de-lima.png" alt="Universidad de Lima" class="lg-ulima" width="146" height="140"><img src="img/partners/universidad-de-san-andres.svg" alt="Universidad de San Andrés" class="lg-udesa" width="265" height="60"><img src="img/partners/isil.png" alt="ISIL, Instituto San Ignacio de Loyola" class="lg-isil" width="428" height="160"><img src="img/partners/metared-tic.png" alt="MetaRed TIC" class="lg-mr" width="543" height="117"></div><div class="txt"><div class="who" data-i18n="nav.network">La red</div><div class="name" data-i18n="tc.red.t">Quiénes somos y cómo trabajamos</div></div></a>
       </nav>
@@ -2519,7 +2520,8 @@
           <div class="section-eyebrow" data-i18n="know.eyebrow">Lo que sabemos hasta ahora</div>
           <h2 class="section-title" data-i18n="know.title">La IA puede ayudar o dañar el aprendizaje. El diseño decide cuál.</h2>
           <p data-i18n="know.p1">En Turquía, estudiantes de secundaria con acceso libre a GPT-4 sacaron 17 % menos en un examen hecho sin la herramienta; una versión con salvaguardas eliminó el daño, pero no produjo ganancias. Cuando la guía viene incorporada, los resultados se vuelven positivos: universitarios de Chile a quienes se les explicó cómo usar la IA como tutor ganaron 0,22 desviaciones estándar (DE) en el examen final, y estudiantes de secundaria baja en Sierra Leona ganaron 0,26 DE en matemática con lecciones en el modo guiado de Gemini.</p>
-          <p data-i18n="know.p2">En promedio, nuestro documento de referencia para el Informe sobre el Desarrollo Mundial 2026 encuentra que las herramientas adaptativas y con IA mejoran el aprendizaje en 0,125 DE en 14 ensayos aleatorios, y que, por ahora, los ensayos no muestran que la IA generativa supere al software adaptativo que vino antes.</p>
+          <p data-i18n="know.p2">En promedio, <a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf" target="_blank" rel="noopener">nuestro documento de referencia para el Informe sobre el Desarrollo Mundial 2026</a> encuentra que las herramientas adaptativas y con IA mejoran el aprendizaje en 0,125 DE en 14 ensayos aleatorios, y que, por ahora, los ensayos no muestran que la IA generativa supere al software adaptativo que vino antes.</p>
+          <p data-i18n="know.p3">Sobre esa revisión armamos la <a href="#evidencia">Revisión viva</a>, que suma los ensayos nuevos a medida que salen. Esto es lo que muestran hoy sus 36 estudios de IA generativa:</p>
         </div>
         <div class="chart" role="img" aria-label="Efecto promedio en el aprendizaje, según el diseño (DE)">
           <div class="chart-h" data-i18n="know.chart.h">Efecto promedio en el aprendizaje, según el diseño (DE)</div>
@@ -3455,7 +3457,7 @@ const I18N = {
     'sw.abierta': 'Chatbot general, sin pautas',
     'sw.docentes': 'IA que usa el docente, no el alumno',
     'sw.hint': 'Toca un punto para ver la ficha del estudio.',
-    'tm.lead': 'Qué hacemos: reunimos la evidencia sobre IA y aprendizaje, la ponemos al alcance de quienes deciden, probamos plataformas antes de que lleguen a los estudiantes y la llevamos a las aulas.',
+    'tm.lead': 'Qué hacemos: reunimos la evidencia sobre IA y aprendizaje, la ponemos al alcance de quienes deciden, probamos plataformas antes de que lleguen a los estudiantes y aprendemos de los programas que ya están en las aulas.',
     'br.rv': '¿Tienes una pregunta concreta, para tu contexto? Pregúntale al Conector de EvidencIA',
     'br.cx': '¿Quieres el panorama de lo que encontraron los ensayos? Mira la revisión sistemática viva',
     'rv.embed': 'Explora la revisión: filtra por tecnología, diseño, materia o nivel, y haz clic en un estudio para ver cómo se calculó su efecto.',
@@ -3557,7 +3559,8 @@ const I18N = {
     'know.eyebrow': 'Lo que sabemos hasta ahora',
     'know.title': 'La IA puede ayudar o dañar el aprendizaje. El diseño decide cuál.',
     'know.p1': 'En Turquía, estudiantes de secundaria con acceso libre a GPT-4 sacaron 17 % menos en un examen hecho sin la herramienta; una versión con salvaguardas eliminó el daño, pero no produjo ganancias. Cuando la guía viene incorporada, los resultados se vuelven positivos: universitarios de Chile a quienes se les explicó cómo usar la IA como tutor ganaron 0,22 desviaciones estándar (DE) en el examen final, y estudiantes de secundaria baja en Sierra Leona ganaron 0,26 DE en matemática con lecciones en el modo guiado de Gemini.',
-    'know.p2': 'En promedio, nuestro documento de referencia para el Informe sobre el Desarrollo Mundial 2026 encuentra que las herramientas adaptativas y con IA mejoran el aprendizaje en 0,125 DE en 14 ensayos aleatorios, y que, por ahora, los ensayos no muestran que la IA generativa supere al software adaptativo que vino antes.',
+    'know.p2': 'En promedio, <a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf" target="_blank" rel="noopener">nuestro documento de referencia para el Informe sobre el Desarrollo Mundial 2026</a> encuentra que las herramientas adaptativas y con IA mejoran el aprendizaje en 0,125 DE en 14 ensayos aleatorios, y que, por ahora, los ensayos no muestran que la IA generativa supere al software adaptativo que vino antes.',
+    'know.p3': 'Sobre esa revisión armamos la <a href="#evidencia">Revisión viva</a>, que suma los ensayos nuevos a medida que salen. Esto es lo que muestran hoy sus 36 estudios de IA generativa:',
     'know.chart.h': 'Efecto promedio en el aprendizaje, según el diseño (DE)',
     'know.g1': 'Chatbot general de uso libre, sin guía',
     'know.g2': 'Chatbot general con guía de uso',
@@ -3954,7 +3957,7 @@ const I18N = {
     'sw.abierta': 'General chatbot, no guidance',
     'sw.docentes': 'AI used by the teacher, not the student',
     'sw.hint': 'Tap a dot to see the study’s details.',
-    'tm.lead': 'What we do: we gather the evidence on AI and learning, put it within reach of decision-makers, test platforms before they reach students and take it into classrooms.',
+    'tm.lead': 'What we do: we gather the evidence on AI and learning, put it within reach of decision-makers, test platforms before they reach students and learn from programs already in classrooms.',
     'br.rv': 'Have a specific question for your context? Ask the EvidencIA Connector',
     'br.cx': 'Want the big picture of what the trials found? See the living systematic review',
     'rv.embed': 'Explore the review: filter by technology, design, subject or level, and click a study to see how its effect was computed.',
@@ -4056,7 +4059,8 @@ const I18N = {
     'know.eyebrow': 'What we know so far',
     'know.title': 'AI can help or harm learning. The design decides which.',
     'know.p1': 'In Turkey, high school students given unrestricted access to GPT-4 scored 17 percent lower on an exam taken without it; a version with guardrails removed the harm but produced no gain. When guidance is built in, results turn positive: university students in Chile told how to use AI as a tutor gained 0.22 standard deviations (SD) on the final exam, and lower secondary students in Sierra Leone gained 0.26 SD in math with lessons in Gemini’s guided mode.',
-    'know.p2': 'On average, our background paper for the World Development Report 2026 finds that adaptive and AI-enabled tools raise learning by 0.125 SD across 14 randomized trials, and that, so far, the trials do not show generative AI doing better than the adaptive software that came before it.',
+    'know.p2': 'On average, <a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf" target="_blank" rel="noopener">our background paper for the World Development Report 2026</a> finds that adaptive and AI-enabled tools raise learning by 0.125 SD across 14 randomized trials, and that, so far, the trials do not show generative AI doing better than the adaptive software that came before it.',
+    'know.p3': 'Building on that review, we created the <a href="#evidencia">Living review</a>, which adds new trials as they come out. This is what its 36 generative AI studies show today:',
     'know.chart.h': 'Average effect on learning, by design (SD)',
     'know.g1': 'General chatbot, free use, no guidance',
     'know.g2': 'General chatbot with guidance on how to use it',
@@ -4453,7 +4457,7 @@ const I18N = {
     'sw.abierta': 'Chatbot geral, sem orientações',
     'sw.docentes': 'IA usada pelo professor, não pelo aluno',
     'sw.hint': 'Toque um ponto para ver a ficha do estudo.',
-    'tm.lead': 'O que fazemos: reunimos a evidência sobre IA e aprendizagem, a colocamos ao alcance de quem decide, testamos plataformas antes que cheguem aos estudantes e a levamos às salas de aula.',
+    'tm.lead': 'O que fazemos: reunimos a evidência sobre IA e aprendizagem, a colocamos ao alcance de quem decide, testamos plataformas antes que cheguem aos estudantes e aprendemos com os programas que já estão nas salas de aula.',
     'br.rv': 'Tem uma pergunta concreta, para o seu contexto? Pergunte ao Conector da EvidencIA',
     'br.cx': 'Quer o panorama do que os ensaios encontraram? Veja a revisão sistemática viva',
     'rv.embed': 'Explore a revisão: filtre por tecnologia, desenho, matéria ou nível, e clique em um estudo para ver como seu efeito foi calculado.',
@@ -4555,7 +4559,8 @@ const I18N = {
     'know.eyebrow': 'O que sabemos até agora',
     'know.title': 'A IA pode ajudar ou prejudicar a aprendizagem. O desenho decide qual.',
     'know.p1': 'Na Turquia, estudantes do ensino médio com acesso livre ao GPT-4 tiraram notas 17 % menores em uma prova feita sem a ferramenta; uma versão com salvaguardas eliminou o dano, mas não trouxe ganhos. Quando a orientação vem incorporada, os resultados ficam positivos: universitários no Chile orientados a usar a IA como tutor ganharam 0,22 desvio padrão (DP) na prova final, e estudantes dos anos finais do fundamental em Serra Leoa ganharam 0,26 DP em matemática com aulas no modo guiado do Gemini.',
-    'know.p2': 'Em média, nosso documento de referência para o Relatório sobre o Desenvolvimento Mundial 2026 conclui que as ferramentas adaptativas e com IA melhoram a aprendizagem em 0,125 DP em 14 ensaios randomizados e que, até agora, os ensaios não mostram a IA generativa superando o software adaptativo que veio antes.',
+    'know.p2': 'Em média, <a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf" target="_blank" rel="noopener">nosso documento de referência para o Relatório sobre o Desenvolvimento Mundial 2026</a> conclui que as ferramentas adaptativas e com IA melhoram a aprendizagem em 0,125 DP em 14 ensaios randomizados e que, até agora, os ensaios não mostram a IA generativa superando o software adaptativo que veio antes.',
+    'know.p3': 'A partir dessa revisão, criamos a <a href="#evidencia">Revisão viva</a>, que soma os novos ensaios à medida que saem. Isto é o que mostram hoje os seus 36 estudos de IA generativa:',
     'know.chart.h': 'Efeito médio na aprendizagem, segundo o desenho (DP)',
     'know.g1': 'Chatbot geral de uso livre, sem orientação',
     'know.g2': 'Chatbot geral com guia de uso',
@@ -4952,7 +4957,7 @@ const I18N = {
     'sw.abierta': 'Chatbot généraliste, sans consignes',
     'sw.docentes': 'IA utilisée par l’enseignant, pas par l’élève',
     'sw.hint': 'Touchez un point pour voir la fiche de l’étude.',
-    'tm.lead': 'Ce que nous faisons : nous rassemblons les données probantes sur l’IA et l’apprentissage, les mettons à la portée de ceux qui décident, testons les plateformes avant qu’elles n’atteignent les élèves et les faisons entrer dans les classes.',
+    'tm.lead': 'Ce que nous faisons : nous rassemblons les données probantes sur l’IA et l’apprentissage, les mettons à la portée de ceux qui décident, testons les plateformes avant qu’elles n’atteignent les élèves et tirons des enseignements des programmes déjà présents dans les classes.',
     'br.rv': 'Une question précise, pour votre contexte ? Posez-la au Connecteur EvidencIA',
     'br.cx': 'Vous voulez la vue d’ensemble de ce qu’ont trouvé les essais ? Consultez la revue systématique vivante',
     'rv.embed': 'Explorez la revue : filtrez par technologie, conception, matière ou niveau, et cliquez sur une étude pour voir comment son effet a été calculé.',
@@ -5054,7 +5059,8 @@ const I18N = {
     'know.eyebrow': 'Ce que nous savons à ce jour',
     'know.title': 'L’IA peut aider ou nuire à l’apprentissage. La conception décide.',
     'know.p1': 'En Turquie, des lycéens ayant un accès libre à GPT-4 ont obtenu 17 % de moins à un examen passé sans l’outil ; une version avec garde-fous a supprimé le préjudice, sans produire de gain. Quand l’accompagnement est intégré, les résultats deviennent positifs : des étudiants au Chili à qui l’on a expliqué comment utiliser l’IA comme tuteur ont gagné 0,22 écart type (ET) à l’examen final, et des collégiens en Sierra Leone ont gagné 0,26 ET en mathématiques avec des leçons en mode guidé de Gemini.',
-    'know.p2': 'En moyenne, notre document de référence pour le Rapport sur le développement dans le monde 2026 constate que les outils adaptatifs et dotés d’IA améliorent l’apprentissage de 0,125 ET sur 14 essais randomisés et que, pour l’instant, les essais ne montrent pas que l’IA générative fasse mieux que les logiciels adaptatifs qui l’ont précédée.',
+    'know.p2': 'En moyenne, <a href="https://thedocs.worldbank.org/en/doc/2fba81cd6cd60d2f54532fc7062395fb-0050062026/original/Can-EdTech-Close-Learning-Gaps.pdf" target="_blank" rel="noopener">notre document de référence pour le Rapport sur le développement dans le monde 2026</a> constate que les outils adaptatifs et dotés d’IA améliorent l’apprentissage de 0,125 ET sur 14 essais randomisés et que, pour l’instant, les essais ne montrent pas que l’IA générative fasse mieux que les logiciels adaptatifs qui l’ont précédée.',
+    'know.p3': 'Sur la base de cette revue, nous avons créé la <a href="#evidencia">Revue vivante</a>, qui ajoute les nouveaux essais à mesure qu’ils paraissent. Voici ce que montrent aujourd’hui ses 36 études sur l’IA générative :',
     'know.chart.h': 'Effet moyen sur l’apprentissage, selon la conception (ET)',
     'know.g1': 'Chatbot généraliste en usage libre, sans guide',
     'know.g2': 'Chatbot généraliste avec guide d’utilisation',
