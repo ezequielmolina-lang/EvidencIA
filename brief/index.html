@@ -78,7 +78,9 @@ p{margin:0 0 14px}.nota{font-size:13.5px;line-height:1.5;color:var(--mute)}
 .tres h3{font:600 clamp(21px,2.3vw,26px)/1.25 var(--serif);margin:0;max-width:17em}.tres p{margin:0;max-width:38em}
 .tres.q li::before{color:var(--oro)}
 .tres h3 a{color:inherit;text-decoration:none}.tres h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-.mas{white-space:nowrap;font-weight:600}.mas::after{content:"\00a0\2193"}
+.mas{white-space:nowrap;font-weight:600}
+#harness{scroll-margin-top:84px}
+.dp{margin:0}.dp dt{font:600 20px/1.3 var(--serif);color:var(--ink);margin-top:16px}.dp dt:first-child{margin-top:0}.dp dd{margin:4px 0 0;font-size:15.5px;line-height:1.55}.mas::after{content:"\00a0\2193"}
 .guia p.gq{font-size:16px;margin-bottom:12px}.guia p.gq>a:first-child{color:var(--ink,inherit);font-weight:600;text-decoration:none}
 /* guía, mensajes de apoyo y filas que se abren */
 .guia{background:var(--tinte);padding:18px 20px;margin-top:clamp(36px,5vw,56px)}.guia p{margin:0 0 8px;font-size:14.5px;max-width:60em}.guia ol{margin:0 0 10px;padding-left:22px;font-size:16px}.guia li{margin-bottom:2px}
@@ -240,10 +242,14 @@ body{overflow-x:clip}
 <section id="m3"><div class="w">
   <div class="ap"><p class="rot">Main message 3 of 3</p><h2>In short experiments, tools built to give hints help, and general chatbots do not</h2>
   <p class="lead">A tool that gives hints instead of answers gains +0.26 SD in a short experiment, against +0.04 for a general chatbot. Over weeks in real courses, the trials cannot tell them apart yet.</p></div>
-  <div class="sup"><div><h3><i>3.1</i>Built to teach, or built to answer</h3>
-    <p>Every AI tool has two parts. The model is the intelligence, built by a large AI company. Around it sits everything else: the instructions it is given, what it knows about the curriculum and the student, and what it does when a student asks for the answer. Peps Mccrea and Jen Barker call that second part <a href="https://www.linkedin.com/posts/pepsmccrea_is-ai-good-for-learning-or-not-well-every-share-7535402716576153600-ZgCQ/" target="_blank" rel="noopener">the harness</a>. ChatGPT and a tutor such as Khanmigo can run on similar models; what differs is the harness, and that is the part a school or a ministry can judge.</p></div>
+  <div class="sup" id="harness"><div><h3><i>3.1</i>Every AI tool is a model plus a harness</h3>
+    <p>The model is the intelligence, built by a large AI company. On its own it knows nothing about the students. The harness is, in the words of Peps Mccrea and Jen Barker, “everything that sits around the model”: the instructions it is given, what it is shown about the curriculum and about each student, and what it does when a student asks for the answer. ChatGPT is a harness, and so is a tutor such as Khanmigo.</p>
+    <p>Two tools can run on the same model and teach very differently, as a taxi and a driving-school car can share an engine. A school or a ministry cannot change the model. It can judge the harness. <a href="https://snacks.pepsmccrea.com/p/ai-model-vs-harness" target="_blank" rel="noopener">Mccrea and Barker (2026), AI: Model Vs Harness</a></p></div>
+    <figure class="fig"><p class="ft">The two parts of any AI tool</p><dl class="dp"><dt>The model</dt><dd>The intelligence. Built by a large AI company, and the same model sits inside many tools. A school cannot change it.</dd><dt>The harness</dt><dd>Everything around the model: its instructions, what it is shown about the curriculum and the student, how its answers are checked, and what it does when a student asks for the answer. A school can judge it and test it.</dd></dl></figure></div>
+  <div class="sup"><div><h3><i>3.2</i>Built to teach, or built to answer</h3>
+    <p>The figure sorts the trials by their harness. Tools built to teach give hints and ask the student to reason. General chatbots, such as ChatGPT, answer whatever they are asked. In short experiments the first kind shows a gain and the second does not. Over weeks in real courses, the two cannot be told apart yet.</p></div>
     <figure class="fig"><p class="ft">Generative AI, by kind of tool and kind of study</p><p class="toca">Tap a row to see the trials</p><div class="rws" data-g="m3a"></div><p class="pie">Short experiment: a session set up by the researchers, usually one. Real course: the tool used in regular teaching over weeks.</p></figure></div>
-  <div class="sup"><div><h3><i>3.2</i>What "short experiment" means here</h3>
+  <div class="sup"><div><h3><i>3.3</i>What "short experiment" means here</h3>
     <p>Researchers recruit participants and set up a session, usually a single one, outside regular teaching. It can take place in a school or a university; papers often call it a lab experiment. In a field trial the tool is used inside real courses, usually for weeks.</p></div>
     <p class="cita" style="margin-top:0">Only 8 field trials tested a general chatbot, so in real courses the comparison is still open.</p></div>
   <p class="enrep">In the report: sections 6 and 10.</p>
@@ -263,7 +269,7 @@ body{overflow-x:clip}
   <div class="ap"><p class="rot">If you have to decide</p><h2>Three questions before adopting a tool</h2>
   <p class="lead">The evidence does not say buy or do not buy. It says what to ask.</p></div>
   <ol class="tres q">
-   <li><h3>Is it built to teach?</h3><p>A tutor that asks students to reason is not the same as a chatbot that answers. In short experiments the first kind reached the 60th place and the second the 52nd. What makes the difference is less the model than what is built around it, and that part you can see for yourself: ask for the answer, make the same mistake twice, and watch what the tool does. <a href="#m3">Main message 3</a></p></li>
+   <li><h3>Is it built to teach?</h3><p>A tutor that asks students to reason is not the same as a chatbot that answers. In short experiments the first kind reached the 60th place and the second the 52nd. What makes the difference is less the model than its <a href="#harness">harness</a>, what is built around it, and that part you can see for yourself: ask for the answer, make the same mistake twice, and watch what the tool does. <a href="#m3">Main message 3</a></p></li>
    <li><h3>Is there a trial that measured learning without the AI at hand, in a context like ours, and how large was it?</h3><p>Small studies and tests written by the researchers give the most encouraging numbers. Large trials find less, and external exams find the 52nd place. A trial with university students in another country says little about a primary school here. <a href="#m1">Main message 1</a> and <a href="#gaps">what we do not know yet</a></p></li>
    <li><h3>How much does it cost per student, and what does that buy?</h3><p>Count devices, connectivity, training and support, and compare with other ways of spending the same budget. Only 7 studies in the whole review report cost, so most of the time the answer has to come from the provider, in writing. Where the school already has good practice software, the AI on top of it added little. <a href="#m2">Main message 2</a></p></li>
   </ol>
@@ -292,7 +298,7 @@ body{overflow-x:clip}
   <div class="ap"><p class="rot">Test a platform</p><h2>EvidencIA Evals: testing a platform before any student uses it</h2>
   <p class="lead">Trials take years, and most platforms offered to a ministry have never had one. The ministry still has to decide.</p></div>
   <div class="dos"><div>
-    <p>EvidencIA Evals tests a learning platform before it reaches students: AI agents use it as students would, over many sessions, and a report in plain language shows what the platform did, with the screen behind every answer. It looks at the harness: what the tool does when a student is stuck, makes the same mistake twice or asks for the answer.</p>
+    <p>EvidencIA Evals tests a learning platform before it reaches students: AI agents use it as students would, over many sessions, and a report in plain language shows what the platform did, with the screen behind every answer. It looks at the <a href="#harness">harness</a>, everything built around the model: what the tool does when a student is stuck, makes the same mistake twice or asks for the answer.</p>
     <p>It does not measure how much students learn: only a trial with a test can do that. <a href="/#evals">See EvidencIA Evals</a></p>
   </div><img class="obj" style="max-width:260px" src="/img/fotos/evals-resumen-en.jpg" alt="The cover of the two-page summary of EvidencIA Evals." loading="lazy"></div>
 </div></section>

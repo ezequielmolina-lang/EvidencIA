@@ -78,7 +78,9 @@ p{margin:0 0 14px}.nota{font-size:13.5px;line-height:1.5;color:var(--mute)}
 .tres h3{font:600 clamp(21px,2.3vw,26px)/1.25 var(--serif);margin:0;max-width:17em}.tres p{margin:0;max-width:38em}
 .tres.q li::before{color:var(--oro)}
 .tres h3 a{color:inherit;text-decoration:none}.tres h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
-.mas{white-space:nowrap;font-weight:600}.mas::after{content:"\00a0\2193"}
+.mas{white-space:nowrap;font-weight:600}
+#harness{scroll-margin-top:84px}
+.dp{margin:0}.dp dt{font:600 20px/1.3 var(--serif);color:var(--ink);margin-top:16px}.dp dt:first-child{margin-top:0}.dp dd{margin:4px 0 0;font-size:15.5px;line-height:1.55}.mas::after{content:"\00a0\2193"}
 .guia p.gq{font-size:16px;margin-bottom:12px}.guia p.gq>a:first-child{color:var(--ink,inherit);font-weight:600;text-decoration:none}
 /* guía, mensajes de apoyo y filas que se abren */
 .guia{background:var(--tinte);padding:18px 20px;margin-top:clamp(36px,5vw,56px)}.guia p{margin:0 0 8px;font-size:14.5px;max-width:60em}.guia ol{margin:0 0 10px;padding-left:22px;font-size:16px}.guia li{margin-bottom:2px}
@@ -196,7 +198,7 @@ body{overflow-x:clip}
   <ol class="tres">
    <li><h3><a href="#m1">L’IA générative aide les élèves à apprendre, un peu</a></h3><p>Sur des tests passés sans l’IA, l’élève du milieu, sur 100, passe du 50e rang au rang 56, soit un gain de +0,15 écarts-types (ET). C’est un peu plus que ce qu’obtient un programme éducatif typique, et bien moins qu’avec un tuteur humain. <a class="mas" href="#m1">En savoir plus</a></p></li>
    <li><h3><a href="#m2">Par rapport à un cours habituel, l’IA aide. Ajoutée à un logiciel que l’école utilise déjà, elle apporte peu</a></h3><p>Quand les autres élèves suivaient seulement leurs cours habituels, le gain est de +0,13 ET. Quand les deux groupes utilisaient le même logiciel et qu’un seul avait sa fonction d’IA, il est de +0,08 ET, un gain qui pourrait être nul. <a class="mas" href="#m2">En savoir plus</a></p></li>
-   <li><h3><a href="#m3">Dans les expériences courtes, les outils conçus pour donner des indices aident, et les chatbots généralistes n’aident pas</a></h3><p>Un outil qui donne des indices au lieu des réponses apporte un gain de +0,26 ET dans une expérience courte. Un chatbot généraliste apporte +0,04 ET, un gain qui pourrait être nul. Sur plusieurs semaines, dans de vrais cours, les essais ne permettent pas encore de distinguer les deux. <a class="mas" href="#m3">En savoir plus</a></p></li>
+   <li><h3><a href="#m3">Dans les expériences courtes, les outils conçus pour donner des indices aident, les chatbots généralistes non</a></h3><p>Un outil qui donne des indices au lieu des réponses apporte un gain de +0,26 ET dans une expérience courte. Un chatbot généraliste apporte +0,04 ET, un gain qui pourrait être nul. Sur plusieurs semaines, dans de vrais cours, les essais ne permettent pas encore de distinguer les deux. <a class="mas" href="#m3">En savoir plus</a></p></li>
   </ol>
   <div class="guia"><p class="rot">Ce que nous ne savons pas encore</p>
    <p class="gq"><a href="#gaps">Presque aucune donnée sur les jeunes enfants, sur la durée des apprentissages ou sur le coût</a>. Seuls 2 des 50 essais incluent des enfants d’âge primaire, seuls 8 résultats de toute la revue ont été mesurés plusieurs semaines après la fin du programme, et seules 7 études indiquent ce qu’il a coûté. <a class="mas" href="#gaps">En savoir plus</a></p>
@@ -238,15 +240,19 @@ body{overflow-x:clip}
 </div></section>
 
 <section id="m3"><div class="w">
-  <div class="ap"><p class="rot">Message principal 3 sur 3</p><h2>Dans les expériences courtes, les outils conçus pour donner des indices aident, et les chatbots généralistes n’aident pas</h2>
-  <p class="lead">Un outil qui donne des indices au lieu des réponses apporte un gain de +0,26 ET dans une expérience courte, contre +0,04 pour un chatbot généraliste. Sur plusieurs semaines, dans de vrais cours, les essais ne permettent pas encore de les départager.</p></div>
-  <div class="sup"><div><h3><i>3.1</i>Conçu pour enseigner, ou conçu pour répondre</h3>
-    <p>Tout outil d’IA comporte deux parties. Le modèle est l’intelligence, construite par une grande entreprise d’IA. Autour de lui se trouve tout le reste&nbsp;: les instructions qu’on lui donne, ce qu’il sait du programme et de l’élève, et ce qu’il fait quand un élève demande la réponse. Peps Mccrea et Jen Barker appellent cette seconde partie <a href="https://www.linkedin.com/posts/pepsmccrea_is-ai-good-for-learning-or-not-well-every-share-7535402716576153600-ZgCQ/" target="_blank" rel="noopener">le harnais</a>. ChatGPT et un tuteur comme Khanmigo peuvent fonctionner sur des modèles similaires&nbsp;; ce qui diffère, c’est le harnais, et c’est la partie qu’une école ou un ministère peut juger.</p></div>
-    <figure class="fig"><p class="ft">L’IA générative, selon le type d’outil et le type d’étude</p><p class="toca">Touchez une ligne pour voir les essais</p><div class="rws" data-g="m3a"></div><p class="pie">Expérience courte&nbsp;: une séance organisée par les chercheurs, généralement une seule. Vrai cours&nbsp;: l’outil est utilisé dans l’enseignement habituel pendant plusieurs semaines.</p></figure></div>
-  <div class="sup"><div><h3><i>3.2</i>Ce que signifie ici «&nbsp;expérience courte&nbsp;»</h3>
-    <p>Les chercheurs recrutent des participants et organisent une séance, généralement une seule, en dehors de l’enseignement habituel. Elle peut avoir lieu dans une école ou une université&nbsp;; les articles parlent souvent d’expérience en laboratoire. Dans un essai de terrain, l’outil est utilisé dans de vrais cours, généralement pendant plusieurs semaines.</p></div>
-    <p class="cita" style="margin-top:0">Seuls 8 essais de terrain ont testé un chatbot généraliste. Dans les vrais cours, la comparaison reste donc ouverte.</p></div>
-  <p class="enrep">Dans la note&nbsp;: sections 6 et 10.</p>
+  <div class="ap"><p class="rot">Message principal 3 sur 3</p><h2>Dans les expériences courtes, les outils conçus pour donner des indices aident, les chatbots généralistes non</h2>
+  <p class="lead">Un outil qui donne des indices plutôt que des réponses obtient un gain de +0,26 ET dans une expérience courte, contre +0,04 pour un chatbot généraliste. Sur plusieurs semaines, dans des cours réels, les essais ne permettent pas encore de les départager.</p></div>
+  <div class="sup" id="harness"><div><h3><i>3.1</i>Chaque outil d’IA associe un modèle et un harnais (harness)</h3>
+    <p>Le modèle, c’est l’intelligence. Il est construit par une grande entreprise d’IA. Seul, il ne sait rien des élèves. Le harnais, selon les mots de Peps Mccrea et Jen Barker, c’est « tout ce qui entoure le modèle » : les instructions qu’on lui donne, ce qu’on lui montre du programme et de chaque élève, et ce qu’il fait quand un élève demande la réponse. ChatGPT est un harnais, tout comme un tuteur tel que Khanmigo.</p>
+    <p>Deux outils peuvent fonctionner avec le même modèle et enseigner de façon très différente, comme un taxi et une voiture d’auto-école peuvent avoir le même moteur. Une école ou un ministère ne peut pas changer le modèle. Il peut évaluer le harnais. <a href="https://snacks.pepsmccrea.com/p/ai-model-vs-harness" target="_blank" rel="noopener">Mccrea et Barker (2026), AI: Model Vs Harness</a></p></div>
+    <figure class="fig"><p class="ft">Les deux parties de tout outil d’IA</p><dl class="dp"><dt>Le modèle</dt><dd>L’intelligence. Il est construit par une grande entreprise d’IA, et le même modèle se trouve dans de nombreux outils. Une école ne peut pas le changer.</dd><dt>Le harnais</dt><dd>Tout ce qui entoure le modèle : ses instructions, ce qu’on lui montre du programme et de l’élève, la façon dont ses réponses sont vérifiées, et ce qu’il fait quand un élève demande la réponse. Une école peut l’évaluer et le tester.</dd></dl></figure></div>
+  <div class="sup"><div><h3><i>3.2</i>Conçus pour enseigner ou conçus pour répondre</h3>
+    <p>La figure classe les essais selon leur harnais. Les outils conçus pour enseigner donnent des indices et demandent à l’élève de raisonner. Les chatbots généralistes, comme ChatGPT, répondent à tout ce qu’on leur demande. Dans les expériences courtes, les premiers montrent un gain et les seconds non. Sur plusieurs semaines, dans des cours réels, on ne peut pas encore les distinguer.</p></div>
+    <figure class="fig"><p class="ft">L’IA générative, selon le type d’outil et le type d’étude</p><p class="toca">Touchez une ligne pour voir les essais</p><div class="rws" data-g="m3a"></div><p class="pie">Expérience courte : une séance organisée par les chercheurs, généralement une seule. Cours réel : l’outil est utilisé dans l’enseignement habituel pendant plusieurs semaines.</p></figure></div>
+  <div class="sup"><div><h3><i>3.3</i>Ce que signifie ici « expérience courte »</h3>
+    <p>Les chercheurs recrutent des participants et organisent une séance, généralement une seule, en dehors de l’enseignement habituel. Elle peut avoir lieu dans une école ou une université ; les articles parlent souvent d’expérience en laboratoire. Dans un essai de terrain, l’outil est utilisé dans des cours réels, généralement pendant plusieurs semaines.</p></div>
+    <p class="cita" style="margin-top:0">Seuls 8 essais de terrain ont testé un chatbot généraliste. Dans les cours réels, la comparaison reste donc ouverte.</p></div>
+  <p class="enrep">Dans la note : sections 6 et 10.</p>
 </div></section>
 
 <section id="gaps"><div class="w">
@@ -261,13 +267,13 @@ body{overflow-x:clip}
 
 <section id="decide"><div class="w">
   <div class="ap"><p class="rot">Si vous devez décider</p><h2>Trois questions avant d’adopter un outil</h2>
-  <p class="lead">Les résultats ne disent pas s’il faut acheter ou non. Ils disent quelles questions poser.</p></div>
+  <p class="lead">Les études ne disent pas s’il faut acheter ou non. Elles disent quelles questions poser.</p></div>
   <ol class="tres q">
-   <li><h3>Est-il conçu pour enseigner ?</h3><p>Un tuteur qui demande aux élèves de raisonner n’est pas la même chose qu’un chatbot qui répond. Dans les expériences courtes, le premier a atteint le rang 60 et le second le rang 52. Ce qui fait la différence, c’est moins le modèle que ce qui est construit autour, et cette partie, vous pouvez la vérifier vous-même : demandez la réponse, faites deux fois la même erreur, et observez ce que fait l’outil. <a href="#m3">Message principal 3</a></p></li>
-   <li><h3>Existe-t-il un essai qui a mesuré l’apprentissage sans l’IA à portée de main, dans un contexte comme le nôtre, et de quelle taille était-il ?</h3><p>Les petites études et les tests conçus par les chercheurs donnent les chiffres les plus encourageants. Les grands essais trouvent moins, et les examens externes situent l’élève au rang 52. Un essai mené auprès d’étudiants d’université dans un autre pays dit peu de chose sur une école primaire d’ici. <a href="#m1">Message principal 1</a> et <a href="#gaps">ce que nous ne savons pas encore</a></p></li>
-   <li><h3>Combien coûte-t-il par élève, et qu’obtient-on pour ce prix ?</h3><p>Comptez les appareils, la connexion, la formation et l’assistance, et comparez avec d’autres façons de dépenser le même budget. Seules 7 études de toute la revue indiquent un coût : la plupart du temps, la réponse doit donc venir du fournisseur, par écrit. Là où l’école dispose déjà d’un bon logiciel d’entraînement, l’IA ajoutée par-dessus a apporté peu. <a href="#m2">Message principal 2</a></p></li>
+   <li><h3>L’outil est-il conçu pour enseigner ?</h3><p>Un tuteur qui demande aux élèves de raisonner n’est pas la même chose qu’un chatbot qui répond. Dans les expériences courtes, le premier type a atteint le rang 60 et le second le rang 52. Ce qui fait la différence, c’est moins le modèle que son <a href="#harness">harnais (harness)</a>, ce qui est construit autour de lui. Et cette partie, vous pouvez la vérifier vous-même : demandez la réponse, faites deux fois la même erreur, et observez ce que fait l’outil. <a href="#m3">Message principal 3</a></p></li>
+   <li><h3>Existe-t-il un essai qui a mesuré l’apprentissage sans l’IA à portée de main, dans un contexte comme le nôtre, et quelle était sa taille ?</h3><p>Les petites études et les tests conçus par les chercheurs donnent les chiffres les plus encourageants. Les grands essais trouvent moins, et les examens externes aboutissent au rang 52. Un essai mené auprès d’étudiants universitaires dans un autre pays dit peu de chose d’une école primaire d’ici. <a href="#m1">Message principal 1</a> et <a href="#gaps">ce que nous ne savons pas encore</a></p></li>
+   <li><h3>Combien coûte-t-il par élève, et qu’obtient-on pour ce prix ?</h3><p>Comptez les appareils, la connexion, la formation et l’accompagnement, et comparez avec d’autres façons de dépenser le même budget. Seules 7 études de toute la revue indiquent un coût. La plupart du temps, la réponse doit donc venir du fournisseur, par écrit. Là où l’école dispose déjà d’un bon logiciel d’entraînement, l’IA ajoutée par-dessus a apporté peu. <a href="#m2">Message principal 2</a></p></li>
   </ol>
-  <p class="cita" style="max-width:30em">Là où un essai n’est pas possible, vérifier ce que fait réellement une plateforme vaut mieux que se fier à ce qu’elle promet. <a href="#ask" style="font-weight:400;font-size:.8em;white-space:nowrap">Comment vérifier</a></p>
+  <p class="cita" style="max-width:30em">Lorsqu’un essai n’est pas possible, mieux vaut vérifier ce que fait réellement une plateforme que se fier à ce qu’elle promet. <a href="#ask" style="font-weight:400;font-size:.8em;white-space:nowrap">Comment vérifier</a></p>
 </div></section>
 
 <section id="sentence"><div class="w">
@@ -283,18 +289,18 @@ body{overflow-x:clip}
 
 <section id="ask"><div class="w">
   <div class="ap"><p class="rot">Interroger les données probantes</p><h2>Le connecteur EvidencIA : ces données probantes dans votre assistant d’IA</h2>
-  <p class="lead">Une extension gratuite pour des assistants comme Claude et ChatGPT. Une fois l’extension activée, l’assistant consulte la base de données EvidencIA avant de répondre. Il montre aussi les études sur lesquelles repose chaque affirmation.</p></div>
+  <p class="lead">Un module gratuit pour des assistants comme Claude et ChatGPT. Une fois le module activé, l’assistant consulte la base de données EvidencIA avant de répondre, et montre les études qui appuient chaque affirmation.</p></div>
   <div class="dos"><div>
-    <ul class="pq" id="pq"><li><span>Existe-t-il un essai randomisé qui montre que les tuteurs d’IA fonctionnent à grande échelle, avec plus de 10 000 élèves ?</span></li><li><span>Les tuteurs d’IA fonctionnent-ils en mathématiques dans l’enseignement secondaire ?</span></li><li><span>Vaut-il mieux prendre des notes à la main ou sur un ordinateur portable ?</span></li><li><span>Quels pays exigent ou recommandent que les écoles évaluent les outils d’IA avant de les utiliser ?</span></li></ul>
-    <p>La base de données contient 1 923 documents sur l’IA et l’apprentissage. Elle est gratuite et ne demande aucun compte. <a href="https://mcp.redevidencia.org" target="_blank" rel="noopener">Activez le connecteur sur mcp.redevidencia.org</a></p>
-  </div><img class="obj" src="/img/fotos/conector-fr.jpg" alt="Une réponse d’un assistant d’IA avec le connecteur EvidencIA activé, qui cite les études sur lesquelles elle repose." loading="lazy"></div>
+    <ul class="pq" id="pq"><li><span>Existe-t-il un essai randomisé qui montre que les tuteurs d’IA fonctionnent à grande échelle, avec plus de 10 000 élèves ?</span></li><li><span>Les tuteurs d’IA fonctionnent-ils en mathématiques dans le secondaire ?</span></li><li><span>Vaut-il mieux prendre des notes à la main ou sur un ordinateur portable ?</span></li><li><span>Quels pays exigent ou recommandent que les écoles vérifient les outils d’IA avant de les utiliser ?</span></li></ul>
+    <p>La base de données compte 1 923 documents sur l’IA et l’apprentissage. Elle est gratuite et ne demande aucun compte. <a href="https://mcp.redevidencia.org" target="_blank" rel="noopener">Activez le connecteur sur mcp.redevidencia.org</a></p>
+  </div><img class="obj" src="/img/fotos/conector-fr.jpg" alt="Une réponse d’un assistant d’IA avec le connecteur EvidencIA activé, qui cite les études sur lesquelles elle s’appuie." loading="lazy"></div>
 
-  <div class="ap"><p class="rot">Tester une plateforme</p><h2>EvidencIA Evals : tester une plateforme avant qu’un élève ne l’utilise</h2>
+  <div class="ap"><p class="rot">Tester une plateforme</p><h2>EvidencIA Evals : tester une plateforme avant qu’un élève l’utilise</h2>
   <p class="lead">Les essais prennent des années, et la plupart des plateformes proposées à un ministère n’en ont jamais fait l’objet. Le ministère doit pourtant décider.</p></div>
   <div class="dos"><div>
-    <p>EvidencIA Evals teste une plateforme d’apprentissage avant qu’elle n’arrive aux élèves. Des agents d’IA l’utilisent comme le feraient des élèves, sur de nombreuses séances. Une note en langage clair montre ensuite ce que la plateforme a fait, avec l’écran sur lequel s’appuie chaque réponse. L’évaluation porte sur l’encadrement du modèle : ce que fait l’outil quand un élève est bloqué, refait deux fois la même erreur ou demande la réponse.</p>
-    <p>EvidencIA Evals ne mesure pas combien les élèves apprennent : seul un essai avec un test peut le faire. <a href="/#evals">Découvrir EvidencIA Evals</a></p>
-  </div><img class="obj" style="max-width:260px" src="/img/fotos/evals-resumen-en.jpg" alt="La couverture du résumé de deux pages d’EvidencIA Evals." loading="lazy"></div>
+    <p>EvidencIA Evals teste une plateforme d’apprentissage avant qu’elle n’arrive aux élèves. Des agents d’IA l’utilisent comme le feraient des élèves, sur de nombreuses séances. Une note en langage simple montre ensuite ce que la plateforme a fait, avec l’écran sur lequel repose chaque réponse. EvidencIA Evals examine le <a href="#harness">harnais (harness)</a>, c’est-à-dire tout ce qui est construit autour du modèle : ce que fait l’outil quand un élève est bloqué, refait la même erreur ou demande la réponse.</p>
+    <p>Il ne mesure pas dans quelle mesure les élèves apprennent : seul un essai avec un test peut le faire. <a href="/#evals">Découvrir EvidencIA Evals</a></p>
+  </div><img class="obj" style="max-width:260px" src="/img/fotos/evals-resumen-en.jpg" alt="La couverture de la synthèse de deux pages d’EvidencIA Evals." loading="lazy"></div>
 </div></section>
 
 <section id="download"><div class="w">
