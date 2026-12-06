@@ -10,7 +10,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=Inter:wght@400..700&display=swap">
 <style>
-/* Cuarta versión (6-dic-2026): la edición web del informe. Ezequiel, sobre las anteriores: «es como cualquier artifact
+/* Quinta versión (6-dic-2026). Sobre la cuarta, Ezequiel: se ve mejor, pero de la del afiche extrañó «que tengas que elegir
+   una y después te diga cuál era», y a las dos les faltaba texto y foco: «son muchas cosas, resultados, casi sin texto... no
+   te ayuda a enfocarte en alguna recomendación o en los grandes hallazgos». Por eso, después de la portada, el orden es:
+   una pregunta con cinco respuestas para elegir; tres cosas para llevarse, en palabras; tres preguntas antes de adoptar
+   una herramienta (las del informe, sección 11); y recién después la evidencia, hallazgo por hallazgo, y la oración editable.
+   Lo que sigue describe la base gráfica, que viene de la cuarta: la edición web del informe. Ezequiel, sobre las anteriores: «es como cualquier artifact
    cuando le pides a Claude... no tiene un componente de diseño, y la gente se da cuenta»; sobre el afiche: «quiero la
    versión elegante de esto... es un poco de contaminación de pantalla»; y: «incluso el informe que tenemos tiene otro
    estilo», «mira los briefs de Anthropic». Lo que se aprendió mirándolos: son sobrios, y su componente de diseño es UNA
@@ -28,7 +33,7 @@
 body{margin:0;background:#fff;color:var(--body);font:400 17px/1.62 var(--sans);-webkit-text-size-adjust:100%}
 .w{max-width:1120px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
 a{color:var(--az);text-underline-offset:3px}
-section[id]{scroll-margin-top:72px}
+section[id],.ap[id]{scroll-margin-top:72px}
 button{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--az);outline-offset:2px}
 /* barra */
 .barra{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
@@ -48,6 +53,23 @@ p{margin:0 0 14px}.nota{font-size:13.5px;line-height:1.5;color:var(--mute)}
 .dos>*,.osent>*,.baj>*{min-width:0}
 .dos{display:grid;grid-template-columns:1fr;gap:26px 48px;align-items:start}@media(min-width:900px){.dos{grid-template-columns:1fr 1fr}}
 .cita{border-top:3px solid var(--oro);padding-top:10px;margin:22px 0 4px;font:600 clamp(19px,2vw,22px)/1.32 var(--serif);color:var(--ink);max-width:22em}
+/* la pregunta: hay que elegir una, y la página dice cuál era */
+.ops{display:grid;grid-template-columns:1fr;gap:10px}@media(min-width:760px){.ops{grid-template-columns:repeat(5,1fr)}}
+.op{display:grid;grid-template-columns:86px 1fr;gap:4px 14px;align-items:center;text-align:left;border:1px solid #C9CFDA;border-radius:4px;background:#fff;padding:14px 16px;cursor:pointer;transition:border-color .15s,background .25s,opacity .25s}
+@media(min-width:760px){.op{grid-template-columns:1fr;align-items:start;padding:18px 16px 16px}}
+.op b{font:500 clamp(30px,3.4vw,42px)/1 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums}.op span{font-size:14px;line-height:1.4}.op em{font:700 11px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;font-style:normal;grid-column:1/-1;min-height:11px}
+.op:hover:not(:disabled){border-color:var(--navy)}.op:disabled{cursor:default}
+.op.no{opacity:.45}.op.ok{background:var(--az);border-color:var(--az);color:#fff}.op.ok b{color:#fff}.op.mal{border-color:var(--oro);box-shadow:inset 0 0 0 1px var(--oro)}.op.mal em{color:var(--oro)}
+.resp{margin-top:26px}
+.fila{position:relative;display:flex;gap:1px;height:30px;margin:34px 0 26px}.fila i{flex:1;min-width:0;background:#DDE3EC}.fila i.g{background:#93AEEF}.fila i.m{background:transparent;box-shadow:inset 0 0 0 2px var(--ink)}.fila i.r{background:var(--az);transform:scaleY(1.35)}.fila i.y{background:var(--oro)}
+.fila span{position:absolute;top:-22px;transform:translateX(-50%);font:700 12px/1 var(--sans);white-space:nowrap;color:var(--ink)}.fila span.r{color:var(--az)}.fila span.y{top:auto;bottom:-20px;color:var(--oro)}
+/* lo que hay que recordar y qué preguntar: texto primero */
+.tres{list-style:none;margin:0;padding:0;counter-reset:n}
+.tres li{counter-increment:n;display:grid;grid-template-columns:1fr;gap:4px 28px;border-top:1px solid var(--line);padding:22px 0}.tres li:first-child{border-top:0;padding-top:8px}
+@media(min-width:760px){.tres li{grid-template-columns:64px minmax(0,5fr) minmax(0,6fr)}}
+.tres li::before{content:counter(n);font:500 clamp(34px,4vw,48px)/1 var(--serif);color:var(--az)}
+.tres h3{font:600 clamp(21px,2.3vw,26px)/1.25 var(--serif);margin:0;max-width:17em}.tres p{margin:0;max-width:38em}
+.tres.q li::before{color:var(--oro)}
 /* portada */
 .hero{padding-top:clamp(28px,5vw,60px)}
 .chip{display:inline-block;background:var(--az);color:#fff;font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;margin-bottom:22px}
@@ -113,7 +135,7 @@ footer{margin-top:clamp(48px,7vw,84px);border-top:1px solid var(--line);padding-
 </head>
 <body>
 <div class="barra"><div class="w"><a class="marca" href="/"><svg viewBox="0 0 130 60" width="46" height="22" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#111827" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#B8842B" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a>
-<nav id="nv"><a href="#sentence">The answer</a><a href="#findings">Findings</a><a href="#gaps">Gaps</a><a href="#ask">Ask</a><a class="bt" href="#download">Read in PDF</a></nav></div></div>
+<nav id="nv"><a href="#short">The short version</a><a href="#decide">If you decide</a><a href="#findings">The evidence</a><a href="#sentence">Your case</a><a class="bt" href="#download">Read in PDF</a></nav></div></div>
 
 <header class="hero"><div class="w">
   <div class="chip">EvidencIA brief · Draft · December 2026</div>
@@ -123,18 +145,37 @@ footer{margin-top:clamp(48px,7vw,84px);border-top:1px solid var(--line);padding-
   <div class="lam" role="img" aria-label="The cover of the brief resting on a sheet of graph paper with one hundred tally marks, one for each student; the fiftieth and the fifty-sixth are marked."><div class="papel"><svg id="arte" viewBox="0 0 1000 200"></svg></div><div class="tapa"><img src="cover-en.jpg" alt="" width="909" height="1287"></div></div>
 </div></header>
 
-<section id="sentence"><div class="w">
-  <div class="ap"><p class="rot">The answer, in one sentence</p></div>
-  <div class="osent">
-    <div><p class="s" id="s" aria-live="polite"></p>
-      <div class="cf" id="cf"></div></div>
-    <form class="cam" id="cam" onsubmit="return false"><p>Change the sentence here, or click any underlined phrase.</p></form>
-  </div>
-  <figure class="fig" style="margin-top:26px"><p class="ft" id="swt"></p><svg id="sw" role="img" aria-label="Each dot is one result from a trial, placed by where the middle student ends up among 100"></svg><p class="pie" id="fi">Each dot is one result from a trial; larger dots are more precise. Blue dots are the ones the sentence describes. Click a dot to open the trial.</p></figure>
+<section id="question"><div class="w">
+  <div class="ap"><p class="rot">Before you read on, one question</p><h2>Where does the student in the middle end up?</h2>
+  <p class="lead">Line up 100 students from the lowest test score to the highest. The one in the middle stands in the 50th place. The class then uses generative AI, and everyone takes the test again without it. Choose one.</p></div>
+  <div class="ops" id="ops"></div>
+  <div class="resp" id="resp" hidden><div class="fila" id="fila" aria-hidden="true"></div>
+   <div class="dos"><p class="cita" id="rq" style="margin-top:0"></p><div><p>That is 6 places up, out of 100: a real gain, and a modest one. The trials do not pin it down exactly; it most likely lies between the 53rd and the 58th place. A typical education programme moves the same student to about the 54th, and one-to-one tutoring by a person to the 66th.</p><p class="nota">Average of 50 randomized trials of generative AI. Every one tested its students afterwards, without the AI.</p></div></div></div>
 </div></section>
 
+<section id="short"><div class="w">
+  <div class="ap"><p class="rot">The short version</p><h2>Three things to take away</h2></div>
+  <ol class="tres">
+   <li><h3>AI helps students learn, a little.</h3><p>On tests taken without the AI, the student in the middle of 100 moves up 6 places, from the 50th to the 56th. That is somewhat more than a typical education programme achieves and far less than a human tutor. It is a real gain. It is not a shortcut.</p></li>
+   <li><h3>How much depends on the tool, and on what it replaces.</h3><p>A chatbot that hands over the answer and a tutor that gives hints are both called AI, and they do not teach the same. Tools built to teach did better in short experiments. Added to software a school already uses, AI changed little. And on external exams, not written by the researchers, the gain almost disappears.</p></li>
+   <li><h3>Where most students are, nobody has tested it.</h3><p>Only 2 of the 50 trials include children of primary-school age. Almost none measured whether the learning was still there weeks later, and few report what the programme cost. 12 of the 50 were run in a low- or middle-income country.</p></li>
+  </ol>
+</div></section>
+
+<section id="decide"><div class="w">
+  <div class="ap"><p class="rot">If you have to decide</p><h2>Three questions before adopting a tool</h2>
+  <p class="lead">The evidence does not say buy or do not buy. It says what to ask.</p></div>
+  <ol class="tres q">
+   <li><h3>Is it built to teach?</h3><p>A tutor that asks students to reason is not the same as a chatbot that answers. In short experiments the first kind reached the 60th place and the second the 52nd. What makes the difference is less the model than what is built around it, and that part you can see for yourself: ask for the answer, make the same mistake twice, and watch what the tool does. <a href="#f3">Finding 3</a></p></li>
+   <li><h3>Is there a trial that measured learning without the AI at hand, in a context like ours, and how large was it?</h3><p>Small studies and tests written by the researchers give the most encouraging numbers. Large trials find less, and external exams find the 52nd place. A trial with university students in another country says little about a primary school here. <a href="#f1">Finding 1</a> and <a href="#gaps">finding 4</a></p></li>
+   <li><h3>How much does it cost per student, and what does that buy?</h3><p>Count devices, connectivity, training and support, and compare with other ways of spending the same budget. Only 7 studies in the whole review report cost, so most of the time the answer has to come from the provider, in writing. Where the school already has good practice software, the AI on top of it added little. <a href="#f2">Finding 2</a></p></li>
+  </ol>
+  <p class="cita" style="max-width:30em">Where a trial is not possible, checking what a platform actually does is better than relying on what it promises. <a href="#ask" style="font-weight:400;font-size:.8em;white-space:nowrap">How to check</a></p>
+</div></section>
+
+
 <section id="findings"><div class="w">
-  <div class="ap"><p class="rot">Finding 1 of 4</p><h2>A modest gain on average, and smaller in large trials</h2>
+  <div class="ap" id="f1"><p class="rot">The evidence · Finding 1 of 4</p><h2>A modest gain on average, and smaller in large trials</h2>
   <p class="lead">With generative AI, the student in the middle of 100 moves from the 50th place to the 56th. A typical education programme reaches about the 54th.</p></div>
   <div class="dos"><div>
     <p>That is the average of 50 randomized trials. It is about the same as the adaptive software that came before ChatGPT (57th, 19 trials) and well short of what one-to-one tutoring by a person achieves in trials (66th).</p>
@@ -142,7 +183,7 @@ footer{margin-top:clamp(48px,7vw,84px);border-top:1px solid var(--line);padding-
     <p class="cita">Large trials tend to find less. Of the eight trials with the smallest margin of error, 6 land below the average.</p>
   </div><figure class="fig"><p class="ft">Where the student in the middle ends up, among 100</p><div class="rws" data-h="h1"></div><div class="rws" data-h="h1b" style="margin-top:14px"></div><p class="pie">The dot is the average; the line is the range where the true figure most likely lies. The dashed line is the 50th place: no change.</p></figure></div>
 
-  <div class="ap"><p class="rot">Finding 2 of 4</p><h2>What the AI is compared with changes the answer</h2>
+  <div class="ap" id="f2"><p class="rot">The evidence · Finding 2 of 4</p><h2>What the AI is compared with changes the answer</h2>
   <p class="lead">Against regular classes, the 55th place. Against the same software without its AI feature, the 53rd, a gain that could be nil.</p></div>
   <div class="dos"><div>
     <p>A trial compares students who got the AI with students who did something else, and that something else differs from trial to trial. The comparison with the same software rests largely on one trial with adults: without it, the 51st place. The trials were not designed to detect differences this small, so hold this reading with care.</p>
@@ -150,7 +191,7 @@ footer{margin-top:clamp(48px,7vw,84px);border-top:1px solid var(--line);padding-
     <p class="cita">Generative AI has not yet shown that it does better than the adaptive software it joins or replaces.</p>
   </div><figure class="fig"><p class="ft">Generative AI, by what the other group did</p><div class="rws" data-h="h2"></div><p class="pie">Each row averages different trials, so the rows describe a pattern and do not prove what causes it.</p></figure></div>
 
-  <div class="ap"><p class="rot">Finding 3 of 4</p><h2>Tools built to teach do better in short experiments</h2>
+  <div class="ap" id="f3"><p class="rot">The evidence · Finding 3 of 4</p><h2>Tools built to teach do better in short experiments</h2>
   <p class="lead">A tool that gives hints instead of answers reaches the 60th place in a short experiment, against the 52nd for a general chatbot. Over weeks in real courses, the trials cannot tell them apart yet.</p></div>
   <div class="dos"><div>
     <p>Every AI tool has two parts. The model is the intelligence, built by a large AI company. Around it sits everything else: the instructions it is given, what it knows about the curriculum and the student, and what it does when a student asks for the answer. Peps Mccrea and Jen Barker call that second part <a href="https://www.linkedin.com/posts/pepsmccrea_is-ai-good-for-learning-or-not-well-every-share-7535402716576153600-ZgCQ/" target="_blank" rel="noopener">the harness</a>. ChatGPT and a tutor such as Khanmigo can run on similar models; what differs is the harness, and that is the part a school or a ministry can judge.</p>
@@ -159,13 +200,24 @@ footer{margin-top:clamp(48px,7vw,84px);border-top:1px solid var(--line);padding-
 </div></section>
 
 <section id="gaps"><div class="w">
-  <div class="ap"><p class="rot">Finding 4 of 4</p><h2>Little evidence on primary school, lasting learning and cost</h2>
+  <div class="ap"><p class="rot">The evidence · Finding 4 of 4</p><h2>Little evidence on primary school, lasting learning and cost</h2>
   <p class="lead">Only 2 of the 50 trials include children of primary-school age, and in neither did they use AI to learn to read or count.</p></div>
   <div class="dos"><div>
     <p>In one of those two trials the AI advised human tutors, not children; the other is a small experiment in which beginners aged 10 to 17 learned to code. What we know about early reading and mathematics comes from earlier adaptive software.</p>
     <p>In the whole review, only 8 results were measured weeks after the programme ended, and only 7 studies report what the programme cost. 12 of the 50 trials were run in a low- or middle-income country.</p>
     <p class="cita">A zero is not bad news about AI. It means nobody has run the trial.</p>
   </div><figure class="fig"><p class="ft">Where the 50 trials were run, and with whom</p><table class="t" id="gm"></table><p class="pie">A trial that spans two levels is counted in both. Sections 7, 9 and 11 of the brief cover what is known for primary school and for students without connectivity.</p></figure></div>
+</div></section>
+
+<section id="sentence"><div class="w">
+  <div class="ap"><p class="rot">Check it for your case</p><h2>Write the sentence that fits your case</h2>
+  <p class="lead">Change who used the AI, which kind of tool, what it was compared with and how it was tested. The sentence finishes itself with what the trials found, or says that nobody has run that trial.</p></div>
+  <div class="osent">
+    <div><p class="s" id="s" aria-live="polite"></p>
+      <div class="cf" id="cf"></div></div>
+    <form class="cam" id="cam" onsubmit="return false"><p>Change the sentence here, or click any underlined phrase.</p></form>
+  </div>
+  <figure class="fig" style="margin-top:26px"><p class="ft" id="swt"></p><svg id="sw" role="img" aria-label="Each dot is one result from a trial, placed by where the middle student ends up among 100"></svg><p class="pie" id="fi">Each dot is one result from a trial; larger dots are more precise. Blue dots are the ones the sentence describes. Click a dot to open the trial.</p></figure>
 </div></section>
 
 <section id="ask"><div class="w">
@@ -214,6 +266,15 @@ function pool(v){if(v.length<2)return null;const w=v.map(f=>1/(f.e*f.e)),sw=w.re
  const a=pos[50],b=pos[D.gen];h+='<path d="M'+a+" 44 Q"+((a+b)/2)+" 6 "+b+' 44" stroke="#1D4ED8" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M'+(b-9)+" 36 L"+b+" 45 L"+(b+4)+' 32" stroke="#1D4ED8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
  h+='<text x="'+a+'" y="160" text-anchor="middle" style="font:italic 500 24px \'Source Serif 4\',Georgia,serif;fill:#B8842B">50</text><text x="'+b+'" y="160" text-anchor="middle" style="font:italic 600 24px \'Source Serif 4\',Georgia,serif;fill:#1D4ED8">'+D.gen+"</text>";
  const el=document.getElementById("arte");el.setAttribute("viewBox","0 0 "+Math.ceil(x+10)+" 180");el.innerHTML=h})();
+const DEMO=location.search.indexOf("demo=1")>=0;
+/* 0. la pregunta: se elige una y la página dice cuál era */
+(function(){const f=D.gen,O=[[44,"falls behind"],[50,"nothing changes"],[f,"a little higher"],[66,"as much as with a human tutor"],[80,"near the top"]],ops=$("#ops");
+ ops.innerHTML=O.map(o=>'<button type="button" class="op" data-n="'+o[0]+'"><em></em><b>'+ord(o[0])+"</b><span>"+o[1]+"</span></button>").join("");
+ $$("#ops .op").forEach(b=>b.addEventListener("click",()=>{const g=+b.dataset.n;$$("#ops .op").forEach(x=>{x.disabled=true;const n=+x.dataset.n;x.classList.add(n===f?"ok":n===g?"mal":"no");x.querySelector("em").textContent=n===f?(g===f?"Your answer, and the right one":"It was this one"):n===g?"Your answer":""});
+  $("#rq").textContent=g===f?"Right: the "+ord(f)+" place.":"It was the "+ord(f)+" place, "+(g>f?"lower":"higher")+" than you thought.";
+  let h="";for(let i=1;i<=100;i++)h+='<i class="'+(i===f?"r":i===g?"y":i===50?"m":i>=D.lo&&i<=D.hi?"g":"")+'"></i>';
+  h+='<span style="left:50%;transform:translateX(-108%)">50th</span><span class="r" style="left:'+(f-1)+'%;transform:none">'+ord(f)+"</span>"+(g!==f&&g!==50?'<span class="y" style="left:'+(g-.5)+'%">your answer</span>':"");
+  $("#fila").innerHTML=h;$("#resp").hidden=false;if(!DEMO)aviso("/brief/guess/"+g)}));if(DEMO)$$("#ops .op")[3].click()})();
 /* 1. la oración */
 const W={l:["Who",[["","students"],["sec","secondary school students"],["uni","university students"],["adu","adults and teachers"]]],
  tt:["What they used",[["","generative AI"],["chat","a general chatbot"],["built","an AI tool built to teach"]]],
