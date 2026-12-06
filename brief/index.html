@@ -143,6 +143,12 @@ table.t{border-collapse:collapse;width:100%;font-size:14px;table-layout:fixed}
 .obj{display:block;width:100%;height:auto;max-width:440px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(11,31,58,.12)}
 .pq{list-style:none;margin:0 0 18px;padding:0;border-bottom:1px solid var(--line)}.pq li{display:flex;gap:16px;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding:11px 0;font:400 18px/1.35 var(--serif);color:var(--ink)}
 .lk{background:none;border:0;padding:0;font:600 13px/1.3 var(--sans);color:var(--az);text-decoration:underline;text-underline-offset:3px;cursor:pointer;flex:none}
+/* descargas: una fila por documento, con sus idiomas juntos */
+.dl2{border-bottom:1px solid var(--navy)}
+.dl2 .g{display:grid;grid-template-columns:1fr;gap:8px 28px;border-top:1px solid var(--line);padding:14px 0}.dl2 .g:first-child{border-top:1px solid var(--navy)}
+@media(min-width:720px){.dl2 .g{grid-template-columns:minmax(0,1fr) auto;align-items:center}}
+.dl2 .i{display:block;font:600 20px/1.3 var(--serif);color:var(--ink)}.dl2 .m{display:block;font-size:13.5px;line-height:1.45;color:var(--mute);max-width:36em}
+.lgs{display:flex;flex-wrap:wrap;gap:8px 20px}.lgs a{font:600 14.5px/1.3 var(--sans)}
 /* descargas */
 .baj{display:grid;grid-template-columns:1fr;gap:26px 48px;align-items:start}@media(min-width:760px){.baj{grid-template-columns:200px 1fr}}
 .baj img{width:100%;max-width:200px;height:auto;box-shadow:0 2px 4px rgba(11,31,58,.2),0 14px 34px rgba(11,31,58,.2)}
@@ -167,7 +173,7 @@ body{overflow-x:clip}
   <div class="chip">EvidencIA brief · Draft · December 2026</div>
   <h1>Does AI help students learn?<span>Under what conditions?</span></h1>
   <p class="lead">What students can do once the AI is gone: evidence from 50 randomized studies of generative AI, within a Living Review of 117 studies that tested students without the AI at hand.</p>
-  <div class="acc"><a class="bot pp" href="brief-en.pdf" data-f="brief-en.pdf">Read in PDF</a><a class="bot" href="brief-corto-en.pdf" data-f="brief-corto-en.pdf">Six-page version</a><span>Also in <a href="brief-es.pdf" data-f="brief-es.pdf">Español</a>, <a href="brief-pt.pdf" data-f="brief-pt.pdf">Português</a> and <a href="brief-fr.pdf" data-f="brief-fr.pdf">Français</a></span></div>
+  <div class="acc"><a class="bot pp" href="brief-en.pdf" data-f="brief-en.pdf">Read in PDF</a><a class="bot" href="brief-corto-en.pdf" data-f="brief-corto-en.pdf">Executive summary</a><span>Also in <a href="brief-es.pdf" data-f="brief-es.pdf">Español</a>, <a href="brief-pt.pdf" data-f="brief-pt.pdf">Português</a> and <a href="brief-fr.pdf" data-f="brief-fr.pdf">Français</a></span></div>
   <div class="lam" role="img" aria-label="The cover of the brief resting on a sheet of graph paper with one hundred tally marks, one for each student; the fiftieth and the fifty-sixth are marked."><div class="papel"><svg id="arte" viewBox="0 0 1000 200"></svg></div><div class="tapa"><img src="cover-en.jpg" alt="" width="909" height="1287"></div></div>
 </div></header>
 
@@ -279,9 +285,9 @@ body{overflow-x:clip}
 </div></section>
 
 <section id="download"><div class="w">
-  <div class="ap"><p class="rot">Download</p><h2>The brief, the short version and the data</h2></div>
+  <div class="ap"><p class="rot">Download</p><h2>The executive summary, the brief and the data</h2></div>
   <div class="baj"><img src="cover-en.jpg" alt="Cover of the brief" width="909" height="1287" loading="lazy">
-   <div><div class="ls" id="bj"></div>
+   <div><div class="dl2" id="bj"></div>
    <p class="nota" style="margin-top:14px"><span id="ci">EvidencIA (2026). <i>Does AI help students learn? Under what conditions?</i> Draft, 6 December 2026. redevidencia.org/brief.</span> <button class="lk" id="cc" type="button">Copy citation</button><br>The numbers change when new trials arrive: check this page for the latest version before citing.</p></div></div>
   <footer>Draft for comments. Figures come from the EvidencIA Living Review as of 6 December 2026. A study enters the average only if it assigned students by lottery, tested them without the AI at hand, and reports enough to calculate its effect; each result is weighted by its precision (random effects, DerSimonian and Laird), as in the brief. EvidencIA is a network on AI and the science of learning, led by the World Bank with universities, education ministries and technology and education organizations. <a href="mailto:evidencia@worldbank.org">evidencia@worldbank.org</a> · <a href="/estudios/">Living Review</a> · <a href="/">redevidencia.org</a></footer>
 </div></section>
@@ -383,7 +389,13 @@ $("#gm").innerHTML="<thead><tr><th>Region</th>"+LV.map(l=>"<th>"+l[1]+"</th>").j
 /* 4. preguntar y bajar */
 $$("#pq li").forEach(li=>{const b=document.createElement("button");b.type="button";b.className="lk";b.textContent="Copy";b.addEventListener("click",()=>{copiar(li.querySelector("span").textContent,b);aviso("/brief/question")});li.appendChild(b)});
 $("#cc").addEventListener("click",e=>copiar($("#ci").textContent.trim(),e.target));
-$("#bj").innerHTML=D.desc.map(d=>'<a href="'+d.f+'" data-f="'+d.f+'"><span class="i">'+d.q+'</span><span class="m">'+d.i+'</span><span class="m">PDF, '+d.pg+" pages, "+d.mb+' MB</span><span class="lk">Download</span></a>').join("")+'<a href="results.csv" data-f="results.csv"><span class="i">Data</span><span class="m">English</span><span class="m">CSV, '+D.pts.length+' results, one row each, with links</span><span class="lk">Download</span></a><div><span class="i" style="color:var(--mute)">Video</span><span class="m">English</span><span class="m">The four findings in two minutes</span><span class="m">In production</span></div>';
+(function(){const de=q=>D.desc.filter(d=>d.q===q),pg=v=>{const a=Math.min.apply(null,v.map(d=>d.pg)),b=Math.max.apply(null,v.map(d=>d.pg));return a===b?a+" pages":a+" to "+b+" pages, by language"},
+  en=v=>v.map(d=>'<a href="'+d.f+'" data-f="'+d.f+'">'+d.i+"</a>").join(""),corto=de("Six-page version"),largo=de("Full brief"),
+  fila=(t,x,l)=>'<div class="g"><div><span class="i">'+t+'</span><span class="m">'+x+'</span></div><div class="lgs">'+l+"</div></div>";
+ $("#bj").innerHTML=fila("Executive summary","The findings in six pages, for a meeting. PDF, "+pg(corto)+" with covers.",en(corto))
+  +fila("Brief","The full report: method, tables, six programmes up close and every reference. PDF, "+pg(largo)+".",en(largo))
+  +fila("Data","The "+D.pts.length+" results on this page, one row each, with links to every study. CSV.",'<a href="results.csv" data-f="results.csv">Download</a>')
+  +fila("Video","The main messages in two minutes.",'<span class="m">In production</span>')})();
 $$("a[data-f]").forEach(a=>a.addEventListener("click",()=>aviso("/brief/descarga/"+a.dataset.f)));
 const nv=$$("#nv a");if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nv.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});$$("section[id]").forEach(s=>io.observe(s))}
 console.assert(Math.round(pool(D.pts).p)===D.gen,"the average on this page does not match the brief");
