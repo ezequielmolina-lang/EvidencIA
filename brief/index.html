@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-look="a">
+<html lang="en" data-look="b">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,7 +12,7 @@
 <style>
 /* Colores por «look» (Ezequiel, 6-dic-2026: el fondo azul marino «se ve viejo»; algo más colorido, verde, «cool and not obvious»).
    Todo lo que depende del fondo de color sale de estas variables, así un look nuevo son dos líneas. --f es el campo de color
-   (portada, adivinanza, conector); --a el acento sobre ese campo; --a2 el acento sobre blanco. Por defecto: A, verde profundo con lima.
+   (portada, adivinanza, conector); --a el acento sobre ese campo; --a2 el acento sobre blanco. Por defecto: B, lima claro, que Ezequiel eligió entre las tres el 6-dic-2026 (:root trae los valores de A).
    ?looks=1 muestra un selector para compararlos; ?look=b fija uno. El «o» es el original, azul marino y dorado. */
 :root{--ink:#14171F;--paper:#FFFFFF;--body:#3A3F4B;--mute:#6A6F7C;--rule:#E4E4E8;
  --k-usual:#1D4ED8;--k-matched:#A8701A;--k-same:#0E7490;--k-other:#8A8F9C;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -23,6 +23,8 @@ html[data-look="c"]{--f:#0A0F0C;--ft:#DDE3DF;--fm:#A9B3AD;--fm2:#929D96;--fl:#1F
 html[data-look="o"]{--f:#14171F;--ft:#DADDE5;--fm:#B9BECB;--fm2:#8E94A3;--fl:#2A2F3C;--fb:#4A5163;--a:#E3B55E;--ai:#14171F;--fg:#9DB8FF;--bar:#333948;--bar-r:#6B5A33;--bar-m:#C9CEDA;--a2:#A8701A;--a2l:#EAD9B4;--a3:#E3B55E;--dato:#1D4ED8;--wl:#C9D5F8;--lnk:#1D4ED8;--soft:#F4F4F6;--mapa:29,78,216}
 /* En A el bloque del conector invierte la paleta (campo lima, texto verde): rompe la página en dos colores en vez de repetir el fondo oscuro. */
 html[data-look="a"] #ask{--f:#D6F35C;--fh:#0E4536;--ft:#1D3A30;--fm:#35503F;--fm2:#3F5A4A;--fl:#B5D94A;--fb:#0E4536;--a:#0E4536;--ai:#D6F35C;--fg:#0E4536}
+/* En B pasa al revés: el conector va en verde profundo, para que la página no sea lima de punta a punta. */
+html[data-look="b"] #ask{--f:#0C2E24;--fh:#FFFFFF;--ft:#DCEBE3;--fm:#B4CFC2;--fm2:#9DBFAE;--fl:#1F4A3C;--fb:#4F8E78;--a:#C8F169;--ai:#0C2E24;--fg:#C8F169}
 html[data-look="b"] .resp b{background:var(--a);color:var(--ai);padding:0 .22em;border-radius:6px}html[data-look="b"] .osc a:not(.btn){color:var(--fh)}
 .lk{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:50;display:flex;gap:4px;background:#fff;border:1px solid var(--rule);border-radius:999px;padding:5px;box-shadow:0 6px 24px rgba(0,0,0,.2);max-width:calc(100vw - 20px)}
 .lk button{font:600 13px var(--sans);padding:8px 12px;border-radius:999px;border:0;background:transparent;color:var(--body);cursor:pointer;white-space:nowrap}.lk button[aria-pressed="true"]{background:var(--ink);color:#fff}
@@ -368,7 +370,7 @@ $$("#bj a").forEach(a=>a.addEventListener("click",()=>aviso("/brief/descarga/"+a
 const LK=[["a","Evergreen"],["b","Lime"],["c","Black"],["o","Original"]],UQ=new URLSearchParams(location.search);
 function ponLook(k){document.documentElement.dataset.look=k;$$(".lk button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k===k)))}
 if(UQ.has("looks")){const d=document.createElement("div");d.className="lk";d.setAttribute("role","group");d.setAttribute("aria-label","Colour options");d.innerHTML=LK.map(l=>'<button type="button" data-k="'+l[0]+'">'+l[1]+"</button>").join("");document.body.appendChild(d);d.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{ponLook(b.dataset.k);aviso("/brief/look/"+b.dataset.k)}))}
-ponLook(LK.some(l=>l[0]===UQ.get("look"))?UQ.get("look"):"a");
+ponLook(LK.some(l=>l[0]===UQ.get("look"))?UQ.get("look"):"b");
 /* navegación */
 const pg=$("#pg"),nv=$$("#nv a");addEventListener("scroll",()=>{const h=document.documentElement;pg.style.width=(100*h.scrollTop/(h.scrollHeight-h.clientHeight))+"%"},{passive:true});
 if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nv.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});$$("section[id]").forEach(s=>io.observe(s))}
