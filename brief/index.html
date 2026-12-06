@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>EvidencIA · ¿La IA ayuda a aprender?</title>
+<meta name="description" content="Qué pueden hacer los estudiantes cuando la IA ya no está: 50 ensayos con sorteo de IA generativa, dentro de una revisión viva de 117 estudios.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--ink:#14171F;--paper:#FFFFFF;--soft:#F4F4F6;--body:#3A3F4B;--mute:#6A6F7C;--rule:#E4E4E8;--gold:#A8701A;--oro:#E3B55E;--blue:#1D4ED8;--cielo:#9DB8FF;
+ --k1:#1D4ED8;--k2:#A8701A;--k3:#0E7490;--k4:#8A8F9C;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--body);font:400 17px/1.6 var(--sans)}
+.w{max-width:1040px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+a{color:var(--blue)}
+.barra{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(16px,3vw,40px);background:rgba(255,255,255,.94);border-bottom:1px solid var(--rule);backdrop-filter:blur(10px)}
+.marca{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:500 24px/1 var(--serif)}.marca b{color:var(--gold);font-weight:700}
+.barra nav{display:flex;gap:18px;align-items:center;font-size:14.5px;font-weight:500}
+.barra nav a{color:var(--body);text-decoration:none}.barra nav a.bt{background:var(--ink);color:#fff;padding:8px 14px;border-radius:999px}
+@media(max-width:640px){.barra nav a:not(.bt){display:none}}
+.osc{background:var(--ink);color:#DADDE5}
+.hero{padding-block:clamp(40px,8vw,88px) clamp(26px,5vw,48px)}
+.eb{font:600 12.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--oro);margin-bottom:18px}
+h1{font:500 clamp(34px,6.4vw,66px)/1.05 var(--serif);letter-spacing:-.015em;color:#fff;margin:0 0 22px;text-wrap:balance}
+h1 span{color:var(--oro)}
+.resp{font:500 clamp(22px,3.6vw,34px)/1.25 var(--serif);color:#fff;margin:0 0 14px;max-width:26ch}
+.hero p.s{max-width:62ch;margin:0;color:#B9BECB}
+h2{font:500 clamp(26px,3.8vw,40px)/1.15 var(--serif);letter-spacing:-.01em;color:var(--ink);margin:0 0 12px;text-wrap:balance}
+.osc h2{color:#fff}
+.sec{padding-block:clamp(40px,7vw,80px)}
+.intro{max-width:64ch;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chips button{font:500 14.5px/1.2 var(--sans);padding:10px 14px;border-radius:999px;border:1px solid #3A4050;background:transparent;color:#DADDE5;cursor:pointer;text-align:left}
+.chips button[aria-pressed="true"]{background:var(--oro);border-color:var(--oro);color:var(--ink);font-weight:600}
+.clara .chips button{border-color:var(--rule);color:var(--body)}.clara .chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+button:focus-visible,a:focus-visible,circle:focus-visible{outline:2px solid var(--cielo);outline-offset:2px}
+.juego{display:grid;grid-template-columns:1fr;gap:26px;align-items:center}
+@media(min-width:860px){.juego{grid-template-columns:1.25fr 1fr}}
+#g{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(3px,.7vw,7px)}
+.d{aspect-ratio:1;border-radius:50%;background:#333948;transition:background .45s,transform .45s,box-shadow .45s}
+.d.paso{background:#5F6A85}.d.ini{background:transparent;box-shadow:inset 0 0 0 2px #C9CEDA}
+.d.fin{background:var(--oro);transform:scale(1.5);box-shadow:0 0 0 3px rgba(227,181,94,.25)}
+.d.fin.ini{box-shadow:inset 0 0 0 2px #fff}
+.ejes{display:flex;justify-content:space-between;font-size:12.5px;color:#8E94A3;margin-top:10px}
+.lect .n{font:500 clamp(54px,9vw,92px)/1 var(--serif);color:var(--oro);font-variant-numeric:tabular-nums}
+.lect .n small{font:500 16px var(--sans);color:#B9BECB;display:block;margin-bottom:8px;letter-spacing:.02em}
+.lect .q{font:600 18px/1.35 var(--sans);color:#fff;margin:12px 0 6px}.lect .x{margin:0;color:#C5CAD6}.lect .f{font-size:13.5px;color:#8E94A3;margin-top:10px}
+.hall{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.h{border:1px solid var(--rule);border-radius:10px;padding:22px}
+.h .et{font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.h h3{font:600 21px/1.25 var(--serif);color:var(--ink);margin:0 0 10px}
+.h p{margin:0;font-size:16px}
+.mv{display:flex;align-items:baseline;gap:8px;font:600 15px var(--sans);color:var(--ink);margin:14px 0 0;font-variant-numeric:tabular-nums;flex-wrap:wrap}
+.mv b{font:500 30px/1 var(--serif);color:var(--blue)}.mv i{font-style:normal;color:var(--mute);font-weight:500}
+.clara{background:var(--soft)}
+#sw{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--rule);border-radius:10px}
+#sw circle{cursor:pointer;transition:opacity .3s,r .2s}#sw circle.no{opacity:.12}#sw circle.on{stroke:var(--ink);stroke-width:2.5}
+.ley{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--mute);margin:12px 0 0}.ley i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+#fi{margin-top:16px;background:#fff;border:1px solid var(--rule);border-radius:10px;padding:18px;min-height:96px}
+#fi .c{font:600 19px var(--serif);color:var(--ink)}#fi p{margin:6px 0 0;font-size:15.5px}
+.baj{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.baj a{display:block;border:1px solid var(--rule);border-radius:10px;padding:18px;text-decoration:none;color:var(--body);background:#fff;transition:border-color .2s,transform .2s}
+.baj a:hover{border-color:var(--ink);transform:translateY(-2px)}
+.baj .q{font:600 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}.baj .i{font:600 22px/1.2 var(--serif);color:var(--ink);margin:8px 0 6px}.baj .m{font-size:14px;color:var(--mute)}
+.video{border:1px dashed #3A4050;border-radius:10px;padding:28px;color:#B9BECB;max-width:640px}
+footer{padding-block:36px 56px;font-size:14px;color:var(--mute);border-top:1px solid var(--rule)}
+@media(prefers-reduced-motion:reduce){.d,#sw circle,.baj a{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="barra"><a class="marca" href="/"><svg viewBox="0 0 130 60" width="46" height="22" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#14171F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#A8701A" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a>
+<nav><a href="#hallazgos">Hallazgos</a><a href="#estudios">Estudios</a><a href="/estudios/">Revisión viva</a><a class="bt" href="#descargar">Descargar</a></nav></div>
+
+<div class="osc">
+ <div class="w hero">
+  <div class="eb">Brief · borrador · diciembre de 2026</div>
+  <h1>¿La IA ayuda a los estudiantes a aprender? <span>¿Bajo qué condiciones?</span></h1>
+  <p class="resp">Sí, un poco. Y cuánto depende de con qué se compare, de cómo se mida y de cómo se use.</p>
+  <p class="s">Reunimos 50 ensayos con sorteo de IA generativa, dentro de una revisión viva de 117 estudios. Todos midieron lo que importa: qué sabe hacer el estudiante cuando la IA ya no está.</p>
+ </div>
+ <div class="w sec" style="padding-block-start:8px" id="cien">
+  <h2>Imagine 100 estudiantes</h2>
+  <p class="intro" style="color:#C5CAD6">Están ordenados por su nota, de la más baja a la más alta. El del medio ocupa el puesto 50. Elija una situación y vea a qué puesto llegaría ese estudiante. Quedarse en el 50 significa que nada cambió.</p>
+  <div class="chips" id="ch" role="group" aria-label="Situaciones"></div>
+  <div class="juego">
+   <div><div id="g" aria-hidden="true"></div><div class="ejes"><span>puesto 1, la nota más baja</span><span>puesto 100, la más alta</span></div></div>
+   <div class="lect" aria-live="polite"><div class="n"><small>Del puesto 50 al</small><span id="np">56</span></div><div class="q" id="nq"></div><p class="x" id="nx"></p><div class="f" id="nf"></div></div>
+  </div>
+ </div>
+</div>
+
+<div class="w sec" id="hallazgos">
+ <h2>Qué encontramos</h2>
+ <p class="intro">Cinco ideas, en el orden en que conviene leerlas. Cada número es el puesto al que llega el estudiante del medio; 50 es quedarse igual.</p>
+ <div class="hall">
+  <div class="h"><div class="et">El resultado</div><h3>Con IA generativa los estudiantes aprenden un poco más</h3><p>En promedio, el estudiante del medio sube seis puestos. Un programa educativo típico lo sube cuatro. Es una ganancia real y modesta.</p><div class="mv"><i>50 →</i><b>56</b><i>con IA generativa</i></div></div>
+  <div class="h"><div class="et">Comparado con qué</div><h3>La respuesta cambia según con qué se compara</h3><p>Frente a clases habituales, puesto 55. Frente al mismo software sin la función de IA, puesto 53, y 51 sin un estudio atípico. La IA todavía no muestra que supere al software al que se suma.</p><div class="mv"><i>50 →</i><b>53</b><i>frente al mismo software sin IA</i></div></div>
+  <div class="h"><div class="et">Cómo se mide</div><h3>Cuanto más exigente la prueba, menor la ganancia</h3><p>Con pruebas escritas por el propio equipo del estudio, puesto 57. Con pruebas externas o exámenes de la escuela, puesto 52. Y casi ningún estudio volvió a medir semanas después.</p><div class="mv"><i>50 →</i><b>52</b><i>en pruebas externas</i></div></div>
+  <div class="h"><div class="et">Cómo se usa</div><h3>Pedir la respuesta no enseña; recibir pistas, sí</h3><p>Un chatbot al que se le puede pedir la respuesta deja al estudiante en el puesto 52, que no se distingue de quedarse igual. Con guía o con un tutor que da pistas, llega al 58.</p><div class="mv"><i>50 →</i><b>58</b><i>con guía o pistas</i></div></div>
+  <div class="h"><div class="et">Lo que no sabemos</div><h3>Falta evidencia donde está la mayoría de los estudiantes</h3><p>Casi no hay ensayos en primaria, ni sobre si lo aprendido dura, ni sobre cuánto cuesta. Y la mayoría de los estudiantes del mundo está en escuelas sin conexión, donde casi nadie ha probado nada.</p></div>
+ </div>
+</div>
+
+<div class="clara"><div class="w sec" id="estudios">
+ <h2>Cada punto es un resultado</h2>
+ <p class="intro">Los 59 resultados de IA generativa que entran al promedio. A la derecha de la línea, al grupo con IA le fue mejor; a la izquierda, peor. Toque un punto para ver el estudio.</p>
+ <div class="chips" id="fl" role="group" aria-label="Filtrar por grupo de comparación"></div>
+ <svg id="sw" viewBox="0 0 700 210" role="img" aria-label="Resultados de cada estudio"></svg>
+ <div class="ley" id="ly"></div>
+ <div id="fi" aria-live="polite"><p style="margin:0;color:var(--mute)">Toque un punto para ver de qué estudio es, con qué se comparó y a qué puesto llegó el estudiante del medio.</p></div>
+</div></div>
+
+<div class="w sec" id="descargar">
+ <h2>Descargar</h2>
+ <p class="intro">El informe completo trae el método, los resultados por nivel y materia, seis programas vistos de cerca y todas las referencias. La versión corta son seis páginas para quien decide.</p>
+ <div class="baj" id="bj"></div>
+ <p style="margin-top:22px">Cada estudio, con su efecto y cómo se calculó, está en la <a href="/estudios/">Revisión viva</a>. Para sugerir un estudio: evidencia@worldbank.org.</p>
+</div>
+
+<div class="osc"><div class="w sec">
+ <h2>En video</h2>
+ <div class="video">Un video de dos minutos con los hallazgos principales. En preparación.</div>
+</div></div>
+
+<footer><div class="w">Borrador. Las cifras salen de la Revisión viva de EvidencIA al 6 de diciembre de 2026 y cambian cuando entran estudios nuevos. EvidencIA es una red sobre IA y ciencia del aprendizaje convocada por el Banco Mundial.</div></footer>
+
+<script>
+const D={"esc":[{"t":"IA generativa, en promedio","p":56,"n":"50 estudios con sorteo","x":"Es el resultado principal: una ganancia modesta."},{"t":"Un programa educativo típico","p":54,"n":"747 ensayos en educación (Kraft, 2020)","x":"La vara para comparar: la mayoría de los programas mueve poco al estudiante del medio."},{"t":"Software adaptativo anterior a ChatGPT","p":57,"n":"19 estudios","x":"La tecnología anterior logra algo parecido a la IA generativa."},{"t":"Medido con una prueba externa o un examen escolar","p":52,"n":"5 estudios","x":"Con pruebas que no hizo el equipo del estudio, la ganancia es chica."},{"t":"Cuando el otro grupo usó el mismo software sin la IA","p":53,"n":"16 estudios","x":"Y queda en el puesto 51 si se saca un estudio atípico: la IA agrega poco al software que ya existe."},{"t":"Chatbot al que se le puede pedir la respuesta","p":52,"n":"21 estudios","x":"No se distingue de quedarse igual."},{"t":"IA con guía, o un tutor que da pistas","p":58,"n":"29 estudios","x":"Cuando la herramienta ayuda a pensar en vez de dar la respuesta, la ganancia es mayor."},{"t":"Tutoría con una persona","p":66,"n":"referencia (Kraft, Schueler y Falken, 2026)","x":"La comparación más exigente: lo que logra un tutor humano en promedio."}],"pts":[{"c":"Bergh et al. (2026)","pa":"Australia","p":21.2,"k":"equal_time_alternative","id":"australia-chatgpt-programacion-retencion-2026","lab":true},{"c":"Bastani et al. (2025)","pa":"Turquía","p":49.4,"k":"equal_time_alternative","id":"bastani-turquia-2025-con-guia","lab":false},{"c":"Bastani et al. (2025)","pa":"Turquía","p":42.3,"k":"equal_time_alternative","id":"bastani-turquia-2025-sin-guia","lab":false},{"c":"Wen et al. (2026)","pa":"China","p":73.0,"k":"equal_time_alternative","id":"china-chatgpt-odontologia-realidad-virtual-2026","lab":true},{"c":"Thomas et al. (2025)","pa":"No reportado","p":46.8,"k":"same_platform_without_ai","id":"cmu-retroalimentacion-llm-tutores-2025","lab":true},{"c":"Yang et al. (2025)","pa":"Corea del Sur","p":71.8,"k":"equal_time_alternative","id":"corea-del-sur-chatbot-busqueda-aprendizaje-2025","lab":true},{"c":"Autor et al. (2026)","pa":"Estados Unidos","p":62.4,"k":"usual_teaching","id":"estados-unidos-asistente-ia-patentes-abogados-2026","lab":false},{"c":"Chen et al. (2026)","pa":"Estados Unidos","p":70.4,"k":"same_platform_without_ai","id":"estados-unidos-autoexplicacion-llm-calculo-2026","lab":true},{"c":"Kumar et al. (2026)","pa":"Estados Unidos","p":83.6,"k":"same_platform_without_ai","id":"estados-unidos-coach-ia-comunicacion-empatica-2026","lab":true},{"c":"Dickey, Mertzanidis y Psomas (2026)","pa":"Estados Unidos","p":46.8,"k":"equal_time_alternative","id":"estados-unidos-evaluar-soluciones-ia-algoritmos-2026","lab":false},{"c":"Heldreth et al. (2026)","pa":"Estados Unidos","p":68.9,"k":"equal_time_alternative","id":"estados-unidos-learn-your-way-2026","lab":true},{"c":"Liu et al. (2026)","pa":"Estados Unidos","p":38.8,"k":"usual_teaching","id":"estados-unidos-maryland-tutor-ia-2026","lab":false},{"c":"Oreopoulos et al. (2026)","pa":"Estados Unidos","p":52.9,"k":"same_platform_without_ai","id":"estados-unidos-numi-2026","lab":false},{"c":"Liu et al. (2026)","pa":"Estados Unidos","p":42.6,"k":"same_platform_without_ai","id":"estados-unidos-persistencia-ia-2026","lab":true},{"c":"Singh et al. (2026)","pa":"Estados Unidos","p":49.4,"k":"same_platform_without_ai","id":"estados-unidos-pistas-ia-diferida-ciencia-de-datos-2026","lab":false},{"c":"LearnLM Team y Fab AI (2026)","pa":"Sierra Leona","p":61.8,"k":"usual_teaching","id":"gemini-sierra-leona-2026","lab":false},{"c":"Kreijkes et al. (2026)","pa":"Reino Unido","p":35.3,"k":"equal_time_alternative","id":"inglaterra-llm-toma-de-notas-2026","lab":true},{"c":"Kestin et al. (2025)","pa":"Estados Unidos","p":73.5,"k":"equal_time_alternative","id":"kestin-harvard-2025","lab":false},{"c":"Oreopoulos y Low (2026)","pa":"Estados Unidos","p":52.0,"k":"usual_teaching","id":"khanmigo-tennessee-2026","lab":false},{"c":"LearnLM Team y Eedi (2025)","pa":"Reino Unido","p":55.7,"k":"equal_time_alternative","id":"learnlm-eedi-reino-unido-2025","lab":false},{"c":"LearnLM Team y Eedi (2025)","pa":"Reino Unido","p":59.6,"k":"same_platform_without_ai","id":"learnlm-eedi-reino-unido-2025","lab":false},{"c":"LearnLM Team y Eedi (2026)","pa":"Reino Unido","p":49.6,"k":"same_platform_without_ai","id":"learnlm-eedi-reino-unido-2026","lab":false},{"c":"LearnLM Team y Eedi (2026)","pa":"Reino Unido","p":50.8,"k":"same_platform_without_ai","id":"learnlm-eedi-reino-unido-2026","lab":false},{"c":"Pardos y Bhandari (2024)","pa":"No informado","p":64.4,"k":"same_platform_without_ai","id":"mturk-pistas-chatgpt-algebra-estadistica-2024","lab":true},{"c":"De Simone et al. (2025)","pa":"Nigeria","p":59.4,"k":"usual_teaching","id":"nigeria-edo-2025","lab":false},{"c":"Akgun y Toker (2025)","pa":"No informado","p":89.6,"k":"equal_time_alternative","id":"pais-no-informado-chatgpt-google-retencion-2025","lab":false},{"c":"Stadler et al. (2024)","pa":"Alemania","p":27.3,"k":"equal_time_alternative","id":"pensamiento-stadler-2024","lab":true},{"c":"Wong y Qiu (2026)","pa":"Singapur","p":70.6,"k":"equal_time_alternative","id":"pensar-primero-singapur-2026","lab":true},{"c":"Wong y Qiu (2026)","pa":"Singapur","p":51.6,"k":"equal_time_alternative","id":"pensar-primero-singapur-2026","lab":true},{"c":"Harrison et al. (2026)","pa":"Reino Unido","p":62.9,"k":"equal_time_alternative","id":"reino-unido-medly-tutor-ia-2026","lab":false},{"c":"Barrera-Osorio y Muñoz-Morales (2026)","pa":"Colombia","p":58.2,"k":"usual_teaching","id":"shaia-bogota-2026","lab":false},{"c":"Shen y Tamkin (2026)","pa":"No reportado","p":24.1,"k":"same_platform_without_ai","id":"shen-tamkin-habilidades-ia-2026","lab":true},{"c":"Sungu et al. (2026)","pa":"Turquía","p":49.2,"k":"usual_teaching","id":"turquia-docentes-ia-2026","lab":false},{"c":"Wang et al. (2025)","pa":"Estados Unidos","p":53.8,"k":"usual_teaching","id":"tutor-copilot-eeuu-2025","lab":false},{"c":"Northcutt et al. (2026)","pa":"No informado","p":62.7,"k":"other","id":"tutor-ia-vs-tutoria-humana-gre-2026","lab":true},{"c":"Northcutt et al. (2026)","pa":"No informado","p":61.3,"k":"other","id":"tutor-ia-vs-tutoria-humana-gre-2026","lab":true},{"c":"Bassner et al. (2026)","pa":"Alemania","p":47.2,"k":"same_platform_without_ai","id":"alemania-iris-tutor-2026","lab":false},{"c":"Lehmann et al. (2025)","pa":"Alemania, Países Bajos","p":53.7,"k":"same_platform_without_ai","id":"alemania-paises-bajos-programacion-llm-2024","lab":true},{"c":"Fischer et al. (2025)","pa":"Alemania","p":58.9,"k":"equal_time_alternative","id":"alemania-tutor-lectura-ia-2025","lab":true},{"c":"Barcaui (2025)","pa":"Brasil","p":26.1,"k":"equal_time_alternative","id":"brasil-chatgpt-retencion-2025","lab":false},{"c":"Kazemitabaar et al. (2023)","pa":"Canadá","p":61.2,"k":"same_platform_without_ai","id":"canada-generadores-codigo-2023","lab":true},{"c":"Huang et al. (2025)","pa":"China","p":72.7,"k":"usual_teaching","id":"china-odontologia-chatgpt-2025","lab":false},{"c":"Gan et al. (2024)","pa":"China","p":65.7,"k":"equal_time_alternative","id":"china-ortopedia-chatgpt-2024","lab":false},{"c":"Ba et al. (2024)","pa":"China","p":77.1,"k":"usual_teaching","id":"china-pediatria-chatgpt-2024","lab":false},{"c":"Fan et al. (2025)","pa":"China","p":45.9,"k":"same_platform_without_ai","id":"china-pereza-metacognitiva-2024","lab":true},{"c":"Dai et al. (2025)","pa":"China","p":58.3,"k":"usual_teaching","id":"china-retroalimentacion-ia-2025","lab":false},{"c":"Kavadella et al. (2024)","pa":"Chipre","p":70.2,"k":"equal_time_alternative","id":"chipre-odontologia-chatgpt-2024","lab":false},{"c":"Lira et al. (2026)","pa":"Estados Unidos","p":64.5,"k":"equal_time_alternative","id":"eeuu-escritura-coach-ia-2026","lab":true},{"c":"Hou et al. (2026)","pa":"Estados Unidos","p":87.0,"k":"equal_time_alternative","id":"eeuu-guia-instruccional-ia-2026","lab":true},{"c":"Hou et al. (2026)","pa":"Estados Unidos","p":62.5,"k":"equal_time_alternative","id":"eeuu-guia-instruccional-ia-2026","lab":true},{"c":"Contractor y Reyes (2026)","pa":"Estados Unidos","p":61.2,"k":"equal_time_alternative","id":"eeuu-middlebury-chatgpt-aprendizaje-2026","lab":true},{"c":"Nie et al. (2025)","pa":"Varios (146 países)","p":51.3,"k":"usual_teaching","id":"global-curso-programacion-gpt-2025","lab":false},{"c":"Vanzo et al. (2025)","pa":"Italia","p":59.8,"k":"same_platform_without_ai","id":"italia-tutor-tareas-gpt4-2025","lab":false},{"c":"Franco et al. (2026)","pa":"Reino Unido","p":51.7,"k":"equal_time_alternative","id":"reino-unido-ia-ayuda-o-dana-2026","lab":true},{"c":"Franco et al. (2026)","pa":"Reino Unido","p":45.0,"k":"equal_time_alternative","id":"reino-unido-ia-ayuda-o-dana-2026","lab":true},{"c":"Maier et al. (2026)","pa":"Reino Unido","p":52.5,"k":"same_platform_without_ai","id":"reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026","lab":true},{"c":"Maier et al. (2026)","pa":"Reino Unido","p":46.8,"k":"same_platform_without_ai","id":"reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026","lab":true},{"c":"Maier et al. (2026)","pa":"Reino Unido","p":41.4,"k":"same_platform_without_ai","id":"reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026","lab":true},{"c":"Maier et al. (2026)","pa":"Reino Unido","p":48.8,"k":"same_platform_without_ai","id":"reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026","lab":true}],"cat":{"usual_teaching":"Clases habituales","equal_time_alternative":"Actividad equivalente sin IA","same_platform_without_ai":"Mismo software sin la IA","other":"Otra comparación"},"desc":[{"f":"brief-es.pdf","q":"Informe completo","i":"Español","pg":55,"mb":4.9},{"f":"brief-en.pdf","q":"Informe completo","i":"English","pg":51,"mb":4.8},{"f":"brief-pt.pdf","q":"Informe completo","i":"Português","pg":55,"mb":5.0},{"f":"brief-fr.pdf","q":"Informe completo","i":"Français","pg":55,"mb":5.0},{"f":"brief-corto-en.pdf","q":"Versión corta, seis páginas","i":"English","pg":8,"mb":1.2}],"n_rev":117,"n_gen":50,"n_res":59,"usual":55,"igual":57,"misma":53,"misma_sin":51,"ext":52,"res":57,"libre":52,"guia":58,"gen":56}, $=s=>document.querySelector(s);
+/* 100 estudiantes */
+const g=$("#g"), ds=[];
+for(let i=1;i<=100;i++){const s=document.createElement("span");s.className="d";g.appendChild(s);ds.push(s)}
+function esc(k){const e=D.esc[k], a=Math.min(50,e.p), b=Math.max(50,e.p);
+  ds.forEach((s,i)=>{const n=i+1;s.className="d"+(n===50?" ini":"")+(n===e.p?" fin":"")+(n>a&&n<b?" paso":"")});
+  $("#np").textContent=e.p;$("#nq").textContent=e.t;$("#nx").textContent=e.x;$("#nf").textContent=e.n;
+  document.querySelectorAll("#ch button").forEach((b,i)=>b.setAttribute("aria-pressed",i===k))}
+D.esc.forEach((e,k)=>{const b=document.createElement("button");b.type="button";b.textContent=e.t;b.onclick=()=>esc(k);$("#ch").appendChild(b)});
+esc(0);
+/* explorador */
+const col={usual_teaching:"var(--k1)",equal_time_alternative:"var(--k2)",same_platform_without_ai:"var(--k3)",other:"var(--k4)"};
+const X=p=>40+(Math.max(18,Math.min(88,p))-18)/70*620, sw=$("#sw"), NS="http://www.w3.org/2000/svg";
+const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);sw.appendChild(e);return e};
+[20,30,40,50,60,70,80].forEach(p=>{el("line",{x1:X(p),x2:X(p),y1:16,y2:172,stroke:p===50?"#14171F":"#E4E4E8","stroke-width":p===50?1.5:1,"stroke-dasharray":p===50?"":"3 4"});
+  const t=el("text",{x:X(p),y:196,"text-anchor":"middle","font-size":13,fill:"#6A6F7C"});t.textContent=p===50?"puesto 50: igual":p});
+const pila={}, cs=[];
+D.pts.slice().sort((a,b)=>a.p-b.p).forEach(q=>{const bin=Math.round(q.p/2.2), n=pila[bin]=(pila[bin]||0)+1;
+  const c=el("circle",{cx:X(bin*2.2),cy:172-n*17+6,r:7,fill:col[q.k],tabindex:0,role:"button","aria-label":q.c});
+  c.onclick=c.onkeydown=ev=>{if(ev.type==="keydown"&&ev.key!=="Enter")return;cs.forEach(o=>o.e.classList.remove("on"));c.classList.add("on");
+    $("#fi").innerHTML='<div class="c">'+q.c+'</div><p>'+(q.pa?q.pa+" · ":"")+(q.lab?"experimento de laboratorio":"ensayo en escuelas o cursos")+' · se comparó con: '+D.cat[q.k].toLowerCase()+'.</p><p>El estudiante del medio pasaría del puesto 50 al <b>'+Math.round(q.p)+'</b>. <a href="/estudios/#'+q.id+'">Ver la ficha del estudio</a></p>'};
+  cs.push({e:c,k:q.k})});
+function fil(k){cs.forEach(o=>o.e.classList.toggle("no",k&&o.k!==k));document.querySelectorAll("#fl button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===(k||"")))}
+[["","Todos"]].concat(Object.entries(D.cat)).forEach(([k,t])=>{const b=document.createElement("button");b.type="button";b.dataset.k=k;b.textContent=t;b.onclick=()=>fil(k);$("#fl").appendChild(b)});
+fil("");
+$("#ly").innerHTML=Object.entries(D.cat).map(([k,t])=>'<span><i style="background:'+col[k]+'"></i>'+t+'</span>').join("");
+/* descargas */
+$("#bj").innerHTML=D.desc.map(d=>'<a href="'+d.f+'" data-f="'+d.f+'"><div class="q">'+d.q+'</div><div class="i">'+d.i+'</div><div class="m">PDF · '+d.pg+' páginas · '+String(d.mb).replace(".",",")+' MB</div></a>').join("");
+function aviso(p){try{if(localStorage.getItem("evidencia_no_contar"))return}catch(e){}if(navigator.sendBeacon)navigator.sendBeacon("https://mcp.redevidencia.org/api/visita",new Blob([JSON.stringify({p:p,r:document.referrer})],{type:"text/plain"}))}
+document.querySelectorAll("#bj a").forEach(a=>a.addEventListener("click",()=>aviso("/brief/descarga/"+a.dataset.f)));
+</script>
+<script>/* Contador de visitas sin cookies (evidencia-mcp src/visitas.js). ?no_contar=1 excluye este navegador. */(function(){try{if(/[?&]no_contar=1/.test(location.search))localStorage.setItem('evidencia_no_contar','1');if(localStorage.getItem('evidencia_no_contar'))return}catch(e){}if(navigator.sendBeacon)navigator.sendBeacon('https://mcp.redevidencia.org/api/visita',new Blob([JSON.stringify({p:location.pathname,r:document.referrer})],{type:'text/plain'}))})();</script>
+</body>
+</html>
