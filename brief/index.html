@@ -77,6 +77,9 @@ p{margin:0 0 14px}.nota{font-size:13.5px;line-height:1.5;color:var(--mute)}
 .tres li::before{content:counter(n);font:500 clamp(34px,4vw,48px)/1 var(--serif);color:var(--az)}
 .tres h3{font:600 clamp(21px,2.3vw,26px)/1.25 var(--serif);margin:0;max-width:17em}.tres p{margin:0;max-width:38em}
 .tres.q li::before{color:var(--oro)}
+.tres h3 a{color:inherit;text-decoration:none}.tres h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.mas{white-space:nowrap;font-weight:600}.mas::after{content:"\00a0\2193"}
+.guia p.gq{font-size:16px;margin-bottom:12px}.guia p.gq>a:first-child{color:var(--ink,inherit);font-weight:600;text-decoration:none}
 /* guía, mensajes de apoyo y filas que se abren */
 .guia{background:var(--tinte);padding:18px 20px;margin-top:clamp(36px,5vw,56px)}.guia p{margin:0 0 8px;font-size:14.5px;max-width:60em}.guia ol{margin:0 0 10px;padding-left:22px;font-size:16px}.guia li{margin-bottom:2px}
 .sup{display:grid;grid-template-columns:1fr;gap:14px 48px;align-items:start;border-top:1px solid var(--line);padding:26px 0}.sup>*{min-width:0}
@@ -170,7 +173,7 @@ body{overflow-x:clip}
 </head>
 <body>
 <div class="barra"><div class="w"><a class="marca" href="/"><svg viewBox="0 0 130 60" width="46" height="22" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#111827" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#B8842B" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a>
-<nav id="nv"><a href="#m1">Main messages</a><a href="#gaps">What we do not know</a><a href="#decide">If you decide</a><a href="#sentence">Your case</a><a class="lg on" href="/brief/" lang="en" hreflang="en">EN</a><a class="lg" href="/brief/es/" lang="es" hreflang="es">ES</a><a class="lg" href="/brief/pt/" lang="pt" hreflang="pt">PT</a><a class="lg" href="/brief/fr/" lang="fr" hreflang="fr">FR</a><a class="bt" href="/brief/brief-en.pdf" data-f="/brief/brief-en.pdf">Read in PDF</a></nav></div></div>
+<nav id="nv"><a href="#guide">Main messages</a><a href="#gaps">What we do not know</a><a href="#decide">If you decide</a><a href="#sentence">Your case</a><a class="lg on" href="/brief/" lang="en" hreflang="en">EN</a><a class="lg" href="/brief/es/" lang="es" hreflang="es">ES</a><a class="lg" href="/brief/pt/" lang="pt" hreflang="pt">PT</a><a class="lg" href="/brief/fr/" lang="fr" hreflang="fr">FR</a><a class="bt" href="/brief/brief-en.pdf" data-f="/brief/brief-en.pdf">Read in PDF</a></nav></div></div>
 
 <header class="hero"><div class="w">
   <div class="chip">EvidencIA brief · Draft · December 2026</div>
@@ -189,19 +192,25 @@ body{overflow-x:clip}
 </div></section>
 
 <section id="guide"><div class="w">
-  <div class="guia"><p class="rot">On this page</p>
-   <ol><li><a href="#m1">Three main messages</a>, each with the evidence that supports it. Tap any row of a figure to see what it means and the trials behind it.</li><li><a href="#gaps">What we do not know yet.</a></li><li><a href="#decide">Three questions before adopting a tool.</a></li><li><a href="#sentence">Your own case</a>, in one sentence.</li></ol>
-   <p>Every result is given two ways: as a place among 100 students and in standard deviations (SD), the unit researchers use to compare programmes. The method, every table and six programmes up close are in <a href="/brief/brief-en.pdf" data-f="/brief/brief-en.pdf">the report</a>.</p></div>
+  <div class="ap"><p class="rot">The short version</p><h2>Three main messages</h2></div>
+  <ol class="tres">
+   <li><h3><a href="#m1">Generative AI helps students learn, a little</a></h3><p>On tests taken without the AI, the student in the middle of 100 moves from the 50th place to the 56th, a gain of +0.15 standard deviations (SD). That is a little more than a typical education programme achieves and far less than a human tutor. <a class="mas" href="#m1">Learn more</a></p></li>
+   <li><h3><a href="#m2">Compared with a regular class, AI helps. Added to software a school already uses, it adds little</a></h3><p>Where the other students had only their regular classes, the gain is +0.13 SD. Where both groups used the same software and only one had its AI feature, it is +0.08 SD, which could be nothing. <a class="mas" href="#m2">Learn more</a></p></li>
+   <li><h3><a href="#m3">In short experiments, tools built to give hints help, and general chatbots do not</a></h3><p>A tool that gives hints instead of answers gains +0.26 SD in a short experiment. A general chatbot gains +0.04, which could be nothing. Over weeks in real courses, the trials cannot tell the two apart yet. <a class="mas" href="#m3">Learn more</a></p></li>
+  </ol>
+  <div class="guia"><p class="rot">What we do not know yet</p>
+   <p class="gq"><a href="#gaps">Almost no evidence on young children, on whether the learning lasts, or on cost</a>. Only 2 of the 50 trials include children of primary-school age, only 8 results in the whole review were measured weeks after the programme ended, and only 7 studies report what it cost. <a class="mas" href="#gaps">Learn more</a></p>
+   <p>Every result is given two ways: as a place among 100 students and in standard deviations (SD), the unit researchers use to compare programmes. Further down: <a href="#decide">three questions before adopting a tool</a> and <a href="#sentence">your own case in one sentence</a>. The method, every table and six programmes up close are in <a href="/brief/brief-en.pdf" data-f="/brief/brief-en.pdf">the report</a>.</p></div>
 </div></section>
 
 <section id="m1"><div class="w">
-  <div class="ap"><p class="rot">Main message 1 of 3</p><h2>Generative AI helps students learn, modestly</h2>
+  <div class="ap"><p class="rot">Main message 1 of 3</p><h2>Generative AI helps students learn, a little</h2>
   <p class="lead">On tests taken without the AI, students who used it scored +0.15 standard deviations higher on average. Out of 100 students, the one in the middle moves from the 50th place to the 56th.</p></div>
   <div class="cf" style="margin-top:0"><div><b>+0.15 SD</b><span>Average gain on tests taken without the AI, across 50 randomized trials. The 95% confidence interval runs from +0.08 to +0.21.</span></div><div><b>56th</b><span>The place, among 100 students, where the one in the middle ends up. The 50th means no change.</span></div><div><b>50</b><span>randomized trials of generative AI, 59 results, from a living review of 117 studies.</span></div></div>
   <div class="sup"><div><h3><i>1.1</i>A little more than a typical programme, and far from a human tutor</h3>
     <p>A typical education programme achieves 0.10 SD, the 54th place. One-to-one tutoring by a person achieves 0.40 SD in trials, the 66th. The adaptive software that came before ChatGPT, tested in its own separate trials, reaches +0.19 SD, the 57th.</p></div>
     <figure class="fig"><p class="ft">Where the student in the middle ends up, among 100</p><p class="toca">Tap a row to see what it is and the trials behind it</p><div class="rws" data-g="m1a"></div><p class="pie">The dot is the average; the line is the range where the true figure most likely lies. The dashed line is the 50th place: no change.</p></figure></div>
-  <div class="sup"><div><h3><i>1.2</i>On external tests, the gain almost disappears</h3>
+  <div class="sup"><div><h3><i>1.2</i>On exams the researchers did not write, the gain almost disappears</h3>
     <p>+0.18 SD on tests written by the researchers (41 trials). +0.04 SD on external tests or school exams, and only 5 trials used one.</p></div>
     <figure class="fig"><p class="ft">Generative AI, by who wrote the test</p><div class="rws" data-g="m1b"></div></figure></div>
   <div class="sup"><div><h3><i>1.3</i>Large trials find less</h3>
@@ -211,13 +220,13 @@ body{overflow-x:clip}
 </div></section>
 
 <section id="m2"><div class="w">
-  <div class="ap"><p class="rot">Main message 2 of 3</p><h2>What the AI is compared with changes the answer</h2>
+  <div class="ap"><p class="rot">Main message 2 of 3</p><h2>Compared with a regular class, AI helps. Added to software a school already uses, it adds little</h2>
   <p class="lead">A trial compares students who got the AI with students who did something else. Against regular classes, +0.13 SD. Against the same software without its AI feature, +0.08 SD, which could be nothing.</p></div>
-  <div class="sup"><div><h3><i>2.1</i>Inside each trial: what did the other group do?</h3>
+  <div class="sup"><div><h3><i>2.1</i>What did the students without AI do instead?</h3>
     <p>Three kinds of comparison, three different questions. Against regular classes, the trial asks whether the whole programme is worth offering. Against the same activity without AI, whether studying with AI beats the same time without it. Against the same software without its AI feature, what the AI adds to software a school already has.</p>
     <p>That last comparison rests largely on one trial with adults: without it, +0.02 SD, the 51st place. The trials were not designed to detect differences this small, so read the rows as a description, not as proof.</p></div>
     <figure class="fig"><p class="ft">Generative AI, by what the other group did</p><p class="toca">Tap a row to see the trials that made that comparison</p><div class="rws" data-g="m2a"></div><p class="pie">Each row averages different trials.</p></figure></div>
-  <div class="sup"><div><h3><i>2.2</i>Against the software that came before ChatGPT: no better, so far</h3>
+  <div class="sup"><div><h3><i>2.2</i>Generative AI has not done better than the software that came before ChatGPT</h3>
     <p>This is a comparison between two separate sets of trials, not inside one trial. Adaptive software means programmes from before ChatGPT that adjust the exercises to each student, such as Mindspark, Cognitive Tutor or ALEKS: 19 trials, 12 of them from our earlier systematic review (Burneo et al., 2026).</p>
     <p>It is not only mathematics: those trials cover mathematics, reading and writing. In school mathematics, where both kinds of tool have been tested, the earlier software shows larger effects so far: +0.23 SD (11 trials) against +0.07 for generative AI (9 trials). Part of the gap is probably duration: the earlier programmes ran for a school year or more, and most were compared with regular classes, an easier test to pass.</p></div>
     <figure class="fig"><p class="ft">Generative AI and earlier adaptive software, in separate trials</p><div class="rws" data-g="m2b"></div><p class="pie">No trial in these rows compares the two directly. For that comparison, see the same software without its AI feature, in 2.1.</p></figure></div>
@@ -228,7 +237,7 @@ body{overflow-x:clip}
 </div></section>
 
 <section id="m3"><div class="w">
-  <div class="ap"><p class="rot">Main message 3 of 3</p><h2>How the tool is built matters, so far only in short experiments</h2>
+  <div class="ap"><p class="rot">Main message 3 of 3</p><h2>In short experiments, tools built to give hints help, and general chatbots do not</h2>
   <p class="lead">A tool that gives hints instead of answers gains +0.26 SD in a short experiment, against +0.04 for a general chatbot. Over weeks in real courses, the trials cannot tell them apart yet.</p></div>
   <div class="sup"><div><h3><i>3.1</i>Built to teach, or built to answer</h3>
     <p>Every AI tool has two parts. The model is the intelligence, built by a large AI company. Around it sits everything else: the instructions it is given, what it knows about the curriculum and the student, and what it does when a student asks for the answer. Peps Mccrea and Jen Barker call that second part <a href="https://www.linkedin.com/posts/pepsmccrea_is-ai-good-for-learning-or-not-well-every-share-7535402716576153600-ZgCQ/" target="_blank" rel="noopener">the harness</a>. ChatGPT and a tutor such as Khanmigo can run on similar models; what differs is the harness, and that is the part a school or a ministry can judge.</p></div>
@@ -240,7 +249,7 @@ body{overflow-x:clip}
 </div></section>
 
 <section id="gaps"><div class="w">
-  <div class="ap"><p class="rot">What we do not know yet</p><h2>Little evidence on primary school, lasting learning and cost</h2>
+  <div class="ap"><p class="rot">What we do not know yet</p><h2>Almost no evidence on young children, on whether the learning lasts, or on cost</h2>
   <p class="lead">Only 2 of the 50 trials include children of primary-school age, and in neither did they use AI to learn to read or count.</p></div>
   <div class="dos"><div>
     <p>In one of those two trials the AI advised human tutors, not children; the other is a small experiment in which beginners aged 10 to 17 learned to code. What we know about early reading and mathematics comes from earlier adaptive software.</p>

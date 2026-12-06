@@ -77,6 +77,9 @@ p{margin:0 0 14px}.nota{font-size:13.5px;line-height:1.5;color:var(--mute)}
 .tres li::before{content:counter(n);font:500 clamp(34px,4vw,48px)/1 var(--serif);color:var(--az)}
 .tres h3{font:600 clamp(21px,2.3vw,26px)/1.25 var(--serif);margin:0;max-width:17em}.tres p{margin:0;max-width:38em}
 .tres.q li::before{color:var(--oro)}
+.tres h3 a{color:inherit;text-decoration:none}.tres h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.mas{white-space:nowrap;font-weight:600}.mas::after{content:"\00a0\2193"}
+.guia p.gq{font-size:16px;margin-bottom:12px}.guia p.gq>a:first-child{color:var(--ink,inherit);font-weight:600;text-decoration:none}
 /* guía, mensajes de apoyo y filas que se abren */
 .guia{background:var(--tinte);padding:18px 20px;margin-top:clamp(36px,5vw,56px)}.guia p{margin:0 0 8px;font-size:14.5px;max-width:60em}.guia ol{margin:0 0 10px;padding-left:22px;font-size:16px}.guia li{margin-bottom:2px}
 .sup{display:grid;grid-template-columns:1fr;gap:14px 48px;align-items:start;border-top:1px solid var(--line);padding:26px 0}.sup>*{min-width:0}
@@ -170,7 +173,7 @@ body{overflow-x:clip}
 </head>
 <body>
 <div class="barra"><div class="w"><a class="marca" href="/"><svg viewBox="0 0 130 60" width="46" height="22" aria-hidden="true"><path d="M4 30 L16 8 L28 52 L40 14 L50 44 L58 30 L126 30" fill="none" stroke="#111827" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><line x1="58" y1="30" x2="126" y2="30" stroke="#B8842B" stroke-width="7" stroke-linecap="round"/></svg><span>Evidenc<b>IA</b></span></a>
-<nav id="nv"><a href="#m1">Mensagens principais</a><a href="#gaps">O que não sabemos</a><a href="#decide">Se você decidir</a><a href="#sentence">Seu caso</a><a class="lg" href="/brief/" lang="en" hreflang="en">EN</a><a class="lg" href="/brief/es/" lang="es" hreflang="es">ES</a><a class="lg on" href="/brief/pt/" lang="pt" hreflang="pt">PT</a><a class="lg" href="/brief/fr/" lang="fr" hreflang="fr">FR</a><a class="bt" href="/brief/brief-pt.pdf" data-f="/brief/brief-pt.pdf">Ler em PDF</a></nav></div></div>
+<nav id="nv"><a href="#guide">Mensagens principais</a><a href="#gaps">O que não sabemos</a><a href="#decide">Se você decidir</a><a href="#sentence">Seu caso</a><a class="lg" href="/brief/" lang="en" hreflang="en">EN</a><a class="lg" href="/brief/es/" lang="es" hreflang="es">ES</a><a class="lg on" href="/brief/pt/" lang="pt" hreflang="pt">PT</a><a class="lg" href="/brief/fr/" lang="fr" hreflang="fr">FR</a><a class="bt" href="/brief/brief-pt.pdf" data-f="/brief/brief-pt.pdf">Ler em PDF</a></nav></div></div>
 
 <header class="hero"><div class="w">
   <div class="chip">Relatório EvidencIA · Versão preliminar · Dezembro de 2026</div>
@@ -189,19 +192,25 @@ body{overflow-x:clip}
 </div></section>
 
 <section id="guide"><div class="w">
-  <div class="guia"><p class="rot">Nesta página</p>
-   <ol><li><a href="#m1">Três mensagens principais</a>, cada uma com as evidências que a sustentam. Toque em qualquer linha de uma figura para ver o que ela significa e os ensaios por trás dela.</li><li><a href="#gaps">O que ainda não sabemos.</a></li><li><a href="#decide">Três perguntas antes de adotar uma ferramenta.</a></li><li><a href="#sentence">O seu caso</a>, em uma frase.</li></ol>
-   <p>Cada resultado aparece de duas formas: como uma posição entre 100 estudantes e em desvios-padrão (DP), a unidade que os pesquisadores usam para comparar programas. O método, todas as tabelas e seis programas vistos de perto estão <a href="/brief/brief-pt.pdf" data-f="/brief/brief-pt.pdf">no relatório</a>.</p></div>
+  <div class="ap"><p class="rot">A versão curta</p><h2>Três mensagens principais</h2></div>
+  <ol class="tres">
+   <li><h3><a href="#m1">A IA generativa ajuda os estudantes a aprender, um pouco</a></h3><p>Em provas feitas sem a IA, o estudante do meio entre 100 passa da posição 50 para a posição 56, um ganho de +0,15 desvios-padrão (DP). É um pouco mais do que alcança o programa educacional típico e muito menos do que um tutor humano. <a class="mas" href="#m1">Saiba mais</a></p></li>
+   <li><h3><a href="#m2">Em comparação com uma aula regular, a IA ajuda. Somada a um software que a escola já usa, acrescenta pouco</a></h3><p>Quando os outros estudantes tiveram apenas suas aulas regulares, o ganho é de +0,13 DP. Quando os dois grupos usaram o mesmo software e só um deles tinha o recurso de IA, é de +0,08 DP, um ganho que pode ser nulo. <a class="mas" href="#m2">Saiba mais</a></p></li>
+   <li><h3><a href="#m3">Em experimentos curtos, as ferramentas feitas para dar dicas ajudam, e os chatbots de uso geral não</a></h3><p>Uma ferramenta que dá dicas em vez de respostas obtém um ganho de +0,26 DP em um experimento curto. Um chatbot de uso geral obtém +0,04, um ganho que pode ser nulo. Ao longo de semanas, em cursos reais, os ensaios ainda não conseguem distinguir os dois. <a class="mas" href="#m3">Saiba mais</a></p></li>
+  </ol>
+  <div class="guia"><p class="rot">O que ainda não sabemos</p>
+   <p class="gq"><a href="#gaps">Quase nenhuma evidência sobre crianças pequenas, sobre se a aprendizagem dura ou sobre o custo</a>. Apenas 2 dos 50 ensaios incluem crianças em idade dos anos iniciais do ensino fundamental, apenas 8 resultados em toda a revisão foram medidos semanas depois do fim do programa, e apenas 7 estudos informam quanto custou. <a class="mas" href="#gaps">Saiba mais</a></p>
+   <p>Cada resultado aparece de duas formas: como uma posição entre 100 estudantes e em desvios-padrão (DP), a unidade que os pesquisadores usam para comparar programas. Mais abaixo: <a href="#decide">três perguntas antes de adotar uma ferramenta</a> e <a href="#sentence">o seu caso em uma frase</a>. O método, todas as tabelas e seis programas vistos de perto estão <a href="/brief/brief-pt.pdf" data-f="/brief/brief-pt.pdf">no relatório</a>.</p></div>
 </div></section>
 
 <section id="m1"><div class="w">
-  <div class="ap"><p class="rot">Mensagem principal 1 de 3</p><h2>A IA generativa ajuda os estudantes a aprender, de forma modesta</h2>
-  <p class="lead">Em provas feitas sem a IA, os estudantes que a usaram tiveram, em média, notas +0,15 desvios-padrão mais altas. Entre 100 estudantes, o do meio passa da posição 50 para a posição 56.</p></div>
-  <div class="cf" style="margin-top:0"><div><b>+0,15 DP</b><span>Ganho médio em provas feitas sem a IA, em 50 ensaios aleatorizados. O intervalo de confiança de 95% vai de +0,08 a +0,21.</span></div><div><b>56</b><span>A posição, entre 100 estudantes, em que fica o estudante do meio. A posição 50 significa que nada mudou.</span></div><div><b>50</b><span>ensaios aleatorizados de IA generativa, 59 resultados, de uma revisão viva de 117 estudos.</span></div></div>
+  <div class="ap"><p class="rot">Mensagem principal 1 de 3</p><h2>A IA generativa ajuda os estudantes a aprender, um pouco</h2>
+  <p class="lead">Nas provas feitas sem a IA, os estudantes que a usaram tiveram, em média, notas +0,15 desvios-padrão mais altas. Entre 100 estudantes, o do meio passa da posição 50 para a posição 56.</p></div>
+  <div class="cf" style="margin-top:0"><div><b>+0,15 DP</b><span>Ganho médio em provas feitas sem a IA, em 50 ensaios aleatorizados. O intervalo de confiança de 95% vai de +0,08 a +0,21.</span></div><div><b>56</b><span>A posição, entre 100 estudantes, em que fica o estudante do meio. A posição 50 indica nenhuma mudança.</span></div><div><b>50</b><span>ensaios aleatorizados de IA generativa, 59 resultados, de uma revisão viva de 117 estudos.</span></div></div>
   <div class="sup"><div><h3><i>1.1</i>Um pouco mais do que um programa típico, e longe de um tutor humano</h3>
     <p>Um programa educacional típico alcança 0,10 DP, a posição 54. A tutoria individual feita por uma pessoa alcança 0,40 DP nos ensaios, a posição 66. O software adaptativo anterior ao ChatGPT, testado em ensaios próprios e separados, chega a +0,19 DP, a posição 57.</p></div>
-    <figure class="fig"><p class="ft">Onde fica o estudante do meio, entre 100</p><p class="toca">Toque em uma linha para ver o que ela representa e os ensaios em que se baseia</p><div class="rws" data-g="m1a"></div><p class="pie">O ponto é a média; a linha é a faixa em que o valor verdadeiro provavelmente está. A linha tracejada é a posição 50: nenhuma mudança.</p></figure></div>
-  <div class="sup"><div><h3><i>1.2</i>Em testes externos, o ganho quase desaparece</h3>
+    <figure class="fig"><p class="ft">Onde fica o estudante do meio, entre 100</p><p class="toca">Toque em uma linha para ver o que ela representa e os ensaios por trás dela</p><div class="rws" data-g="m1a"></div><p class="pie">O ponto é a média; a linha é a faixa em que o valor verdadeiro provavelmente está. A linha tracejada é a posição 50: nenhuma mudança.</p></figure></div>
+  <div class="sup"><div><h3><i>1.2</i>Nas provas que não foram elaboradas pelos pesquisadores, o ganho quase desaparece</h3>
     <p>+0,18 DP em testes elaborados pelos pesquisadores (41 ensaios). +0,04 DP em testes externos ou provas da escola, e apenas 5 ensaios usaram um desses.</p></div>
     <figure class="fig"><p class="ft">IA generativa, segundo quem elaborou o teste</p><div class="rws" data-g="m1b"></div></figure></div>
   <div class="sup"><div><h3><i>1.3</i>Os ensaios grandes encontram menos</h3>
@@ -211,42 +220,42 @@ body{overflow-x:clip}
 </div></section>
 
 <section id="m2"><div class="w">
-  <div class="ap"><p class="rot">Mensagem principal 2 de 3</p><h2>Aquilo com que a IA é comparada muda a resposta</h2>
-  <p class="lead">Um ensaio compara estudantes que receberam a IA com estudantes que fizeram outra coisa. Em comparação com as aulas regulares, +0,13 DP. Em comparação com o mesmo software sem o recurso de IA, +0,08 DP, um ganho que pode ser nulo.</p></div>
-  <div class="sup"><div><h3><i>2.1</i>Dentro de cada ensaio: o que o outro grupo fez?</h3>
-    <p>Três tipos de comparação, três perguntas diferentes. Em comparação com as aulas regulares, o ensaio pergunta se vale a pena oferecer o programa inteiro. Em comparação com a mesma atividade sem IA, se estudar com IA é melhor do que passar o mesmo tempo sem ela. Em comparação com o mesmo software sem o recurso de IA, o que a IA acrescenta a um software que a escola já tem.</p>
+  <div class="ap"><p class="rot">Mensagem principal 2 de 3</p><h2>Em comparação com uma aula regular, a IA ajuda. Somada a um software que a escola já usa, acrescenta pouco</h2>
+  <p class="lead">Um ensaio compara estudantes que usaram a IA com estudantes que fizeram outra coisa. Em comparação com as aulas regulares, +0,13 DP. Em comparação com o mesmo software sem o recurso de IA, +0,08 DP, um ganho que pode ser nulo.</p></div>
+  <div class="sup"><div><h3><i>2.1</i>O que os estudantes sem IA fizeram em vez disso?</h3>
+    <p>Três tipos de comparação, três perguntas diferentes. Em comparação com as aulas regulares, o ensaio pergunta se vale a pena oferecer o programa inteiro. Em comparação com a mesma atividade sem IA, pergunta se estudar com IA é melhor do que passar o mesmo tempo sem ela. Em comparação com o mesmo software sem o recurso de IA, pergunta o que a IA acrescenta a um software que a escola já tem.</p>
     <p>Essa última comparação se apoia em grande parte em um único ensaio com adultos: sem ele, +0,02 DP, a posição 51. Os ensaios não foram desenhados para detectar diferenças tão pequenas, por isso leia as linhas como uma descrição, não como uma prova.</p></div>
     <figure class="fig"><p class="ft">IA generativa, segundo o que o outro grupo fez</p><p class="toca">Toque em uma linha para ver os ensaios que fizeram essa comparação</p><div class="rws" data-g="m2a"></div><p class="pie">Cada linha é a média de ensaios diferentes.</p></figure></div>
-  <div class="sup"><div><h3><i>2.2</i>Em comparação com o software anterior ao ChatGPT: não é melhor, até agora</h3>
-    <p>Esta é uma comparação entre dois conjuntos separados de ensaios, não dentro de um mesmo ensaio. Software adaptativo são os programas anteriores ao ChatGPT que ajustam os exercícios a cada estudante, como Mindspark, Cognitive Tutor ou ALEKS: 19 ensaios, 12 deles da nossa revisão sistemática anterior (Burneo et al., 2026).</p>
-    <p>Não se trata só de matemática: esses ensaios abrangem matemática, leitura e escrita. Na matemática escolar, onde os dois tipos de ferramenta foram testados, o software anterior mostra efeitos maiores até agora: +0,23 DP (11 ensaios) contra +0,07 na IA generativa (9 ensaios). Parte da diferença provavelmente se deve à duração: os programas anteriores duraram um ano letivo ou mais, e a maioria foi comparada com aulas regulares, um teste mais fácil de passar.</p></div>
+  <div class="sup"><div><h3><i>2.2</i>A IA generativa não se saiu melhor do que o software anterior ao ChatGPT</h3>
+    <p>Esta é uma comparação entre dois conjuntos separados de ensaios, não dentro de um mesmo ensaio. Software adaptativo significa programas anteriores ao ChatGPT que ajustam os exercícios a cada estudante, como Mindspark, Cognitive Tutor ou ALEKS: 19 ensaios, 12 deles da nossa revisão sistemática anterior (Burneo et al., 2026).</p>
+    <p>Não se trata só de matemática: esses ensaios abrangem matemática, leitura e escrita. Na matemática escolar, em que os dois tipos de ferramenta foram testados, o software anterior mostra efeitos maiores até agora: +0,23 DP (11 ensaios) contra +0,07 da IA generativa (9 ensaios). Parte da diferença provavelmente se deve à duração: os programas anteriores duraram um ano letivo ou mais, e a maioria foi comparada com as aulas regulares, um teste mais fácil de passar.</p></div>
     <figure class="fig"><p class="ft">IA generativa e software adaptativo anterior, em ensaios separados</p><div class="rws" data-g="m2b"></div><p class="pie">Nenhum ensaio nestas linhas compara os dois diretamente. Para essa comparação, veja o mesmo software sem o recurso de IA, em 2.1.</p></figure></div>
   <div class="sup"><div><h3><i>2.3</i>Em comparação com tutores humanos: nenhuma diferença clara, em três ensaios</h3>
-    <p>Em uma sessão de uma hora de preparação para um exame de admissão à pós-graduação, tutores de IA e tutores humanos especialistas produziram ganhos que os autores chamam de equivalentes (<a href="/estudios/#tutor-ia-vs-tutoria-humana-gre-2026">Northcutt et al., 2026</a>). Na plataforma Eedi, um tutor de IA cujas mensagens eram revisadas por um tutor humano se saiu mais ou menos tão bem quanto o tutor humano sozinho (<a href="/estudios/#learnlm-eedi-reino-unido-2025">LearnLM Team e Eedi, 2025</a>). Em um segundo ensaio, nem o tutor de IA nem o tutor humano elevaram as notas em um teste externo (<a href="/estudios/#learnlm-eedi-reino-unido-2026">LearnLM Team e Eedi, 2026</a>).</p></div>
+    <p>Em uma sessão de uma hora de preparação para um exame de admissão à pós-graduação, tutores de IA e tutores humanos especialistas produziram ganhos que os autores consideram equivalentes (<a href="/estudios/#tutor-ia-vs-tutoria-humana-gre-2026">Northcutt et al., 2026</a>). Na plataforma Eedi, um tutor de IA cujas mensagens eram revisadas por um tutor humano se saiu mais ou menos tão bem quanto o tutor humano sozinho (<a href="/estudios/#learnlm-eedi-reino-unido-2025">LearnLM Team e Eedi, 2025</a>). Em um segundo ensaio, nem o tutor de IA nem o tutor humano elevaram as notas em um teste externo (<a href="/estudios/#learnlm-eedi-reino-unido-2026">LearnLM Team e Eedi, 2026</a>).</p></div>
     <p class="cita" style="margin-top:0">A IA generativa ainda não mostrou que se sai melhor do que o software adaptativo ao qual se soma ou que substitui.</p></div>
   <p class="enrep">No relatório: seções 4 e 5.</p>
 </div></section>
 
 <section id="m3"><div class="w">
-  <div class="ap"><p class="rot">Mensagem principal 3 de 3</p><h2>A forma como a ferramenta é construída importa, por enquanto só em experimentos curtos</h2>
+  <div class="ap"><p class="rot">Mensagem principal 3 de 3</p><h2>Em experimentos curtos, as ferramentas feitas para dar dicas ajudam, e os chatbots de uso geral não</h2>
   <p class="lead">Uma ferramenta que dá dicas em vez de respostas ganha +0,26 DP em um experimento curto, contra +0,04 de um chatbot de uso geral. Ao longo de semanas em cursos reais, os ensaios ainda não conseguem distinguir uma da outra.</p></div>
   <div class="sup"><div><h3><i>3.1</i>Feita para ensinar ou feita para responder</h3>
-    <p>Toda ferramenta de IA tem duas partes. O modelo é a inteligência, construído por uma grande empresa de IA. Em volta dele fica todo o resto: as instruções que ele recebe, o que ele sabe sobre o currículo e sobre o estudante, e o que ele faz quando um estudante pede a resposta. Peps Mccrea e Jen Barker chamam essa segunda parte de <a href="https://www.linkedin.com/posts/pepsmccrea_is-ai-good-for-learning-or-not-well-every-share-7535402716576153600-ZgCQ/" target="_blank" rel="noopener">harness, o arcabouço</a>. O ChatGPT e um tutor como o Khanmigo podem funcionar sobre modelos parecidos. O que muda é o arcabouço, e é essa a parte que uma escola ou um ministério pode avaliar.</p></div>
-    <figure class="fig"><p class="ft">IA generativa, por tipo de ferramenta e tipo de estudo</p><p class="toca">Toque em uma linha para ver os ensaios</p><div class="rws" data-g="m3a"></div><p class="pie">Experimento curto: uma sessão organizada pelos pesquisadores, geralmente uma só. Curso real: a ferramenta usada no ensino regular ao longo de semanas.</p></figure></div>
+    <p>Toda ferramenta de IA tem duas partes. O modelo é a inteligência, construída por uma grande empresa de IA. Em volta dele fica todo o resto: as instruções que ele recebe, o que ele sabe sobre o currículo e sobre o estudante, e o que ele faz quando um estudante pede a resposta. Peps Mccrea e Jen Barker chamam essa segunda parte de <a href="https://www.linkedin.com/posts/pepsmccrea_is-ai-good-for-learning-or-not-well-every-share-7535402716576153600-ZgCQ/" target="_blank" rel="noopener">arreio</a> (em inglês, harness). O ChatGPT e um tutor como o Khanmigo podem funcionar sobre modelos parecidos. O que muda é o arreio, e essa é a parte que uma escola ou um ministério pode avaliar.</p></div>
+    <figure class="fig"><p class="ft">IA generativa, por tipo de ferramenta e tipo de estudo</p><p class="toca">Toque em uma linha para ver os ensaios</p><div class="rws" data-g="m3a"></div><p class="pie">Experimento curto: uma sessão organizada pelos pesquisadores, em geral uma só. Curso real: a ferramenta usada no ensino regular ao longo de semanas.</p></figure></div>
   <div class="sup"><div><h3><i>3.2</i>O que "experimento curto" significa aqui</h3>
-    <p>Os pesquisadores recrutam participantes e organizam uma sessão, geralmente uma só, fora do ensino regular. Ela pode acontecer em uma escola ou em uma universidade. Os artigos costumam chamá-la de experimento de laboratório. Em um ensaio de campo, a ferramenta é usada dentro de cursos reais, geralmente por semanas.</p></div>
-    <p class="cita" style="margin-top:0">Apenas 8 ensaios de campo testaram um chatbot de uso geral. Por isso, em cursos reais, a comparação continua em aberto.</p></div>
+    <p>Os pesquisadores recrutam participantes e organizam uma sessão, em geral uma só, fora do ensino regular. Ela pode acontecer em uma escola ou em uma universidade. Os artigos costumam chamá-la de experimento de laboratório. Em um ensaio de campo, a ferramenta é usada dentro de cursos reais, em geral durante semanas.</p></div>
+    <p class="cita" style="margin-top:0">Apenas 8 ensaios de campo testaram um chatbot de uso geral, por isso, nos cursos reais, a comparação continua em aberto.</p></div>
   <p class="enrep">No relatório: seções 6 e 10.</p>
 </div></section>
 
 <section id="gaps"><div class="w">
-  <div class="ap"><p class="rot">O que ainda não sabemos</p><h2>Poucas evidências sobre os anos iniciais, a aprendizagem duradoura e o custo</h2>
-  <p class="lead">Apenas 2 dos 50 ensaios incluem crianças em idade dos anos iniciais do ensino fundamental, e em nenhum deles elas usaram a IA para aprender a ler ou a contar.</p></div>
+  <div class="ap"><p class="rot">O que ainda não sabemos</p><h2>Quase nenhuma evidência sobre crianças pequenas, sobre se a aprendizagem dura ou sobre o custo</h2>
+  <p class="lead">Apenas 2 dos 50 ensaios incluem crianças em idade dos anos iniciais do ensino fundamental, e em nenhum dos dois elas usaram a IA para aprender a ler ou a contar.</p></div>
   <div class="dos"><div>
-    <p>Em um desses dois ensaios, a IA orientava tutores humanos, não as crianças. O outro é um pequeno experimento em que iniciantes de 10 a 17 anos aprenderam a programar. O que sabemos sobre leitura e matemática nos primeiros anos vem de software adaptativo anterior.</p>
+    <p>Em um desses dois ensaios, a IA orientava tutores humanos, não as crianças. O outro é um pequeno experimento em que iniciantes de 10 a 17 anos aprenderam a programar. O que sabemos sobre leitura e matemática nos primeiros anos vem do software adaptativo anterior.</p>
     <p>Em toda a revisão, apenas 8 resultados foram medidos semanas depois do fim do programa, e apenas 7 estudos informam quanto o programa custou. 12 dos 50 ensaios foram realizados em um país de renda baixa ou média.</p>
-    <p class="cita">Um zero não é uma má notícia sobre a IA. Significa que ninguém realizou o ensaio.</p>
-  </div><figure class="fig"><p class="ft">Onde os 50 ensaios foram realizados, e com quem</p><table class="t" id="gm"></table><p class="pie">Um ensaio que abrange dois níveis é contado nos dois. As seções 7, 9 e 11 do relatório tratam do que se sabe sobre os anos iniciais e sobre estudantes sem conectividade.</p></figure></div>
+    <p class="cita">Um zero não é uma má notícia sobre a IA. Significa que ninguém fez o ensaio.</p>
+  </div><figure class="fig"><p class="ft">Onde os 50 ensaios foram realizados, e com quem</p><table class="t" id="gm"></table><p class="pie">Um ensaio que abrange dois níveis é contado em ambos. As seções 7, 9 e 11 do relatório tratam do que se sabe sobre os anos iniciais do ensino fundamental e sobre estudantes sem conectividade.</p></figure></div>
 </div></section>
 
 <section id="decide"><div class="w">
