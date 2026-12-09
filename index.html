@@ -2878,15 +2878,9 @@
         <div class="sw-stage" id="sw-stage"><div class="sw-zero"></div></div>
         <div class="sw-axis" id="sw-axis"></div>
         <div class="sw-legend" id="sw-legend"></div>
-        <figcaption data-i18n="evh.axis">Efecto en el aprendizaje (DE del grupo de control)</figcaption>
+        <figcaption data-i18n="evh.axis">Efecto en el aprendizaje (desviaciones estándar)</figcaption>
       </figure>
-        <p class="section-lede chart-lede after" data-i18n="evh.p">Cada punto es un resultado de aprendizaje de los ensayos de IA generativa de la revisión sistemática viva: 68 resultados de 57 estudios, medidos con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.</p>
-      <div class="rp" id="rp" hidden>
-        <div class="section-eyebrow" data-i18n="rp.k">Papers recientes</div>
-        <h3 class="rp-h" data-i18n="rp.h">Los ensayos más nuevos de la revisión.</h3>
-        <p class="rp-p" data-i18n="rp.p">Ensayos aleatorios de IA generativa que midieron aprendizaje sin IA. Cambian cada semana; el efecto está en desviaciones estándar del grupo de control.</p>
-        <div class="rp-grid" id="rp-grid"></div>
-      </div>
+        <p class="section-lede chart-lede after" data-i18n="evh.p">Cada punto es el promedio de un ensayo de IA generativa de la revisión sistemática viva (dos puntos si probó dos usos distintos de la IA): 237 resultados de 61 ensayos, medidos con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.</p>
       <p class="rv-embed-p" data-i18n="rv.embed">Explora la revisión: filtra por tecnología, diseño, materia o nivel, y haz clic en un estudio para ver cómo se calculó su efecto.</p>
       <div class="rv-embed"><iframe id="rv-frame" src="estudios/?embed=1" title="Revisión sistemática viva de EvidencIA" scrolling="no"></iframe></div>
       <article class="publication-card brief-card" id="brief">
@@ -2895,6 +2889,12 @@
         <p class="pub-hook" data-i18n="next.brief.p">Un brief corto que sale de la revisión sistemática viva de la red: cuándo la IA mejora el aprendizaje, cuándo lo daña y qué falta saber.</p>
         <div class="pub-cta-row"><a class="pub-cta pub-cta-secondary" href="#newsletter" data-i18n="next.brief.cta">Recíbelo por el newsletter</a></div>
       </article>
+      <div class="rp" id="rp" hidden>
+        <div class="section-eyebrow" data-i18n="rp.k">Papers recientes</div>
+        <h3 class="rp-h" data-i18n="rp.h">Los ensayos más nuevos de la revisión.</h3>
+        <p class="rp-p" data-i18n="rp.p">Ensayos aleatorios de IA generativa que midieron aprendizaje sin IA. Cambian cada semana; el efecto está en desviaciones estándar.</p>
+        <div class="rp-grid" id="rp-grid"></div>
+      </div>
       <a class="bridge" href="#conector" data-i18n="br.rv">¿Tienes una pregunta concreta, para tu contexto? Pregúntale al Conector de EvidencIA</a>
     </div>
   </section>
@@ -3444,7 +3444,7 @@ const I18N = {
     'hz.cap': 'Captura original de la demo, en español · Sesión 1, el estudiante que se equivoca seguido, pantalla 13',
     'rp.k': 'Papers recientes',
     'rp.h': 'Los ensayos más nuevos de la revisión.',
-    'rp.p': 'Ensayos aleatorios de IA generativa que midieron aprendizaje sin IA. Cambian cada semana; el efecto está en desviaciones estándar del grupo de control.',
+    'rp.p': 'Ensayos aleatorios de IA generativa que midieron aprendizaje sin IA. Cambian cada semana; el efecto está en desviaciones estándar.',
     'rp.campo': 'Ensayo de campo',
     'rp.lab': 'Experimento de laboratorio',
     'rp.ef': 'Efecto en el aprendizaje',
@@ -3491,9 +3491,9 @@ const I18N = {
     'cat4.h': 'Políticas de IA',
     'cat4.p': 'políticas y guías de IA en educación, 157 de ellas de gobiernos.',
     'cat.src': 'Base del Conector de EvidencIA, corte del 16 de octubre de 2026.',
-    'evh.end': '{n} de {N} resultados encontraron un efecto mayor que cero. En promedio, {avg} DE: un estudiante en la mitad de su grupo pasaría al percentil {p}. Pero varía mucho de un estudio a otro: el diseño decide.',
-    'evh.p': 'Cada punto es un resultado de aprendizaje de los ensayos de IA generativa de la revisión sistemática viva: 68 resultados de 57 estudios, medidos con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.',
-    'evh.axis': 'Efecto en el aprendizaje (DE del grupo de control)',
+    'evh.end': '{n} de {N} puntos están por encima de cero. En promedio, {avg} DE: un estudiante en la mitad de su grupo pasaría al percentil {p}. Pero varía mucho de un ensayo a otro: el diseño decide.',
+    'evh.p': 'Cada punto es el promedio de un ensayo de IA generativa de la revisión sistemática viva (dos puntos si probó dos usos distintos de la IA): 237 resultados de 61 ensayos, medidos con una prueba sin IA. A la derecha del cero, la IA mejoró el aprendizaje; a la izquierda, lo empeoró.',
+    'evh.axis': 'Efecto en el aprendizaje (desviaciones estándar)',
     'evh.link': 'Abrir la revisión sistemática viva',
     'tc.red.t': 'Quiénes somos y cómo trabajamos',
     'soc.conv': 'Convocada por',
@@ -3946,7 +3946,7 @@ const I18N = {
     'hz.cap': 'The same screen in the English version of the demo. The review was done on the Spanish version: session 1, the student who often makes mistakes, screen 13.',
     'rp.k': 'Recent papers',
     'rp.h': 'The newest trials in the review.',
-    'rp.p': 'Randomized trials of generative AI that measured learning without AI. The list is updated every week; effects are in standard deviations of the control group.',
+    'rp.p': 'Randomized trials of generative AI that measured learning without AI. The list is updated every week; effects are in standard deviations.',
     'rp.campo': 'Field trial',
     'rp.lab': 'Lab experiment',
     'rp.ef': 'Effect on learning',
@@ -3993,9 +3993,9 @@ const I18N = {
     'cat4.h': 'AI policies',
     'cat4.p': 'AI-in-education policies and guides, 157 of them from governments.',
     'cat.src': 'EvidencIA Connector evidence base, as of 16 October 2026.',
-    'evh.end': '{n} of {N} results found an effect above zero. On average, {avg} SD: a student in the middle of the group would move up to percentile {p}. But it varies a lot from study to study: design is what makes the difference.',
-    'evh.p': 'Each dot is a learning result from the generative AI trials in the living systematic review: 68 results from 57 studies, measured with a test taken without AI. Right of zero, AI improved learning; left of zero, it made it worse.',
-    'evh.axis': 'Effect on learning (SD of the control group)',
+    'evh.end': '{n} of {N} dots are above zero. On average, {avg} SD: a student in the middle of the group would move up to percentile {p}. But it varies a lot from trial to trial: design is what makes the difference.',
+    'evh.p': 'Each dot is the average of one generative AI trial in the living systematic review (two dots if it tested two different uses of AI): 237 results from 61 trials, measured with a test taken without AI. Right of zero, AI improved learning; left of zero, it made it worse.',
+    'evh.axis': 'Effect on learning (standard deviations)',
     'evh.link': 'Open the living systematic review',
     'tc.red.t': 'Who we are and how we work',
     'soc.conv': 'Convened by',
@@ -4448,7 +4448,7 @@ const I18N = {
     'hz.cap': 'A mesma tela na versão em português da demo. A revisão foi feita na versão em espanhol: sessão 1, o estudante que erra com frequência, tela 13.',
     'rp.k': 'Artigos recentes',
     'rp.h': 'Os ensaios mais novos da revisão.',
-    'rp.p': 'Ensaios aleatorizados de IA generativa que mediram a aprendizagem sem IA. Mudam toda semana; o efeito está em desvios padrão do grupo de controle.',
+    'rp.p': 'Ensaios aleatorizados de IA generativa que mediram a aprendizagem sem IA. Mudam toda semana; o efeito está em desvios-padrão.',
     'rp.campo': 'Ensaio de campo',
     'rp.lab': 'Experimento de laboratório',
     'rp.ef': 'Efeito na aprendizagem',
@@ -4495,9 +4495,9 @@ const I18N = {
     'cat4.h': 'Políticas de IA',
     'cat4.p': 'políticas e guias de IA na educação, 157 delas de governos.',
     'cat.src': 'Base do Conector da EvidencIA, data de corte: 16 de outubro de 2026.',
-    'evh.end': '{n} de {N} resultados encontraram um efeito acima de zero. Em média, {avg} DP: um estudante no meio do grupo passaria ao percentil {p}. Mas varia muito de um estudo para outro: o desenho decide.',
-    'evh.p': 'Cada ponto é um resultado de aprendizagem dos ensaios de IA generativa da revisão sistemática viva: 68 resultados de 57 estudos, medidos com uma prova sem IA. À direita do zero, a IA melhorou a aprendizagem; à esquerda, piorou.',
-    'evh.axis': 'Efeito na aprendizagem (DP do grupo de controle)',
+    'evh.end': '{n} de {N} pontos estão acima de zero. Em média, {avg} DP: um estudante no meio do grupo passaria ao percentil {p}. Mas varia muito de um ensaio para outro: o desenho decide.',
+    'evh.p': 'Cada ponto é a média de um ensaio de IA generativa da revisão sistemática viva (dois pontos se testou dois usos diferentes da IA): 237 resultados de 61 ensaios, medidos com uma prova sem IA. À direita do zero, a IA melhorou a aprendizagem; à esquerda, piorou.',
+    'evh.axis': 'Efeito na aprendizagem (desvios-padrão)',
     'evh.link': 'Abrir a revisão sistemática viva',
     'tc.red.t': 'Quem somos e como trabalhamos',
     'soc.conv': 'Convocada por',
@@ -4950,7 +4950,7 @@ const I18N = {
     'hz.cap': 'Le même écran dans la version française de la démo. L’examen a porté sur la version espagnole : séance 1, l’élève qui se trompe souvent, écran 13.',
     'rp.k': 'Articles récents',
     'rp.h': 'Les essais les plus récents de la revue de littérature.',
-    'rp.p': 'Essais randomisés portant sur l’IA générative et ayant mesuré l’apprentissage sans IA. La liste est mise à jour chaque semaine ; l’effet est exprimé en écarts types du groupe témoin.',
+    'rp.p': 'Essais randomisés portant sur l’IA générative et ayant mesuré l’apprentissage sans IA. La liste est mise à jour chaque semaine ; l’effet est exprimé en écarts types.',
     'rp.campo': 'Essai de terrain',
     'rp.lab': 'Expérience en laboratoire',
     'rp.ef': 'Effet sur l’apprentissage',
@@ -4997,9 +4997,9 @@ const I18N = {
     'cat4.h': 'Politiques d’IA',
     'cat4.p': 'politiques et guides sur l’IA en éducation, dont 157 de gouvernements.',
     'cat.src': 'Base du Connecteur EvidencIA, arrêtée au 16 octobre 2026.',
-    'evh.end': '{n} résultats sur {N} ont trouvé un effet supérieur à zéro. En moyenne, {avg} ET : un élève au milieu du groupe passerait au {p}e centile. Mais cela varie beaucoup d’une étude à l’autre : c’est la conception qui fait la différence.',
-    'evh.p': 'Chaque point est un résultat d’apprentissage des essais d’IA générative de la revue systématique vivante : 68 résultats de 57 études, mesurés avec un test sans IA. À droite de zéro, l’IA a amélioré l’apprentissage ; à gauche, elle l’a dégradé.',
-    'evh.axis': 'Effet sur l’apprentissage (ET du groupe témoin)',
+    'evh.end': '{n} points sur {N} sont au-dessus de zéro. En moyenne, {avg} ET : un élève au milieu du groupe passerait au {p}e centile. Mais cela varie beaucoup d’un essai à l’autre : c’est la conception qui fait la différence.',
+    'evh.p': 'Chaque point est la moyenne d’un essai d’IA générative de la revue systématique vivante (deux points s’il a testé deux usages différents de l’IA) : 237 résultats de 61 essais, mesurés par un test passé sans IA. À droite du zéro, l’IA a amélioré l’apprentissage ; à gauche, elle l’a dégradé.',
+    'evh.axis': 'Effet sur l’apprentissage (écarts types)',
     'evh.link': 'Ouvrir la revue systématique vivante',
     'tc.red.t': 'Qui nous sommes et comment nous travaillons',
     'soc.conv': 'Convoqué par',
@@ -5312,7 +5312,7 @@ const I18N = {
 
 
 // Evidencia: gráfico de bosque que se desplaza solo, con los resultados de IA generativa que entran al promedio del informe (lo escribe actualizar_portada_revision.py; no editar a mano).
-const FOREST = [{"c": "Hou et al. (2026)", "g": 1.13, "t": "orientacion", "id": "eeuu-guia-instruccional-ia-2026"}, {"c": "Kumar et al. (2026)", "g": 0.98, "t": "tutor", "id": "estados-unidos-coach-ia-comunicacion-empatica-2026"}, {"c": "Yang, Van Alstyne y Dellarocas (2026)", "g": 0.81, "t": "tutor", "id": "estados-unidos-tutor-ia-voz-finanzas-2026"}, {"c": "Ba et al. (2024)", "g": 0.74, "t": "tutor", "id": "china-pediatria-chatgpt-2024"}, {"c": "Kestin et al. (2025)", "g": 0.63, "t": "tutor", "id": "kestin-harvard-2025"}, {"c": "Wen et al. (2026)", "g": 0.61, "t": "orientacion", "id": "china-chatgpt-odontologia-realidad-virtual-2026"}, {"c": "Huang et al. (2025)", "g": 0.6, "t": "abierta", "id": "china-odontologia-chatgpt-2025"}, {"c": "Yang et al. (2025)", "g": 0.58, "t": "abierta", "id": "corea-del-sur-chatbot-busqueda-aprendizaje-2025"}, {"c": "Wong y Qiu (2026)", "g": 0.54, "t": "orientacion", "id": "pensar-primero-singapur-2026"}, {"c": "Chen et al. (2026)", "g": 0.54, "t": "tutor", "id": "estados-unidos-autoexplicacion-llm-calculo-2026"}, {"c": "Kavadella et al. (2024)", "g": 0.53, "t": "abierta", "id": "chipre-odontologia-chatgpt-2024"}, {"c": "Taneja, Singh y Goel (2026)", "g": 0.5, "t": "tutor", "id": "estados-unidos-ia-multimodal-biologia-2026"}, {"c": "Heldreth et al. (2026)", "g": 0.49, "t": "tutor", "id": "estados-unidos-learn-your-way-2026"}, {"c": "Gan et al. (2024)", "g": 0.4, "t": "abierta", "id": "china-ortopedia-chatgpt-2024"}, {"c": "Lira et al. (2026)", "g": 0.37, "t": "abierta", "id": "eeuu-escritura-coach-ia-2026"}, {"c": "Pardos y Bhandari (2024)", "g": 0.37, "t": "tutor", "id": "mturk-pistas-chatgpt-algebra-estadistica-2024"}, {"c": "Harrison et al. (2026)", "g": 0.33, "t": "tutor", "id": "reino-unido-medly-tutor-ia-2026"}, {"c": "Northcutt et al. (2026)", "g": 0.32, "t": "tutor", "id": "tutor-ia-vs-tutoria-humana-gre-2026"}, {"c": "Li et al. (2026)", "g": 0.32, "t": "tutor", "id": "ia-disenada-docentes-li-2026"}, {"c": "Hou et al. (2026)", "g": 0.32, "t": "orientacion", "id": "eeuu-guia-instruccional-ia-2026"}, {"c": "Autor et al. (2026)", "g": 0.32, "t": "abierta", "id": "estados-unidos-asistente-ia-patentes-abogados-2026"}, {"c": "LearnLM Team y Fab AI (2026)", "g": 0.3, "t": "tutor", "id": "gemini-sierra-leona-2026"}, {"c": "Northcutt et al. (2026)", "g": 0.29, "t": "tutor", "id": "tutor-ia-vs-tutoria-humana-gre-2026"}, {"c": "Kazemitabaar et al. (2023)", "g": 0.28, "t": "abierta", "id": "canada-generadores-codigo-2023"}, {"c": "Contractor y Reyes (2026)", "g": 0.28, "t": "abierta", "id": "eeuu-middlebury-chatgpt-aprendizaje-2026"}, {"c": "Vanzo et al. (2025)", "g": 0.25, "t": "tutor", "id": "italia-tutor-tareas-gpt4-2025"}, {"c": "LearnLM Team y Eedi (2025)", "g": 0.24, "t": "tutor", "id": "learnlm-eedi-reino-unido-2025"}, {"c": "De Simone et al. (2025)", "g": 0.24, "t": "tutor", "id": "nigeria-edo-2025"}, {"c": "Fischer et al. (2025)", "g": 0.23, "t": "tutor", "id": "alemania-tutor-lectura-ia-2025"}, {"c": "Dai et al. (2025)", "g": 0.21, "t": "tutor", "id": "china-retroalimentacion-ia-2025"}, {"c": "Barrera-Osorio y Muñoz-Morales (2026)", "g": 0.21, "t": "docentes", "id": "shaia-bogota-2026"}, {"c": "LearnLM Team y Eedi (2025)", "g": 0.14, "t": "tutor", "id": "learnlm-eedi-reino-unido-2025"}, {"c": "Meyer et al. (2024)", "g": 0.13, "t": "tutor", "id": "escritura-meyer-2024"}, {"c": "Zhang et al. (2024)", "g": 0.11, "t": "tutor", "id": "estados-unidos-cuentos-ia-lenguaje-matematico-2024"}, {"c": "Wang et al. (2025)", "g": 0.1, "t": "docentes", "id": "tutor-copilot-eeuu-2025"}, {"c": "Lehmann et al. (2025)", "g": 0.09, "t": "abierta", "id": "alemania-paises-bajos-programacion-llm-2024"}, {"c": "Oreopoulos et al. (2026)", "g": 0.07, "t": "tutor", "id": "estados-unidos-numi-2026"}, {"c": "Maier et al. (2026)", "g": 0.06, "t": "abierta", "id": "reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026"}, {"c": "Oreopoulos y Low (2026)", "g": 0.05, "t": "tutor", "id": "khanmigo-tennessee-2026"}, {"c": "Franco et al. (2026)", "g": 0.04, "t": "abierta", "id": "reino-unido-ia-ayuda-o-dana-2026"}, {"c": "Wong y Qiu (2026)", "g": 0.04, "t": "orientacion", "id": "pensar-primero-singapur-2026"}, {"c": "Nie et al. (2025)", "g": 0.03, "t": "abierta", "id": "global-curso-programacion-gpt-2025"}, {"c": "LearnLM Team y Eedi (2026)", "g": 0.02, "t": "tutor", "id": "learnlm-eedi-reino-unido-2026"}, {"c": "LearnLM Team y Eedi (2026)", "g": -0.01, "t": "tutor", "id": "learnlm-eedi-reino-unido-2026"}, {"c": "Bastani et al. (2025)", "g": -0.01, "t": "tutor", "id": "bastani-turquia-2025-con-guia"}, {"c": "Singh et al. (2026)", "g": -0.02, "t": "orientacion", "id": "estados-unidos-pistas-ia-diferida-ciencia-de-datos-2026"}, {"c": "Sungu et al. (2026)", "g": -0.02, "t": "docentes", "id": "turquia-docentes-ia-2026"}, {"c": "Demszky et al. (2026)", "g": -0.03, "t": "docentes", "id": "retroalimentacion-tutores-demszky-2026"}, {"c": "Maier et al. (2026)", "g": -0.03, "t": "abierta", "id": "reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026"}, {"c": "Bassner et al. (2026)", "g": -0.07, "t": "tutor", "id": "alemania-iris-tutor-2026"}, {"c": "Thomas et al. (2025)", "g": -0.08, "t": "docentes", "id": "cmu-retroalimentacion-llm-tutores-2025"}, {"c": "Maier et al. (2026)", "g": -0.08, "t": "abierta", "id": "reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026"}, {"c": "Dickey, Mertzanidis y Psomas (2026)", "g": -0.08, "t": "orientacion", "id": "estados-unidos-evaluar-soluciones-ia-algoritmos-2026"}, {"c": "Fan et al. (2025)", "g": -0.1, "t": "abierta", "id": "china-pereza-metacognitiva-2024"}, {"c": "Franco et al. (2026)", "g": -0.12, "t": "abierta", "id": "reino-unido-ia-ayuda-o-dana-2026"}, {"c": "Meyer et al. (2026)", "g": -0.14, "t": "tutor", "id": "escritura-meyer-2026"}, {"c": "Liu et al. (2026)", "g": -0.19, "t": "abierta", "id": "estados-unidos-persistencia-ia-2026"}, {"c": "Bastani et al. (2025)", "g": -0.2, "t": "abierta", "id": "bastani-turquia-2025-sin-guia"}, {"c": "Maier et al. (2026)", "g": -0.22, "t": "abierta", "id": "reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026"}, {"c": "Meyer et al. (2026)", "g": -0.23, "t": "tutor", "id": "escritura-meyer-2026"}, {"c": "Taneja, Singh y Goel (2026)", "g": -0.23, "t": "tutor", "id": "estados-unidos-ia-multimodal-biologia-2026"}, {"c": "Liu et al. (2026)", "g": -0.28, "t": "abierta", "id": "estados-unidos-maryland-tutor-ia-2026"}, {"c": "Li (2026)", "g": -0.36, "t": "abierta", "id": "asistente-llm-practica-li-2026"}, {"c": "Kreijkes et al. (2026)", "g": -0.38, "t": "abierta", "id": "inglaterra-llm-toma-de-notas-2026"}, {"c": "Stadler et al. (2024)", "g": -0.6, "t": "abierta", "id": "pensamiento-stadler-2024"}, {"c": "Barcaui (2025)", "g": -0.64, "t": "abierta", "id": "brasil-chatgpt-retencion-2025"}, {"c": "Shen y Tamkin (2026)", "g": -0.7, "t": "abierta", "id": "shen-tamkin-habilidades-ia-2026"}, {"c": "Bergh et al. (2026)", "g": -0.8, "t": "abierta", "id": "australia-chatgpt-programacion-retencion-2026"}];
+const FOREST = [{"c": "Kao, Grant y Woltering (2025)", "g": 0.79, "t": "tutor", "id": "ia-socratica-ciencias-kao-2025"}, {"c": "Hou et al. (2026)", "g": 0.77, "t": "orientacion", "id": "eeuu-guia-instruccional-ia-2026"}, {"c": "Fan et al. (2026)", "g": 0.73, "t": "tutor", "id": "razonar-antes-ia-diagnostico-fan-2026"}, {"c": "Wen et al. (2026)", "g": 0.66, "t": "orientacion", "id": "china-chatgpt-odontologia-realidad-virtual-2026"}, {"c": "Kestin et al. (2025)", "g": 0.63, "t": "tutor", "id": "kestin-harvard-2025"}, {"c": "Huang et al. (2025)", "g": 0.6, "t": "abierta", "id": "china-odontologia-chatgpt-2025"}, {"c": "Yang, Van Alstyne y Dellarocas (2026)", "g": 0.55, "t": "tutor", "id": "estados-unidos-tutor-ia-voz-finanzas-2026"}, {"c": "Zhang et al. (2026)", "g": 0.55, "t": "orientacion", "id": "ia-regulada-docente-grupos-zhang-2026"}, {"c": "Kavadella et al. (2024)", "g": 0.53, "t": "orientacion", "id": "chipre-odontologia-chatgpt-2024"}, {"c": "Heldreth et al. (2026)", "g": 0.49, "t": "tutor", "id": "estados-unidos-learn-your-way-2026"}, {"c": "Kumar et al. (2026)", "g": 0.41, "t": "tutor", "id": "estados-unidos-coach-ia-comunicacion-empatica-2026"}, {"c": "Wong y Qiu (2026)", "g": 0.38, "t": "orientacion", "id": "pensar-primero-singapur-2026"}, {"c": "Lira et al. (2026)", "g": 0.37, "t": "abierta", "id": "eeuu-escritura-coach-ia-2026"}, {"c": "Ba et al. (2024)", "g": 0.35, "t": "tutor", "id": "china-pediatria-chatgpt-2024"}, {"c": "Harrison et al. (2026)", "g": 0.33, "t": "tutor", "id": "reino-unido-medly-tutor-ia-2026"}, {"c": "Autor et al. (2026)", "g": 0.27, "t": "abierta", "id": "estados-unidos-asistente-ia-patentes-abogados-2026"}, {"c": "Chen et al. (2026)", "g": 0.26, "t": "tutor", "id": "estados-unidos-autoexplicacion-llm-calculo-2026"}, {"c": "LearnLM Team y Fab AI (2026)", "g": 0.26, "t": "tutor", "id": "gemini-sierra-leona-2026"}, {"c": "Li et al. (2026)", "g": 0.26, "t": "tutor", "id": "ia-disenada-docentes-li-2026"}, {"c": "Gan et al. (2024)", "g": 0.25, "t": "abierta", "id": "china-ortopedia-chatgpt-2024"}, {"c": "Vanzo et al. (2025)", "g": 0.25, "t": "tutor", "id": "italia-tutor-tareas-gpt4-2025"}, {"c": "Yang et al. (2025)", "g": 0.24, "t": "abierta", "id": "corea-del-sur-chatbot-busqueda-aprendizaje-2025"}, {"c": "Contractor y Reyes (2026)", "g": 0.24, "t": "abierta", "id": "eeuu-middlebury-chatgpt-aprendizaje-2026"}, {"c": "Pardos y Bhandari (2024)", "g": 0.24, "t": "tutor", "id": "mturk-pistas-chatgpt-algebra-estadistica-2024"}, {"c": "Fischer et al. (2025)", "g": 0.23, "t": "tutor", "id": "alemania-tutor-lectura-ia-2025"}, {"c": "Kazemitabaar et al. (2023)", "g": 0.22, "t": "abierta", "id": "canada-generadores-codigo-2023"}, {"c": "De Simone et al. (2025)", "g": 0.22, "t": "orientacion", "id": "nigeria-edo-2025"}, {"c": "Zhang et al. (2024)", "g": 0.2, "t": "tutor", "id": "estados-unidos-cuentos-ia-lenguaje-matematico-2024"}, {"c": "LearnLM Team y Eedi (2025)", "g": 0.19, "t": "tutor", "id": "learnlm-eedi-reino-unido-2025"}, {"c": "Lu et al. (2026)", "g": 0.17, "t": "docentes", "id": "retroalimentacion-ia-economia-lu-2026"}, {"c": "Lehmann et al. (2025)", "g": 0.16, "t": "abierta", "id": "alemania-paises-bajos-programacion-llm-2024"}, {"c": "Barrera-Osorio y Muñoz-Morales (2026)", "g": 0.14, "t": "docentes", "id": "shaia-bogota-2026"}, {"c": "Meyer et al. (2024)", "g": 0.13, "t": "tutor", "id": "escritura-meyer-2024"}, {"c": "Taneja, Singh y Goel (2026)", "g": 0.13, "t": "tutor", "id": "estados-unidos-ia-multimodal-biologia-2026"}, {"c": "Dai et al. (2025)", "g": 0.12, "t": "tutor", "id": "china-retroalimentacion-ia-2025"}, {"c": "Bassner et al. (2026)", "g": 0.1, "t": "tutor", "id": "alemania-iris-tutor-2026"}, {"c": "Wang et al. (2025)", "g": 0.1, "t": "docentes", "id": "tutor-copilot-eeuu-2025"}, {"c": "Nie et al. (2025)", "g": 0.09, "t": "orientacion", "id": "global-curso-programacion-gpt-2025"}, {"c": "Akgun y Toker (2025)", "g": 0.09, "t": "abierta", "id": "pais-no-informado-chatgpt-google-retencion-2025"}, {"c": "Maier et al. (2026)", "g": 0.09, "t": "orientacion", "id": "reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026"}, {"c": "Hou et al. (2026)", "g": 0.08, "t": "abierta", "id": "eeuu-guia-instruccional-ia-2026"}, {"c": "Wong y Qiu (2026)", "g": 0.06, "t": "abierta", "id": "pensar-primero-singapur-2026"}, {"c": "Oreopoulos et al. (2026)", "g": 0.05, "t": "tutor", "id": "estados-unidos-numi-2026"}, {"c": "Oreopoulos y Low (2026)", "g": 0.04, "t": "tutor", "id": "khanmigo-tennessee-2026"}, {"c": "Franco et al. (2026)", "g": 0.04, "t": "abierta", "id": "reino-unido-ia-ayuda-o-dana-2026"}, {"c": "LearnLM Team y Eedi (2026)", "g": 0.01, "t": "tutor", "id": "learnlm-eedi-reino-unido-2026"}, {"c": "Bastani et al. (2025)", "g": -0.01, "t": "tutor", "id": "bastani-turquia-2025-con-guia"}, {"c": "Sungu et al. (2026)", "g": -0.02, "t": "docentes", "id": "turquia-docentes-ia-2026"}, {"c": "Demszky et al. (2026)", "g": -0.03, "t": "docentes", "id": "retroalimentacion-tutores-demszky-2026"}, {"c": "Northcutt et al. (2026)", "g": -0.05, "t": "tutor", "id": "tutor-ia-vs-tutoria-humana-gre-2026"}, {"c": "Dickey, Mertzanidis y Psomas (2026)", "g": -0.06, "t": "orientacion", "id": "estados-unidos-evaluar-soluciones-ia-algoritmos-2026"}, {"c": "Fan et al. (2025)", "g": -0.08, "t": "abierta", "id": "china-pereza-metacognitiva-2024"}, {"c": "Thomas et al. (2025)", "g": -0.08, "t": "docentes", "id": "cmu-retroalimentacion-llm-tutores-2025"}, {"c": "Li (2026)", "g": -0.09, "t": "abierta", "id": "asistente-llm-practica-li-2026"}, {"c": "Liu et al. (2026)", "g": -0.1, "t": "abierta", "id": "estados-unidos-maryland-tutor-ia-2026"}, {"c": "Fan et al. (2025)", "g": -0.12, "t": "tutor", "id": "china-pereza-metacognitiva-2024"}, {"c": "Franco et al. (2026)", "g": -0.12, "t": "orientacion", "id": "reino-unido-ia-ayuda-o-dana-2026"}, {"c": "Maier et al. (2026)", "g": -0.17, "t": "abierta", "id": "reino-unido-retroalimentacion-metacognitiva-asistente-llm-2026"}, {"c": "Meyer et al. (2026)", "g": -0.18, "t": "tutor", "id": "escritura-meyer-2026"}, {"c": "Bastani et al. (2025)", "g": -0.19, "t": "abierta", "id": "bastani-turquia-2025-sin-guia"}, {"c": "Singh et al. (2026)", "g": -0.27, "t": "orientacion", "id": "estados-unidos-pistas-ia-diferida-ciencia-de-datos-2026"}, {"c": "Kreijkes et al. (2026)", "g": -0.3, "t": "orientacion", "id": "inglaterra-llm-toma-de-notas-2026"}, {"c": "Liu et al. (2026)", "g": -0.36, "t": "abierta", "id": "estados-unidos-persistencia-ia-2026"}, {"c": "Stadler et al. (2024)", "g": -0.6, "t": "abierta", "id": "pensamiento-stadler-2024"}, {"c": "Barcaui (2025)", "g": -0.67, "t": "abierta", "id": "brasil-chatgpt-retencion-2025"}, {"c": "Shen y Tamkin (2026)", "g": -0.73, "t": "abierta", "id": "shen-tamkin-habilidades-ia-2026"}, {"c": "Bergh et al. (2026)", "g": -0.74, "t": "abierta", "id": "australia-chatgpt-programacion-retencion-2026"}];
 let SW_TIMER = null, SW_LANG = 'es';
 const SW_PASO = Math.max(90, Math.round(8000 / FOREST.length));
 function renderForest(lang) {
@@ -5332,7 +5332,7 @@ function renderForest(lang) {
   const stacks = {};
   const pos = FOREST.map(r => { const b = Math.round(Math.max(MIN, Math.min(MAX, r.g)) / BIN); stacks[b] = (stacks[b] || 0) + 1; return { b, k: stacks[b] - 1 }; });
   stage.querySelectorAll('.sw-dot, .sw-avg').forEach(d => d.remove());
-  const POOLED = 0.12, PCT = 55;
+  const POOLED = 0.11, PCT = 54;
   const avg = document.createElement('div'); avg.className = 'sw-avg'; avg.style.left = pct(POOLED) + '%';
   avg.innerHTML = '<span>' + ((I18N[SW_LANG] && I18N[SW_LANG]['evh.avg']) || 'Promedio') + ' ' + f(POOLED) + '</span>'; stage.appendChild(avg);
   const dots = FOREST.map((r, i) => {
@@ -5499,8 +5499,10 @@ fetch('estudios/').then(r => r.ok ? r.text() : Promise.reject()).then(html => {
   const D = JSON.parse(html.slice(ini, fin));
   let dic = {}, dicx = {}; const m = html.match(/pais:\s*(\{[^}]*\})/); if (m) { try { dic = JSON.parse(m[1]); } catch (_) {} }
   const mx = html.match(/const DICX = (\{.*?\}), FALX = /); if (mx) { try { const x = JSON.parse(mx[1]); dicx = {pt: x.pt.pais, fr: x.fr.pais}; } catch (_) {} }
-  const ppal = {};
-  D.filas.forEach(f => { if (f.principal && !f.con_ia && !(f.estudio in ppal)) ppal[f.estudio] = f.g; });
+  // El mismo número que el punto del ensayo en la figura: el promedio de sus resultados (reglas del 9-dic-2026).
+  const ppal = {}, grupo = {};
+  D.filas.forEach(f => { if (!f.con_ia && f.ee > 0) (grupo[f.estudio] = grupo[f.estudio] || []).push(f.g); });
+  Object.keys(grupo).forEach(k => { ppal[k] = grupo[k].reduce((a, b) => a + b, 0) / grupo[k].length; });
   const ok = D.estudios.filter(e => e.nivel1 && e.generativa && !e.fuera_del_promedio && e.url && (e.id in ppal));
   const tope = Math.max(...ok.map(e => e.anio));
   const pool = ok.filter(e => e.anio >= tope).map(e => Object.assign({}, e, {g: ppal[e.id]}))
