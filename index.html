@@ -5411,7 +5411,7 @@ renderForest(document.documentElement.lang || 'es');
   const fr = document.getElementById('rv-frame'); if (!fr) return;
   const header = () => (document.querySelector('header.site') || { offsetHeight: 0 }).offsetHeight;
   let doc = null;
-  const fit = () => { if (!doc) return; const h = doc.documentElement.scrollHeight; if (Math.abs(fr.offsetHeight - h) > 2) fr.style.height = h + 'px'; };
+  const fit = () => { if (!doc) return; const c = getComputedStyle(doc.body), h = Math.ceil(doc.body.getBoundingClientRect().height + parseFloat(c.marginTop) + parseFloat(c.marginBottom)); /* scrollHeight del documento nunca baja del alto del marco: al filtrar quedaba un hueco */ if (Math.abs(fr.offsetHeight - h) > 2) fr.style.height = h + 'px'; };
   const vp = () => {
     if (!doc) return;
     const r = fr.getBoundingClientRect(), h = Math.min(window.innerHeight - header(), fr.offsetHeight);
