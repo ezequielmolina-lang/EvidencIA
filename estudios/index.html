@@ -1102,6 +1102,8 @@ aside.detalle{position:fixed; top:0; right:0; bottom:0; width:min(680px,100%); b
   ids.forEach(id => $(id).addEventListener(id === "q" ? "input" : "change", () => { pintar(); guardar(); }));
   let ancho = 0; window.addEventListener("resize", () => { const w = $("figura").clientWidth; if (vista === "fig" && Math.abs(w - ancho) > 40) { ancho = w; pintar(); } });
   textos(); pintar();
+  const porHash = () => { let i = ""; try { i = decodeURIComponent(location.hash.slice(1)); } catch (e) {} if (Object.hasOwn(E, i)) abrir({estudio: i}, null); };
+  window.addEventListener("hashchange", porHash); porHash();
 })();
 </script>
 
