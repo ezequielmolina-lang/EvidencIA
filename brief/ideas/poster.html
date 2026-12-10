@@ -205,7 +205,7 @@ new URLSearchParams(location.search).forEach((v,k)=>{if(W[k]&&W[k].some(o=>o[0]=
 /* 5. preguntar y bajar */
 function copiar(t,b){const a=b.textContent,ok=()=>{b.textContent="Copied";setTimeout(()=>b.textContent=a,1600)};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,()=>{})}
 $$("#pq li").forEach(li=>{const b=document.createElement("button");b.type="button";b.className="lk";b.textContent="Copy";b.addEventListener("click",()=>copiar(li.querySelector("span").textContent,b));li.appendChild(b)});
-$("#bj").innerHTML=D.desc.map(d=>'<a href="/brief/'+d.f+'"><span class="i">'+d.q+'</span><span class="m">'+d.i+'</span><span class="m">PDF, '+d.pg+" pages, "+d.mb+' MB</span><span class="lk">Download</span></a>').join("")+'<a href="/brief/results.csv"><span class="i">The data</span><span class="m">English</span><span class="m">CSV, '+D.pts.length+' results, one row each</span><span class="lk">Download</span></a>';
+$("#bj").innerHTML=D.desc.map(d=>'<a href="/brief/'+d.f+'"><span class="i">'+d.q+'</span><span class="m">'+d.i+'</span><span class="m">PDF, '+d.pg+" pages, "+d.mb+' MB</span><span class="lk">Download</span></a>').join("");
 if(/[?&]demo=1/.test(location.search))revela(64);
 addEventListener("resize",()=>centra(54));
 </script>

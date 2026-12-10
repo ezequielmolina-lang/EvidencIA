@@ -323,7 +323,7 @@ body{overflow-x:clip}
 </div></section>
 
 <section id="download"><div class="w">
-  <div class="ap"><p class="rot">Descargas</p><h2>El resumen ejecutivo, el informe y los datos</h2></div>
+  <div class="ap"><p class="rot">Descargas</p><h2>El resumen ejecutivo y el informe</h2></div>
   <div class="baj"><img src="/brief/cover-es.jpg" alt="Portada del informe" width="909" height="1287" loading="lazy">
    <div><div class="dl2" id="bj"></div>
    <p class="nota" style="margin-top:14px"><span id="ci">Molina, Ezequiel, Alegría Burneo, María Andreína Cantele Saenz, Cristóbal Cobo, Verónica Díaz Hinostroza, Lelys Dinarte-Diaz, Carolina Lopez y Germán Reyes. 2026. <i>¿La IA ayuda a aprender? ¿Bajo qué condiciones?</i> Brief de EvidencIA. Borrador, diciembre de 2026. Washington, DC: Banco Mundial. redevidencia.org/brief/es</span> <button class="lk" id="cc" type="button">Copiar cita</button><br>Forma abreviada: Molina et al. (2026). Las cifras cambian cuando llegan nuevos ensayos: antes de citar, consulte en esta página la versión más reciente.</p></div></div>
@@ -432,7 +432,7 @@ $("#cc").addEventListener("click",e=>copiar($("#ci").textContent.trim(),e.target
   en=v=>v.map(d=>'<a href="'+d.f+'" data-f="'+d.f+'">'+d.i+"</a>").join(""),corto=de2("Six-page version"),largo=de2("Full brief"),
   fila=(a,x,l)=>'<div class="g"><div><span class="i">'+a+'</span><span class="m">'+x+'</span></div><div class="lgs">'+l+"</div></div>";
  $("#bj").innerHTML=fila(TX.dl_es,t("dl_es_x",{pg:pg(corto)}),en(corto))+fila(TX.dl_br,t("dl_br_x",{pg:pg(largo)}),en(largo))
-  +fila(TX.dl_data,t("dl_data_x",{n:D.pts.length}),'<a href="/brief/results.csv" data-f="/brief/results.csv">'+TX.dl_down+"</a>")+fila(TX.dl_video,TX.dl_video_x,'<span class="m">'+TX.dl_prod+"</span>")})();
+  +fila(TX.dl_video,TX.dl_video_x,'<span class="m">'+TX.dl_prod+"</span>")})();
 $$("a[data-f]").forEach(a=>a.addEventListener("click",()=>aviso("/brief/descarga/"+a.dataset.f.split("/").pop())));
 const nv=$$("#nv a");if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nv.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});$$("section[id]").forEach(s=>io.observe(s))}
 console.assert(Math.round(pool(D.pts).p)===D.gen,"the average on this page does not match the brief");
