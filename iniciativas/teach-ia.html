@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Teach + IA — EvidencIA</title>
-<meta name="description" content="Automatización de la observación de aula del marco Teach del Banco Mundial con LLMs. Estudio en Perú con 230 transcripciones de aula de primaria: aprueba el examen de certificación Teach en el 92,2% de las simulaciones." />
+<meta name="description" content="Un estudio sobre si los modelos de lenguaje pueden puntuar observaciones de aula con el marco Teach del Banco Mundial tan bien como los observadores certificados. Usa clases de primaria del Perú y está en revisión." />
 
 <link rel="apple-touch-icon" sizes="180x180" href="/img/icon/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="512x512" href="/img/icon/icon-512.png"><link rel="icon" type="image/png" sizes="192x192" href="/img/icon/icon-192.png">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
@@ -302,7 +302,7 @@
         <div class="hero-text">
           <div class="hero-eyebrow"><span data-i18n="hero.eyebrow">Iniciativa · Global · Observación de aula</span></div>
           <h1 data-i18n="hero.title">Teach <em>+ IA</em></h1>
-          <p class="hero-lede" data-i18n="hero.lede">Escalamiento de la observación de aula del Banco Mundial con LLMs. En 230 sesiones de aula de primaria en Perú, un modelo cuidadosamente calibrado alcanza los estándares de confiabilidad de observadores humanos certificados — aprueba el examen de certificación en el 92,2% de las simulaciones, con 81–99% de acuerdo a nivel de elemento.</p>
+          <p class="hero-lede" data-i18n="hero.lede">Un equipo del Banco Mundial, Harvard y Swiftscore estudia si los modelos de lenguaje pueden puntuar transcripciones de clases con la misma confiabilidad que los observadores certificados de Teach. El estudio usa clases grabadas en escuelas primarias del Perú y está en revisión.</p>
         </div>
         <div class="hero-image">
           <img src="../img/teach-primary-hd.jpg" alt="Teach Primary — manual del observador" />
@@ -361,62 +361,9 @@
   <!-- EL HALLAZGO -->
   <section class="block">
     <div class="container">
-      <div class="section-eyebrow" data-i18n="find.eyebrow">Los hallazgos</div>
-      <h2 class="section-title" data-i18n="find.title">230 sesiones de aula de primaria en Perú. Cumple el criterio de certificación de Teach.</h2>
-      <p class="section-lede" data-i18n="find.lede">La configuración óptima cumple el <b>criterio de certificación within-one-point de Teach</b> en el 92,2% de los exámenes simulados (Monte Carlo), y alcanza acuerdo a nivel de elemento en el rango de raters humanos entrenados. El gold standard es un solo observador de campo certificado, no un master coder del programa.</p>
-
-      <div class="stats">
-        <div class="stat">
-          <div class="stat-num">92.2%</div>
-          <div class="stat-lbl" data-i18n="find.s1.lbl">Exámenes de certificación Teach aprobados</div>
-          <div class="stat-sub" data-i18n="find.s1.sub">Simulaciones Monte Carlo, criterio within-one-point</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">230</div>
-          <div class="stat-lbl" data-i18n="find.s2.lbl">Aulas primarias en Perú</div>
-          <div class="stat-sub" data-i18n="find.s2.sub">Transcripciones evaluadas por LLM y humanos</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">81–99%</div>
-          <div class="stat-lbl" data-i18n="find.s3.lbl">Acuerdo a nivel de elemento</div>
-          <div class="stat-sub" data-i18n="find.s3.sub">Rango de raters humanos entrenados</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">8</div>
-          <div class="stat-lbl" data-i18n="find.s4.lbl">Configuraciones de LLM evaluadas</div>
-          <div class="stat-sub" data-i18n="find.s4.sub">Gemini 2.0 y 2.5 Flash</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">~0%</div>
-          <div class="stat-lbl" data-i18n="find.s5.lbl">Certificación con una rúbrica mínima</div>
-          <div class="stat-sub" data-i18n="find.s5.sub">La rúbrica importa. Mucho.</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">~93%</div>
-          <div class="stat-lbl" data-i18n="find.s6.lbl">Certificación con rúbrica bien diseñada</div>
-          <div class="stat-sub" data-i18n="find.s6.sub">De cero a certificación con solo rediseñar el prompt</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- QUÉ IMPORTA -->
-  <section class="block soft">
-    <div class="container">
-      <div class="section-eyebrow" data-i18n="matters.eyebrow">Qué importa</div>
-      <h2 class="section-title" data-i18n="matters.title">La calidad de la rúbrica manda. La verbosidad no.</h2>
-      <p class="section-lede" data-i18n="matters.lede">Una regresión que aísla cada palanca de diseño muestra que <b>la calidad de la rúbrica</b> y <b>los priors distribucionales</b> son los dos drivers dominantes del acuerdo — mientras que el chain-of-thought reasoning y el snapshot tagging <b>no</b> contribuyen. La lección para los equipos técnicos: invertir en ingeniería de rúbricas, no en trucos de prompting.</p>
-
-      <div class="two-col">
-        <div class="col-card">
-          <h3 data-i18n="matters.c1.h">Qué mueve la aguja</h3>
-          <p data-i18n="matters.c1.p"><b>Contenido de la rúbrica</b> — nivel de detalle, ejemplos ancla, ausencia de escape hatches. Y <b>priors distribucionales</b> — dar al LLM la base rate esperada para calibrar sus outputs.</p>
-        </div>
-        <div class="col-card">
-          <h3 data-i18n="matters.c2.h">Qué NO mueve la aguja</h3>
-          <p data-i18n="matters.c2.p"><b>Chain-of-thought</b> — pedirle al LLM que razone paso a paso. Y <b>snapshot tagging</b> — marcar segmentos con timestamps estructurados. Contra-intuitivo, pero los datos son claros.</p>
-        </div>
-      </div>
+      <div class="section-eyebrow" data-i18n="find.eyebrow">El estudio</div>
+      <h2 class="section-title" data-i18n="find.title">¿Coincide el modelo con un observador certificado?</h2>
+      <p class="section-lede" data-i18n="find.lede">El estudio compara los puntajes de varias configuraciones de modelos de lenguaje con los de observadores certificados de Teach, en clases de primaria del Perú. El paper está en revisión y los resultados se publicarán con él.</p>
     </div>
   </section>
 
@@ -425,7 +372,7 @@
     <div class="container">
       <div class="section-eyebrow" data-i18n="why.eyebrow">Por qué importa</div>
       <h2 class="section-title" data-i18n="why.title">Feedback formativo, más frecuente, al alcance de los ministerios.</h2>
-      <p class="section-lede" data-i18n="why.lede">Un LLM confiable como rater habilita a ministerios y programas de apoyo docente a entregar retroalimentación formativa de manera más frecuente y con menor costo marginal. No reemplaza al observador certificado. Le da un compañero de bajo costo para escalar el mismo criterio a más aulas.</p>
+      <p class="section-lede" data-i18n="why.lede">Un modelo confiable permitiría a los ministerios y a los programas de apoyo docente dar retroalimentación formativa con más frecuencia y a menor costo. No reemplazaría al observador certificado: le daría un apoyo de bajo costo para llegar a más aulas.</p>
     </div>
   </section>
 
@@ -508,7 +455,7 @@ const I18N = {
     'nav.back': 'Iniciativas',
     'hero.eyebrow': 'Iniciativa · Global · Observación de aula',
     'hero.title': 'Teach <em>+ IA</em>',
-    'hero.lede': 'Escalamiento de la observación de aula del Banco Mundial con LLMs. En 230 sesiones de aula de primaria en Perú, un modelo cuidadosamente calibrado alcanza los estándares de confiabilidad de observadores humanos certificados — aprueba el examen de certificación en el 92,2% de las simulaciones, con 81–99% de acuerdo a nivel de elemento.',
+    'hero.lede': 'Un equipo del Banco Mundial, Harvard y Swiftscore estudia si los modelos de lenguaje pueden puntuar transcripciones de clases con la misma confiabilidad que los observadores certificados de Teach. El estudio usa clases grabadas en escuelas primarias del Perú y está en revisión.',
     'teach.eyebrow': 'Qué es Teach',
     'teach.title': 'El marco de observación de aula del Banco Mundial.',
     'teach.lede': 'Teach es una herramienta gratuita y validada, usada por ministerios de educación de todo el mundo para medir la calidad de las prácticas pedagógicas en aulas de primaria. Requiere observadores humanos entrenados y certificados. Es el estándar operativo del sistema del Banco Mundial de apoyo a docentes en países de ingreso bajo y medio.',
@@ -527,31 +474,12 @@ const I18N = {
     'approach.c1.p': 'El manual del observador. La rúbrica. Los estándares de certificación. El marco pedagógico. Todo lo que hace de Teach un instrumento validado.',
     'approach.c2.h': 'Qué cambia',
     'approach.c2.p': 'Quién aplica la rúbrica a cada aula. En vez de un rater humano por aula, el LLM aplica el mismo criterio a decenas de miles de transcripciones — con costo marginal cercano a cero por aula adicional.',
-    'find.eyebrow': 'Los hallazgos',
-    'find.title': '230 sesiones de aula de primaria en Perú. Cumple el criterio de certificación de Teach.',
-    'find.lede': 'La configuración óptima cumple el <b>criterio de certificación within-one-point de Teach</b> en el 92,2% de los exámenes simulados (Monte Carlo), y alcanza acuerdo a nivel de elemento en el rango de raters humanos entrenados. El gold standard es un solo observador de campo certificado, no un master coder del programa.',
-    'find.s1.lbl': 'Exámenes de certificación Teach aprobados',
-    'find.s1.sub': 'Simulaciones Monte Carlo, criterio within-one-point',
-    'find.s2.lbl': 'Aulas primarias en Perú',
-    'find.s2.sub': 'Transcripciones evaluadas por LLM y humanos',
-    'find.s3.lbl': 'Acuerdo a nivel de elemento',
-    'find.s3.sub': 'Rango de raters humanos entrenados',
-    'find.s4.lbl': 'Configuraciones de LLM evaluadas',
-    'find.s4.sub': 'Gemini 2.0 y 2.5 Flash',
-    'find.s5.lbl': 'Certificación con una rúbrica mínima',
-    'find.s5.sub': 'La rúbrica importa. Mucho.',
-    'find.s6.lbl': 'Certificación con rúbrica bien diseñada',
-    'find.s6.sub': 'De cero a certificación con solo rediseñar el prompt',
-    'matters.eyebrow': 'Qué importa',
-    'matters.title': 'La calidad de la rúbrica manda. La verbosidad no.',
-    'matters.lede': 'Una regresión que aísla cada palanca de diseño muestra que <b>la calidad de la rúbrica</b> y <b>los priors distribucionales</b> son los dos drivers dominantes del acuerdo — mientras que el chain-of-thought reasoning y el snapshot tagging <b>no</b> contribuyen. La lección para los equipos técnicos: invertir en ingeniería de rúbricas, no en trucos de prompting.',
-    'matters.c1.h': 'Qué mueve la aguja',
-    'matters.c1.p': '<b>Contenido de la rúbrica</b> — nivel de detalle, ejemplos ancla, ausencia de escape hatches. Y <b>priors distribucionales</b> — dar al LLM la base rate esperada para calibrar sus outputs.',
-    'matters.c2.h': 'Qué NO mueve la aguja',
-    'matters.c2.p': '<b>Chain-of-thought</b> — pedirle al LLM que razone paso a paso. Y <b>snapshot tagging</b> — marcar segmentos con timestamps estructurados. Contra-intuitivo, pero los datos son claros.',
+    'find.eyebrow': 'El estudio',
+    'find.title': '¿Coincide el modelo con un observador certificado?',
+    'find.lede': 'El estudio compara los puntajes de varias configuraciones de modelos de lenguaje con los de observadores certificados de Teach, en clases de primaria del Perú. El paper está en revisión y los resultados se publicarán con él.',
     'why.eyebrow': 'Por qué importa',
     'why.title': 'Feedback formativo, más frecuente, al alcance de los ministerios.',
-    'why.lede': 'Un LLM confiable como rater habilita a ministerios y programas de apoyo docente a entregar retroalimentación formativa de manera más frecuente y con menor costo marginal. No reemplaza al observador certificado. Le da un compañero de bajo costo para escalar el mismo criterio a más aulas.',
+    'why.lede': 'Un modelo confiable permitiría a los ministerios y a los programas de apoyo docente dar retroalimentación formativa con más frecuencia y a menor costo. No reemplazaría al observador certificado: le daría un apoyo de bajo costo para llegar a más aulas.',
     'team.eyebrow': 'El equipo',
     'team.title': 'Autoras y autores del estudio.',
     'res.eyebrow': 'Recursos',
@@ -575,7 +503,7 @@ const I18N = {
     'nav.back': 'Initiatives',
     'hero.eyebrow': 'Initiative · Global · Classroom observation',
     'hero.title': 'Teach <em>+ AI</em>',
-    'hero.lede': 'Scaling up World Bank classroom observation with LLMs. Across 230 primary-classroom transcripts in Peru, a carefully calibrated model meets the reliability standards of certified human observers — it passes the certification exam in 92.2% of simulations, with 81–99% element-level agreement.',
+    'hero.lede': 'A team from the World Bank, Harvard and Swiftscore is studying whether language models can score lesson transcripts as reliably as certified Teach observers. The study uses lessons recorded in Peruvian primary schools and is under review.',
     'teach.eyebrow': 'What Teach is',
     'teach.title': 'The World Bank\'s classroom observation framework.',
     'teach.lede': 'Teach is a free, validated tool used by ministries of education worldwide to measure the quality of teaching practices in primary classrooms. It requires trained and certified human observers. It\'s the operational standard of the World Bank\'s teacher-support system across low- and middle-income countries.',
@@ -594,31 +522,12 @@ const I18N = {
     'approach.c1.p': 'The observer manual. The rubric. Certification standards. The pedagogical framework. Everything that makes Teach a validated instrument.',
     'approach.c2.h': 'What changes',
     'approach.c2.p': 'Who applies the rubric to each classroom. Instead of one human rater per classroom, the LLM applies the same criterion to tens of thousands of transcripts — at near-zero marginal cost per additional classroom.',
-    'find.eyebrow': 'The findings',
-    'find.title': '230 primary-classroom transcripts in Peru. Meets the Teach certification criterion.',
-    'find.lede': 'The best configuration meets Teach\'s <b>within-one-point certification criterion</b> in 92.2% of simulated exams (Monte Carlo), and reaches element-level agreement in the range of trained human raters. The gold standard is a single certified field observer, not a program master coder.',
-    'find.s1.lbl': 'Teach certification exams passed',
-    'find.s1.sub': 'Monte Carlo simulations, within-one-point criterion',
-    'find.s2.lbl': 'Primary classrooms in Peru',
-    'find.s2.sub': 'Transcripts rated by LLMs and humans',
-    'find.s3.lbl': 'Element-level agreement',
-    'find.s3.sub': 'Range of trained human raters',
-    'find.s4.lbl': 'LLM configurations evaluated',
-    'find.s4.sub': 'Gemini 2.0 and 2.5 Flash',
-    'find.s5.lbl': 'Certification with a minimal rubric',
-    'find.s5.sub': 'The rubric matters. A lot.',
-    'find.s6.lbl': 'Certification with a carefully engineered rubric',
-    'find.s6.sub': 'From zero to certification just by redesigning the prompt',
-    'matters.eyebrow': 'What matters',
-    'matters.title': 'Rubric quality dominates. Verbosity doesn\'t.',
-    'matters.lede': 'A regression isolating each design lever shows that <b>rubric quality</b> and <b>distributional priors</b> are the two dominant drivers of agreement — while chain-of-thought reasoning and snapshot tagging <b>don’t</b> contribute. The lesson for technical teams: invest in rubric engineering, not prompting tricks.',
-    'matters.c1.h': 'What moves the needle',
-    'matters.c1.p': '<b>Rubric content</b> — level of detail, anchor examples, absence of escape hatches. And <b>distributional priors</b> — giving the LLM the expected base rate to calibrate its outputs.',
-    'matters.c2.h': 'What does NOT move the needle',
-    'matters.c2.p': '<b>Chain-of-thought</b> — asking the LLM to reason step by step. And <b>snapshot tagging</b> — marking segments with structured timestamps. Counter-intuitive, but the data are clear.',
+    'find.eyebrow': 'The study',
+    'find.title': 'Does the model agree with a certified observer?',
+    'find.lede': 'The study compares the scores of several language model configurations with those of certified Teach observers, in primary lessons from Peru. The paper is under review, and the results will be published with it.',
     'why.eyebrow': 'Why it matters',
     'why.title': 'More frequent formative feedback, within ministries’ reach.',
-    'why.lede': 'A reliable LLM rater enables ministries and teacher-support programs to deliver formative feedback more frequently and at lower marginal cost. It doesn’t replace the certified observer. It gives observers a low-cost partner to extend the same standard to more classrooms.',
+    'why.lede': 'A reliable model would let ministries and teacher support programs give formative feedback more often and at lower cost. It would not replace the certified observer: it would offer low-cost support to reach more classrooms.',
     'team.eyebrow': 'The team',
     'team.title': 'Authors of the study.',
     'res.eyebrow': 'Resources',
@@ -642,7 +551,7 @@ const I18N = {
     'nav.back': 'Iniciativas',
     'hero.eyebrow': 'Iniciativa · Global · Observação de aula',
     'hero.title': 'Teach <em>+ IA</em>',
-    'hero.lede': 'Escalamento da observação de sala de aula do Banco Mundial com LLMs. Em 230 sessões de aula do ensino fundamental no Peru, um modelo cuidadosamente calibrado atinge os padrões de confiabilidade de observadores humanos certificados — é aprovado no exame de certificação em 92,2% das simulações, con 81–99% de concordância por elemento.',
+    'hero.lede': 'Uma equipe do Banco Mundial, de Harvard e da Swiftscore estuda se os modelos de linguagem conseguem pontuar transcrições de aulas com a mesma confiabilidade dos observadores certificados do Teach. O estudo usa aulas gravadas em escolas primárias do Peru e está em revisão.',
     'teach.eyebrow': 'O que é o Teach',
     'teach.title': 'O framework de observação de aula do Banco Mundial.',
     'teach.lede': 'Teach é uma ferramenta gratuita e validada, usada por ministérios da educação de todo o mundo para medir a qualidade das práticas pedagógicas em salas de aula do ensino fundamental. Requer observadores humanos treinados e certificados. É o padrão operacional do sistema do Banco Mundial de apoio a professores em países de baixa e média renda.',
@@ -661,31 +570,12 @@ const I18N = {
     'approach.c1.p': 'O manual do observador. A rubrica. Os padrões de certificação. O marco pedagógico. Tudo o que faz do Teach um instrumento validado.',
     'approach.c2.h': 'O que muda',
     'approach.c2.p': 'Quem aplica a rubrica a cada sala de aula. Em vez de um avaliador humano por aula, o LLM aplica o mesmo critério a dezenas de milhares de transcrições — com custo marginal próximo de zero por aula adicional.',
-    'find.eyebrow': 'Os achados',
-    'find.title': '230 sessões de aula do ensino fundamental no Peru. Cumpre o critério de certificação do Teach.',
-    'find.lede': 'A configuração ótima cumpre o <b>critério de certificação within-one-point do Teach</b> em 92,2% dos exames simulados (Monte Carlo) e atinge concordância por elemento na faixa dos avaliadores humanos treinados. O gold standard é um único observador de campo certificado, não um master coder do programa.',
-    'find.s1.lbl': 'Exames de certificação Teach aprovados',
-    'find.s1.sub': 'Simulações Monte Carlo, critério within-one-point',
-    'find.s2.lbl': 'Salas de aula do ensino fundamental no Peru',
-    'find.s2.sub': 'Transcrições avaliadas por LLM e humanos',
-    'find.s3.lbl': 'Concordância por elemento',
-    'find.s3.sub': 'Faixa de avaliadores humanos treinados',
-    'find.s4.lbl': 'Configurações de LLM avaliadas',
-    'find.s4.sub': 'Gemini 2.0 e 2.5 Flash',
-    'find.s5.lbl': 'Certificação com uma rubrica mínima',
-    'find.s5.sub': 'A rubrica importa. Muito.',
-    'find.s6.lbl': 'Certificação com rubrica bem elaborada',
-    'find.s6.sub': 'De zero à certificação apenas redesenhando o prompt',
-    'matters.eyebrow': 'O que importa',
-    'matters.title': 'A qualidade da rubrica manda. A verbosidade não.',
-    'matters.lede': 'Uma regressão que isola cada alavanca de design mostra que <b>a qualidade da rubrica</b> e <b>os priors distribucionais</b> são os dois drivers dominantes da concordância — enquanto o chain-of-thought reasoning e o snapshot tagging <b>não</b> contribuem. A lição para as equipes técnicas: investir em engenharia de rubricas, no lugar de truques de prompting.',
-    'matters.c1.h': 'O que move a agulha',
-    'matters.c1.p': '<b>Conteúdo da rubrica</b> — nível de detalhe, exemplos-âncora, ausência de escape hatches. E <b>priors distribucionais</b> — dar ao LLM a base rate esperada para calibrar seus outputs.',
-    'matters.c2.h': 'O que NÃO move a agulha',
-    'matters.c2.p': '<b>Chain-of-thought</b> — pedir ao LLM que raciocine passo a passo. E <b>snapshot tagging</b> — marcar segmentos com timestamps estruturados. Contraintuitivo, mas os dados são claros.',
+    'find.eyebrow': 'O estudo',
+    'find.title': 'O modelo coincide com um observador certificado?',
+    'find.lede': 'O estudo compara as pontuações de várias configurações de modelos de linguagem com as de observadores certificados do Teach, em aulas do ensino primário do Peru. O artigo está em revisão e os resultados serão publicados com ele.',
     'why.eyebrow': 'Por que importa',
     'why.title': 'Feedback formativo, mais frequente, ao alcance dos ministérios.',
-    'why.lede': 'Um LLM confiável como avaliador permite que ministérios e programas de apoio docente ofereçam feedback formativo com mais frequência e menor custo marginal. Não substitui o observador certificado. Dá a ele um parceiro de baixo custo para levar o mesmo critério a mais salas de aula.',
+    'why.lede': 'Um modelo confiável permitiria que ministérios e programas de apoio docente oferecessem feedback formativo com mais frequência e a menor custo. Não substituiria o observador certificado: daria a ele um apoio de baixo custo para chegar a mais salas de aula.',
     'team.eyebrow': 'A equipe',
     'team.title': 'Autoras e autores do estudo.',
     'res.eyebrow': 'Recursos',
@@ -709,7 +599,7 @@ const I18N = {
     'nav.back': 'Initiatives',
     'hero.eyebrow': 'Initiative · Monde · Observation de classe',
     'hero.title': 'Teach <em>+ IA</em>',
-    'hero.lede': 'Le passage à l’échelle de l’observation de classe de la Banque mondiale grâce aux LLM. Sur 230 séances de classe du primaire au Pérou, un modèle soigneusement calibré atteint les normes de fiabilité des observateurs humains certifiés : il réussit l’examen de certification dans 92,2 % des simulations, avec un accord de 81 à 99 % au niveau des éléments.',
+    'hero.lede': 'Une équipe de la Banque mondiale, de Harvard et de Swiftscore étudie si les modèles de langage peuvent noter des transcriptions de cours avec la même fiabilité que les observateurs certifiés de Teach. L’étude porte sur des cours enregistrés dans des écoles primaires du Pérou et est en cours d’évaluation.',
     'teach.eyebrow': 'Qu’est-ce que Teach',
     'teach.title': 'Le cadre d’observation de classe de la Banque mondiale.',
     'teach.lede': 'Teach est un outil gratuit et validé, utilisé par des ministères de l’éducation du monde entier pour mesurer la qualité des pratiques pédagogiques dans les classes du primaire. Il nécessite des observateurs humains formés et certifiés. C’est la norme opérationnelle du dispositif de soutien aux enseignants de la Banque mondiale dans les pays à revenu faible et intermédiaire.',
@@ -728,31 +618,12 @@ const I18N = {
     'approach.c1.p': 'Le manuel de l’observateur. La grille. Les normes de certification. Le cadre pédagogique. Tout ce qui fait de Teach un instrument validé.',
     'approach.c2.h': 'Ce qui change',
     'approach.c2.p': 'Qui applique la grille à chaque classe. Au lieu d’un évaluateur humain par classe, le LLM applique le même critère à des dizaines de milliers de transcriptions, pour un coût marginal proche de zéro par classe supplémentaire.',
-    'find.eyebrow': 'Les résultats',
-    'find.title': '230 séances de classe du primaire au Pérou. Le critère de certification de Teach est atteint.',
-    'find.lede': 'La meilleure configuration satisfait le <b>critère de certification de Teach à un point près</b> dans 92,2 % des examens simulés (Monte Carlo), et atteint un accord au niveau des éléments comparable à celui d’évaluateurs humains formés. La référence est un seul observateur de terrain certifié, et non un codeur de référence (master coder) du programme.',
-    'find.s1.lbl': 'Examens de certification Teach réussis',
-    'find.s1.sub': 'Simulations Monte Carlo, critère à un point près',
-    'find.s2.lbl': 'Classes du primaire au Pérou',
-    'find.s2.sub': 'Transcriptions évaluées par des LLM et par des humains',
-    'find.s3.lbl': 'Accord au niveau des éléments',
-    'find.s3.sub': 'Comparable à celui d’évaluateurs humains formés',
-    'find.s4.lbl': 'Configurations de LLM évaluées',
-    'find.s4.sub': 'Gemini 2.0 et 2.5 Flash',
-    'find.s5.lbl': 'Certification avec une grille minimale',
-    'find.s5.sub': 'La grille compte. Beaucoup.',
-    'find.s6.lbl': 'Certification avec une grille bien conçue',
-    'find.s6.sub': 'De zéro à la certification par la seule refonte du prompt',
-    'matters.eyebrow': 'Ce qui compte',
-    'matters.title': 'La qualité de la grille l’emporte. La verbosité, non.',
-    'matters.lede': 'Une régression qui isole chaque levier de conception montre que <b>la qualité de la grille</b> et <b>les priors distributionnels</b> sont les deux principaux moteurs de l’accord, alors que le raisonnement chain-of-thought et le snapshot tagging <b>n’y contribuent pas</b>. La leçon pour les équipes techniques : investir dans l’ingénierie des grilles, pas dans des astuces de prompting.',
-    'matters.c1.h': 'Ce qui fait la différence',
-    'matters.c1.p': '<b>Le contenu de la grille</b> : niveau de détail, exemples d’ancrage, absence d’échappatoires. Et <b>les priors distributionnels</b> : donner au LLM le taux de base attendu pour calibrer ses réponses.',
-    'matters.c2.h': 'Ce qui ne fait PAS la différence',
-    'matters.c2.p': '<b>Le chain-of-thought</b> : demander au LLM de raisonner étape par étape. Et <b>le snapshot tagging</b> : marquer des segments avec des horodatages structurés. C’est contre-intuitif, mais les données sont claires.',
+    'find.eyebrow': 'L’étude',
+    'find.title': 'Le modèle s’accorde-t-il avec un observateur certifié ?',
+    'find.lede': 'L’étude compare les notes de plusieurs configurations de modèles de langage à celles d’observateurs certifiés de Teach, dans des classes du primaire au Pérou. L’article est en cours d’évaluation et les résultats seront publiés avec lui.',
     'why.eyebrow': 'Pourquoi c’est important',
     'why.title': 'Un retour formatif plus fréquent, à la portée des ministères.',
-    'why.lede': 'Un LLM fiable en tant qu’évaluateur permet aux ministères et aux programmes de soutien aux enseignants de fournir des retours formatifs plus souvent et à un coût marginal plus faible. Il ne remplace pas l’observateur certifié. Il lui offre un partenaire peu coûteux pour étendre le même critère à davantage de classes.',
+    'why.lede': 'Un modèle fiable permettrait aux ministères et aux programmes de soutien aux enseignants de donner des retours formatifs plus souvent et à moindre coût. Il ne remplacerait pas l’observateur certifié : il lui offrirait un appui peu coûteux pour atteindre davantage de classes.',
     'team.eyebrow': 'L’équipe',
     'team.title': 'Les autrices et auteurs de l’étude.',
     'res.eyebrow': 'Ressources',
