@@ -1,139 +1,133 @@
 WEBVTT
 
-00:00:00.700 --> 00:00:02.770
+00:00.700 --> 00:02.770
 Does AI help students learn?
 
-00:00:03.020 --> 00:00:05.010
+00:03.020 --> 00:05.010
 And under what conditions?
 
-00:00:05.080 --> 00:00:07.550
-EvidencIA, a network on AI
+00:05.080 --> 00:09.160
+EvidencIA, a network on AI and the science of learning convened
 
-00:00:07.480 --> 00:00:10.430
-and the science of learning convened by the World Bank,
+00:09.160 --> 00:13.000
+by the World Bank, gathered the randomized trials that tested students
 
-00:00:10.360 --> 00:00:13.950
-gathered the randomized trials that tested students after the AI
+00:13.000 --> 00:15.070
+after the AI was taken away.
 
-00:00:13.880 --> 00:00:18.750
-was taken away. Fifty-five trials so far. Five findings.
+00:15.240 --> 00:18.750
+Fifty-five trials so far. Five findings.
 
-00:00:19.620 --> 00:00:24.170
+00:19.620 --> 00:24.170
 One. Generative AI helps students learn, modestly.
 
-00:00:24.440 --> 00:00:27.150
+00:24.440 --> 00:27.150
 Line up one hundred students by their score.
 
-00:00:27.240 --> 00:00:30.990
+00:27.240 --> 00:30.990
 The one in the middle moves from fiftieth place to fifty-fourth.
 
-00:00:31.160 --> 00:00:34.510
+00:31.160 --> 00:34.440
 That is about what a typical education programme achieves,
 
-00:00:34.440 --> 00:00:36.270
+00:34.440 --> 00:36.270
 and less than a human tutor.
 
-00:00:36.340 --> 00:00:39.610
+00:36.340 --> 00:39.540
 Studies that find nothing are published less often,
 
-00:00:39.540 --> 00:00:42.650
+00:39.540 --> 00:42.650
 so read this as the upper end of what to expect.
 
-00:00:43.620 --> 00:00:47.130
+00:43.620 --> 00:47.130
 Two. Adding AI to regular teaching helps.
 
-00:00:47.460 --> 00:00:51.210
+00:47.460 --> 00:51.210
 Whether the AI itself adds anything is not yet proven.
 
-00:00:51.480 --> 00:00:54.590
+00:51.480 --> 00:54.590
 Most of these programmes also brought extra time,
 
-00:00:54.680 --> 00:00:59.230
+00:54.680 --> 00:59.230
 training or equipment. Against the same activity, or the same software,
 
-00:00:59.280 --> 00:01:03.150
+00:59.280 --> 01:03.150
 without AI, the gain is smaller and could still be zero.
 
-00:01:04.120 --> 00:01:06.750
-Three. Gains appear when the AI
+01:04.120 --> 01:07.790
+Three. Gains appear when the AI guides students.
 
-00:01:06.680 --> 00:01:09.950
-guides students. Free use showed none.
+01:08.120 --> 01:09.950
+Free use showed none.
 
-00:01:10.220 --> 00:01:12.770
+01:10.220 --> 01:12.700
 When students used a chatbot as they liked,
 
-00:01:12.700 --> 00:01:16.610
+01:12.700 --> 01:16.580
 they learned no more, and in six of eighteen trials they
 
-00:01:16.580 --> 00:01:18.210
+01:16.580 --> 01:18.210
 scored clearly lower.
 
-00:01:18.460 --> 00:01:22.050
+01:18.460 --> 01:21.980
 When the AI gave hints and questions instead of answers,
 
-00:01:21.980 --> 00:01:24.530
+01:21.980 --> 01:24.460
 or students were shown how to learn with it,
 
-00:01:24.460 --> 00:01:27.250
+01:24.460 --> 01:27.250
 the middle student reached fifty-seventh place.
 
-00:01:28.220 --> 00:01:32.530
+01:28.220 --> 01:32.530
 Four. AI in education is more than a chatbot.
 
-00:01:32.800 --> 00:01:35.910
+01:32.800 --> 01:35.840
 What helped was what the tool did: hints,
 
-00:01:35.840 --> 00:01:39.150
+01:35.840 --> 01:39.150
 questions, practice matched to each student's level.
 
-00:01:39.280 --> 00:01:41.830
-Adaptive software from before generative AI
+01:39.280 --> 01:42.880
+Adaptive software from before generative AI did that with no chat
 
-00:01:41.760 --> 00:01:45.110
-did that with no chat at all, and gained just as much.
+01:42.880 --> 01:45.110
+at all, and gained just as much.
 
-00:01:46.080 --> 00:01:48.870
+01:46.080 --> 01:48.870
 Five. We still know little.
 
-00:01:49.090 --> 00:01:52.680
+01:49.090 --> 01:52.680
 Only three trials include children of primary-school age.
 
-00:01:52.770 --> 00:01:55.360
+01:52.770 --> 01:55.360
 We cannot yet say that the gains last.
 
-00:01:55.490 --> 00:01:58.280
+01:55.490 --> 01:58.170
 Few studies report what a programme cost.
 
-00:01:58.170 --> 00:02:00.360
-And almost none has tested AI
+01:58.170 --> 02:02.680
+And almost none has tested AI inside programmes that already work.
 
-00:02:00.290 --> 00:02:02.680
-inside programmes that already work.
-
-00:02:03.750 --> 00:02:05.620
+02:03.750 --> 02:05.620
 So what does this mean?
 
-00:02:05.750 --> 00:02:09.500
+02:05.750 --> 02:09.430
 The useful question is no longer whether to adopt AI,
 
-00:02:09.430 --> 00:02:13.260
+02:09.430 --> 02:13.260
 but which tool, used how, and compared with what.
 
-00:02:13.530 --> 00:02:16.040
+02:13.530 --> 02:16.040
 It is too early to buy at scale.
 
-00:02:16.170 --> 00:02:20.160
+02:16.170 --> 02:20.130
 Choose tools that guide students instead of answering for them.
 
-00:02:20.130 --> 00:02:23.920
+02:20.130 --> 02:23.920
 And always test what students can do once the AI is gone.
 
-00:02:24.690 --> 00:02:28.280
-The full brief, the data and every study are at red
+02:24.690 --> 02:29.840
+The full brief, the data and every study are at redevidencia.org.
 
-00:02:28.170 --> 00:02:32.280
-evidencia dot org. EvidencIA: evidence on AI
-
-00:02:32.210 --> 00:02:34.600
-and learning, open to everyone.
+02:29.970 --> 02:34.600
+EvidencIA: evidence on AI and learning, open to everyone.
