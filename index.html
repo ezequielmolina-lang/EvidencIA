@@ -2848,8 +2848,8 @@
       <div class="conn-grid">
       <figure class="red-video">
         <video controls playsinline preload="none" poster="img/video/evidencia-es.jpg" src="img/video/evidencia-es.mp4"
-          data-src-es="img/video/evidencia-es.mp4" data-src-en="img/video/evidencia-en.mp4"
-          data-poster-es="img/video/evidencia-es.jpg" data-poster-en="img/video/evidencia-en.jpg"></video>
+          data-src-es="img/video/evidencia-es.mp4" data-src-en="img/video/evidencia-en.mp4" data-src-pt="img/video/evidencia-pt.mp4"
+          data-poster-es="img/video/evidencia-es.jpg" data-poster-en="img/video/evidencia-en.jpg" data-poster-pt="img/video/evidencia-pt.jpg"></video>
         <figcaption data-i18n="red.video.cap">El Conector de EvidencIA, en un minuto.</figcaption>
       </figure>
       <article class="publication-card connector-card" id="conector">
@@ -4522,7 +4522,7 @@ const I18N = {
     'cta.red.h': 'Quer saber mais sobre a rede?',
     'cta.red.p': 'Em um minuto: o que é a EvidencIA, quem faz parte e como usá-la.',
     'cta.red.btn': 'Conheça a rede',
-    'red.video.cap': 'O Conector da EvidencIA, em um minuto (em espanhol).',
+    'red.video.cap': 'O Conector da EvidencIA, em um minuto.',
     'ev.ex.k': 'Um exemplo · tutor de matemática do 8.º ano',
     'ev.ex.h': 'Passo a passo: a revisão de um tutor de matemática',
     'ev.w1.l': 'A plataforma',
@@ -6187,7 +6187,7 @@ function applyLang(lang) {
   if (typeof pintarRecientes === 'function') pintarRecientes(lang);
   if (typeof renderForest === 'function') renderForest(lang);
   try { const rv = document.getElementById('rv-frame'); if (rv && rv.contentWindow && rv.contentWindow.idiomaRV) rv.contentWindow.idiomaRV(lang); } catch (_) {}
-  document.querySelectorAll('video[data-src-es]').forEach(v => { const fig = v.closest('figure'); if (fig) fig.hidden = (lang === 'fr'); if (lang === 'fr') { v.pause(); return; } const l = (lang === 'en') ? 'en' : 'es'; if (!v.src.endsWith(v.dataset['src' + l[0].toUpperCase() + l.slice(1)])) { v.pause(); v.src = v.dataset['src' + l[0].toUpperCase() + l.slice(1)]; v.poster = v.dataset['poster' + l[0].toUpperCase() + l.slice(1)]; } });
+  document.querySelectorAll('video[data-src-es]').forEach(v => { const K = x => x[0].toUpperCase() + x.slice(1); const propio = !!v.dataset['src' + K(lang)]; const fig = v.closest('figure'); const oculto = (lang === 'fr' && !propio); if (fig) fig.hidden = oculto; if (oculto) { v.pause(); return; } const l = propio ? lang : ((lang === 'en') ? 'en' : 'es'); if (!v.src.endsWith(v.dataset['src' + K(l)])) { v.pause(); v.src = v.dataset['src' + K(l)]; v.poster = v.dataset['poster' + K(l)]; } });
   try { localStorage.setItem('evidencia-lang', lang); } catch (_) {}
 }
 
