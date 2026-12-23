@@ -567,8 +567,7 @@ $$("#pq li").forEach(li=>{const b=document.createElement("button");b.type="butto
    es:["Anexo técnico","Las reglas, las verificaciones y las correcciones detrás de cada cifra: de dónde vienen los estudios, otras revisiones, el sesgo de publicación y cómo se calculó cada cifra."],
    pt:["Anexo técnico","As regras, as verificações e as correções por trás de cada número: de onde vêm os estudos, outras revisões, o viés de publicação e como cada número foi calculado."],
    fr:["Annexe technique","Les règles, les vérifications et les corrections derrière chaque chiffre\u00a0: d’où viennent les études, les autres revues, le biais de publication et le calcul de chaque chiffre."]})[document.documentElement.lang];
- $("#bj").innerHTML=fila(TX.dl_es,t("dl_es_x",{pg:pg(corto)}),en(corto))+fila(TX.dl_br,t("dl_br_x",{pg:pg(largo)}),en(largo))+(anx.length?fila(ANX[0],ANX[1]+" PDF, "+pg(anx)+".",en(anx)):"")
-  +fila(TX.dl_video,TX.dl_video_x,'<span class="m">'+TX.dl_prod+"</span>")})();
+ $("#bj").innerHTML=fila(TX.dl_es,t("dl_es_x",{pg:pg(corto)}),en(corto))+fila(TX.dl_br,t("dl_br_x",{pg:pg(largo)}),en(largo))+(anx.length?fila(ANX[0],ANX[1]+" PDF, "+pg(anx)+".",en(anx)):"")})();
 $$("a[data-f]").forEach(a=>a.addEventListener("click",()=>aviso("/brief/descarga/"+a.dataset.f.split("/").pop())));
 const nv=$$("#nv a");if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nv.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});$$("section[id]").forEach(s=>io.observe(s))}
 console.assert(Math.round(pool(D.pts).p)===D.gen,"the average on this page does not match the brief");
