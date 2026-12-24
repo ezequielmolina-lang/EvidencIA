@@ -6197,6 +6197,8 @@ document.querySelectorAll('.lang button').forEach(b => {
 
 // Restore previous selection or use browser language
 (function initLang() {
+  // 24-dic-2026: el idioma de la dirección (?lang=en) va primero. Lo usa el conector para enlazar la pestaña Evidencia en el idioma de quien pregunta.
+  try { const pedido = new URLSearchParams(location.search).get('lang'); if (pedido && I18N[pedido]) return applyLang(pedido); } catch (_) {}
   let stored = null;
   try { stored = localStorage.getItem('evidencia-lang'); } catch (_) {}
   if (stored && I18N[stored]) return applyLang(stored);
